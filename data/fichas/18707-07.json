@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "boletin": "18707-07",
+  "nivel": "basica",
+  "sintesis": "Prohíbe reemplazar la cárcel por otras penas en delitos como homicidio, extorsión y algunos de corrupción. Está en primer trámite en el Senado, con urgencia simple.",
+  "materia": "las penas que reemplazan la cárcel",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "La moción sostiene que personas condenadas por delitos graves, como el homicidio simple, pueden cumplir su pena en libertad.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Lo atribuye a la suma de atenuantes, que son hechos que rebajan la pena, y a juicios abreviados con acuerdo.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "También critica que la ley permita ese beneficio en márgenes muy amplios.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Prohíbe las penas sustitutivas, que reemplazan la cárcel, en delitos como el homicidio simple y la extorsión.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "La prohibición alcanza a autores, cómplices y encubridores, aunque el delito no se haya completado.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Suma tres delitos de corrupción cuando el daño fiscal o la ganancia supera 200 UTM, una unidad de cuenta mensual.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "También excluye a condenados por delitos violentos que ya tenían una condena firme del mismo tipo.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "Modifica los artículos 1 y 15 bis de la Ley 18.216, que regula las penas sustitutivas.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "También cambia el artículo 20 de la Ley 21.595, sobre delitos económicos, para exigir cárcel efectiva en esos casos de corrupción.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a las personas condenadas por los delitos incluidos.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "La moción afirma que busca proteger a las víctimas.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "Es una moción parlamentaria. En su expediente no figura un informe financiero.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El proyecto ingresó el 5 de octubre de 2026. Está en primer trámite en el Senado, con urgencia simple.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Pasó a las comisiones de Seguridad Pública y de Constitución.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "La Comisión de Seguridad Pública está citada el 1 de diciembre para seguir su estudio.",
+        "fuentes": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "penas sustitutivas",
+    "libertad vigilada homicidio",
+    "cumplimiento efectivo de condenas",
+    "cárcel efectiva extorsión",
+    "Ley 18.216"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Senado, moción del boletín 18.707-07 (texto del proyecto)",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19387&tipodoc=mensaje_mocion",
+      "fecha": "2026-10-05",
+      "nota": "Fundamentos y contenido."
+    },
+    {
+      "id": "f2",
+      "titulo": "Senado, tramitación del boletín 18.707-07",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18707",
+      "fecha": "2026-11-28",
+      "nota": "Etapa, comisiones y urgencia."
+    },
+    {
+      "id": "a1",
+      "titulo": "Senado, citaciones de comisiones",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1",
+      "fecha": "2026-11-28",
+      "nota": "Sesión citada para el 1 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
