@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "boletin": "18839-11",
+  "nivel": "basica",
+  "sintesis": "Protege a las personas celíacas con deberes de informar sobre el gluten, ofrecer comida segura y no discriminar. Está en primer trámite en la Cámara.",
+  "materia": "la protección de las personas con enfermedad celíaca",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "La moción explica que la enfermedad celíaca se activa al comer gluten, una proteína del trigo y otros cereales.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Su único tratamiento es una dieta sin gluten de por vida.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Sostiene que la ley vigente no asegura comida segura fuera de casa ni resuelve el mayor costo de esa dieta.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Establece deberes de informar sobre el gluten y de ofrecer alimentos seguros sin él.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Estos deberes incluyen lugares de trabajo, de estudio y de salud.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "texto": "Busca evitar la contaminación cruzada, que es el paso de gluten a un alimento que no lo tenía.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "texto": "También protege contra la discriminación arbitraria.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "Cambia la ley de compras públicas (19.886) y la ley de la Junta de Auxilio Escolar y Becas (15.720).",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "texto": "No altera las reglas de etiquetado y venta de alimentos envasados de la Ley 21.362.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a personas celíacas y, en seguridad alimentaria y no discriminación, a quienes requieren dieta sin gluten por indicación médica.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "También a quienes elaboran o entregan alimentos.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "El texto de la moción dice que la ley no causará mayor gasto fiscal.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "En su expediente no figura un informe financiero.",
+        "fuentes": [
+          "f3"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El proyecto ingresó el 2 de noviembre de 2026. Está en primer trámite en la Cámara de Diputados, sin urgencia.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "Pasó a la Comisión de Salud.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "Esa comisión está citada el 1 de diciembre para iniciar su discusión.",
+        "fuentes": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "enfermedad celíaca",
+    "alimentos sin gluten",
+    "personas celíacas",
+    "menú libre de gluten",
+    "ley para celíacos"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Senado, moción del boletín 18.839-11 (texto del proyecto)",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19522&tipodoc=mensaje_mocion",
+      "fecha": "2026-11-02",
+      "nota": "Fundamentos e inicio del articulado."
+    },
+    {
+      "id": "f2",
+      "titulo": "Senado, pasajes sobre costo de la moción del boletín 18.839-11",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19522&tipodoc=mensaje_mocion",
+      "fecha": "2026-11-02",
+      "nota": "Gasto fiscal, contenido y plazos transitorios."
+    },
+    {
+      "id": "f3",
+      "titulo": "Senado, tramitación del boletín 18.839-11",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18839",
+      "fecha": "2026-11-27",
+      "nota": "Etapa, comisión y urgencia."
+    },
+    {
+      "id": "a1",
+      "titulo": "Cámara, citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
+      "fecha": "2026-11-27",
+      "nota": "Sesión citada para el 1 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
