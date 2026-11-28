@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "boletin": "18791-06",
+  "nivel": "basica",
+  "sintesis": "Limita a cuatro años el cargo de director de obras municipales, renovable por concurso y con un máximo de dos períodos seguidos. Está en primer trámite en la Cámara.",
+  "materia": "la duración del cargo de director de obras municipales",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "La moción explica que el director de obras municipales no tiene un plazo en su cargo.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Sigue en él mientras no ocurra una causa legal de salida o una sanción que lo remueva.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Agrega que este cargo aprueba permisos y fiscaliza obras sin ninguna renovación periódica.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Fija una duración de cuatro años en el cargo.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Después se haría un nuevo concurso público, al que podría postular quien está en el puesto.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Nadie podría ejercerlo por más de dos períodos seguidos.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Los actuales directores titulares seguirían cuatro años desde que rija la ley, y podrían postular una vez más.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "Modifica la Ley 18.695, sobre municipalidades, y la Ley 18.883, que regula a sus funcionarios.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "El fin del período pasa a ser una causa de salida del cargo.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "No cambia las funciones del cargo ni el título profesional que se exige.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a las municipalidades y a sus directores de obras, actuales y futuros.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "Es una moción parlamentaria. En su expediente no figura un informe financiero.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El proyecto ingresó el 13 de octubre de 2026. Está en primer trámite en la Cámara de Diputados, sin urgencia.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "El 27 de octubre pasó a la Comisión de Gobierno Interior, y ese día la Sala acordó radicarlo en la Comisión de Vivienda.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "La Comisión de Vivienda está citada el 2 de diciembre para iniciar su discusión general.",
+        "fuentes": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "director de obras municipales",
+    "duración cargo director de obras",
+    "concurso director de obras",
+    "jefes de obras municipales",
+    "permisos de edificación municipios"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Senado, moción del boletín 18.791-06 (texto del proyecto)",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19475&tipodoc=mensaje_mocion",
+      "fecha": "2026-10-13",
+      "nota": "Fundamentos y articulado."
+    },
+    {
+      "id": "f2",
+      "titulo": "Senado, tramitación del boletín 18.791-06",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18791",
+      "fecha": "2026-11-27",
+      "nota": "Etapa, comisiones y urgencia."
+    },
+    {
+      "id": "a1",
+      "titulo": "Cámara, citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
+      "fecha": "2026-11-27",
+      "nota": "Sesión citada para el 2 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
