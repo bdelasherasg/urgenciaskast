@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "boletin": "18829-15",
+  "nivel": "basica",
+  "sintesis": "Crea reglas para los ciclos eléctricos de alta velocidad: edad mínima, licencia, seguro y deberes de vendedores y arriendos. Está en primer trámite en la Cámara.",
+  "materia": "la regulación de los ciclos eléctricos",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "La moción cita datos de la Asociación Chilena de Seguridad: 501 accidentes de trayecto con scooters eléctricos en el primer semestre de 2026.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Eso es un 36,9% más que un año antes.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Además, sostiene que se venden aparatos de más de 25 kilómetros por hora sin cumplir las reglas de los vehículos con motor.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Crea el «ciclo eléctrico de alta velocidad», que supera los 25 kilómetros por hora o 0,25 kilowatts de potencia.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Para manejarlo habría que ser mayor de 18 años, tener licencia y un seguro obligatorio especial.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Los vendedores deberían informar sus características y requisitos, y no podrían venderlo como bicicleta o scooter común.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Las plataformas de arriendo necesitarían un seguro por daños y limitar por programa informático la velocidad de los ciclos eléctricos.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "Modifica la Ley de Tránsito, la ley de protección de los consumidores y la ley del seguro obligatorio de accidentes.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Ese seguro se uniría al número de serie del aparato, sin exigir patente.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a conductores, importadores, vendedores, empresas de arriendo y aseguradoras.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "Es una moción parlamentaria. En su expediente no figura un informe financiero.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El proyecto ingresó el 26 de octubre de 2026. Está en primer trámite en la Cámara de Diputados, sin urgencia.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "El 28 de octubre pasó a la Comisión de Obras Públicas, Transportes y Telecomunicaciones.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Este boletín figura en la citación de esa comisión para el 1 de diciembre.",
+        "fuentes": [
+          "a1"
+        ]
+      },
+      {
+        "texto": "Si se aprueba, la ley regiría 180 días después de publicarse.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "scooters eléctricos",
+    "ciclos eléctricos alta velocidad",
+    "accidentes en scooter",
+    "seguro para scooters",
+    "arriendo de scooters"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Senado, moción del boletín 18.829-15 (texto del proyecto)",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19506&tipodoc=mensaje_mocion",
+      "fecha": "2026-10-26",
+      "nota": "Fundamentos y articulado."
+    },
+    {
+      "id": "f2",
+      "titulo": "Senado, tramitación del boletín 18.829-15",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18829",
+      "fecha": "2026-11-27",
+      "nota": "Etapa, comisión y urgencia."
+    },
+    {
+      "id": "a1",
+      "titulo": "Cámara, citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
+      "fecha": "2026-11-27",
+      "nota": "Sesión citada para el 1 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
