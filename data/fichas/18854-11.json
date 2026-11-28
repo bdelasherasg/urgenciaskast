@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "boletin": "18854-11",
+  "nivel": "basica",
+  "sintesis": "Declara estratégica la atención médica de urgencia fuera del hospital y fija reglas sobre ambulancias, personal y coordinación. Está en primer trámite en la Cámara.",
+  "materia": "la atención médica de urgencia fuera del hospital",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "La moción señala que quienes atienden urgencias fuera del hospital arriesgan su vida sin seguros por accidente o muerte.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Advierte que faltan ambulancias y que muchas superan su vida útil.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "También sostiene que el modelo actual funciona mal en zonas extremas o muy extensas.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Reconoce al Sistema de Atención Médica de Urgencia como función estratégica, procurando atención todo el día, todo el año.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "En límites entre regiones o carreteras que las unen, se enviaría la ambulancia más cercana.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "La autoridad debería velar por un seguro o indemnización si un funcionario muere en un accidente de servicio.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Las ambulancias no pagarían peajes.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "En zonas aisladas permite convenios con rescate aéreo o marítimo privado.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "El sistema se rige hoy por una norma técnica aprobada en 2005; la moción fija reglas en una ley.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "El informe de la Secretaría de la Cámara indica que no modifica ni deroga normas.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a pacientes, personal de urgencia y dueños de ambulancias públicas y privadas.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Quienes tengan torres de telecomunicaciones deberían asegurar repetidoras de radio si se les pide.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "Es una moción parlamentaria. En su expediente no figura un informe financiero.",
+        "fuentes": [
+          "f3"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El 2 de noviembre de 2026, la Cámara declaró inadmisible el proyecto por tratar materias reservadas al Presidente.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "La tramitación registra el 4 de noviembre que la Sala revirtió esa decisión.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "Está en primer trámite en la Comisión de Salud, sin urgencia, y se acordó unirlo al boletín 18497-11.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "Esa comisión está citada el 1 de diciembre para iniciar la discusión.",
+        "fuentes": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "atención prehospitalaria",
+    "ley SAMU",
+    "ambulancias SAMU",
+    "seguro personal SAMU",
+    "déficit de ambulancias"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Senado, moción del boletín 18.854-11 (texto del proyecto)",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19540&tipodoc=mensaje_mocion",
+      "fecha": "2026-10-06",
+      "nota": "Fundamentos y articulado."
+    },
+    {
+      "id": "f2",
+      "titulo": "Cámara, declaración de inadmisibilidad e informe técnico N° 12/374/2026",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=37430&tipodoc=ofic",
+      "fecha": "2026-11-04",
+      "nota": "Admisibilidad y descripción del articulado."
+    },
+    {
+      "id": "f3",
+      "titulo": "Senado, tramitación del boletín 18.854-11",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18854",
+      "fecha": "2026-11-27",
+      "nota": "Etapa, trámites y refundición."
+    },
+    {
+      "id": "a1",
+      "titulo": "Cámara, citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
+      "fecha": "2026-11-27",
+      "nota": "Sesión citada para el 1 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
