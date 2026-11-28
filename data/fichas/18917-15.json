@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "boletin": "18917-15",
+  "nivel": "basica",
+  "sintesis": "Cambia requisitos y controles de las licencias de conducir, permite licencia digital y reconoce experiencia para licencias profesionales. Está en primer trámite en la Cámara, con urgencia simple.",
+  "materia": "las licencias de conducir",
+  "resumen": {
+    "problema": [
+      {
+        "texto": "El gobierno sostiene que exigir enseñanza básica completa para las licencias clases B y C no se relaciona con lo necesario para manejar.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Afirma que los plazos de control son iguales para todas las edades.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "También señala que depender de un médico y una municipalidad específicos incide en la demora.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "propone": [
+      {
+        "texto": "Cambia ese requisito por saber leer y escribir en español, para todas las licencias.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Permite pedir licencia en cualquier municipalidad autorizada y presentar certificado de médicos inscritos en un registro nacional.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Los menores de 60 años con licencia no profesional o especial se controlarían cada seis a diez años; los mayores, cada seis.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "texto": "Los choferes profesionales se controlarían cada cinco años, en vez de cuatro.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      },
+      {
+        "texto": "Desde los 18 años, con un curso especial, se podrían obtener las licencias profesionales A-3 y A-5.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "cambia": [
+      {
+        "texto": "Modifica la Ley de Tránsito.",
+        "fuentes": [
+          "f2"
+        ]
+      },
+      {
+        "texto": "Crea reglas para reconocer licencias profesionales extranjeras con tres años de antigüedad y permite la licencia digital.",
+        "fuentes": [
+          "f1",
+          "f2"
+        ]
+      }
+    ],
+    "afecta": [
+      {
+        "texto": "Afecta a quienes piden o tienen licencia, a las municipalidades y a los médicos que certifican.",
+        "fuentes": [
+          "f2"
+        ]
+      }
+    ],
+    "costo": [
+      {
+        "texto": "El informe financiero N° 229, del 24 de noviembre de 2026, señala que el proyecto no tendrá efecto en el presupuesto fiscal.",
+        "fuentes": [
+          "f1"
+        ]
+      },
+      {
+        "texto": "Se aplicaría con el personal y presupuesto vigentes.",
+        "fuentes": [
+          "f1"
+        ]
+      }
+    ],
+    "estado": [
+      {
+        "texto": "El proyecto ingresó el 25 de noviembre de 2026. Está en primer trámite en la Cámara de Diputados, con urgencia simple.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "Pasó a la Comisión de Obras Públicas, Transportes y Telecomunicaciones.",
+        "fuentes": [
+          "f3"
+        ]
+      },
+      {
+        "texto": "La citación de esa comisión para el 1 de diciembre incluye el proyecto.",
+        "fuentes": [
+          "a1"
+        ]
+      }
+    ]
+  },
+  "posiciones": [],
+  "posiciones_sin_registro": "",
+  "encuadre": {},
+  "busqueda_prensa": [
+    "ley licencias de conducir",
+    "control de licencia de conducir",
+    "licencia digital",
+    "licencia profesional 18 años",
+    "homologación licencias extranjeras"
+  ],
+  "fuentes": [
+    {
+      "id": "f1",
+      "titulo": "Dirección de Presupuestos, informe financiero N° 229 del boletín 18.917-15",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19600&tipodoc=mensaje_mocion",
+      "fecha": "2026-11-25",
+      "nota": "Contenido y efecto fiscal."
+    },
+    {
+      "id": "f2",
+      "titulo": "Cámara, oficio N° 731 con el texto del mensaje del boletín 18.917-15",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=37540&tipodoc=ofic",
+      "fecha": "2026-11-25",
+      "nota": "Fundamentos y contenido."
+    },
+    {
+      "id": "f3",
+      "titulo": "Senado, tramitación del boletín 18.917-15",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18917",
+      "fecha": "2026-11-27",
+      "nota": "Etapa, comisión y urgencia."
+    },
+    {
+      "id": "a1",
+      "titulo": "Cámara, citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
+      "fecha": "2026-11-27",
+      "nota": "Sesión citada para el 1 de diciembre de 2026."
+    }
+  ],
+  "consultado": "2026-11-28",
+  "publicado": "2026-11-28",
+  "estado_revision": "pendiente",
+  "revision": "Revisión pendiente. Piloto de prueba: esta ficha la redactó un sistema automático con fuentes públicas el 2026-11-28 y el equipo de Lo Común aún no la revisa. Cada dato enlaza a su fuente."
+}
