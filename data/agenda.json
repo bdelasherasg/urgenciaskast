@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-11-29T04:30-03:00",
+ "actualizado": "2026-11-29T14:54-03:00",
  "desde": "2026-11-29",
  "hasta": "2026-12-12",
  "fuentes": {
   "senado": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:29",
+   "consultado": "2026-11-29T14:53",
    "citaciones": 24,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
@@ -19,13 +19,13 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:29",
+   "consultado": "2026-11-29T14:53",
    "sesiones": 6,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:29",
+   "consultado": "2026-11-29T14:53",
    "sesiones": 7,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
@@ -37,18 +37,18 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:30",
+   "consultado": "2026-11-29T14:54",
    "grupos": 9
   },
   "resultados_senado": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:30",
+   "consultado": "2026-11-29T14:54",
    "sesiones": 26,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones"
   },
   "plazos_indicaciones": {
    "estado": "ok",
-   "consultado": "2026-11-29T04:30",
+   "consultado": "2026-11-29T14:54",
    "plazos": 1,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
