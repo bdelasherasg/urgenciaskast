@@ -1,22 +1,14 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-11-29T21:17-03:00",
+ "actualizado": "2026-11-30T05:35-03:00",
  "conteos": {
-  "urgencias_vigentes": 45,
+  "urgencias_vigentes": 44,
   "discusion_inmediata": 8,
-  "vencen_7_dias": 11,
+  "vencen_7_dias": 10,
   "citaciones_7_dias": 35
  },
  "proximos_vencimientos": [
-  {
-   "boletin": "14309-04",
-   "titulo": "Establece un sistema de subvenciones para la modalidad educativa de reingreso",
-   "sintesis": "Crea una subvención del Estado para la modalidad educativa de reingreso, que atiende a niños y jóvenes fuera del sistema escolar regular. Una comisión mixta debe resolver las diferencias entre Cámara y Senado.",
-   "urgencia": "Suma",
-   "vence": "2026-11-29",
-   "url": "https://urgenciaskast.cl/p/14309-04.html"
-  },
   {
    "boletin": "16300-07",
    "titulo": "Modifica el Código Penal para extender la legítima defensa privilegiada al funcionario militar o policial que actúe en defensa de su persona o derechos, o de los de un tercero, encontrándose en calidad de franco",
@@ -56,6 +48,14 @@
    "urgencia": "Discusión inmediata",
    "vence": "2026-11-30",
    "url": "https://urgenciaskast.cl/p/18584-25.html"
+  },
+  {
+   "boletin": "18585-25",
+   "titulo": "Modifica el Código Procesal Penal y la ley N°19.970, que crea el sistema nacional de registros de ADN, para agilizar las investigaciones penales",
+   "sintesis": "Permite que Carabineros y la Policía de Investigaciones cotejen huellas genéticas con los registros de ADN, función que hoy es exclusiva del Servicio Médico Legal. El Senado lo aprobó en general.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-11-30",
+   "url": "https://urgenciaskast.cl/p/18585-25.html"
   }
  ],
  "agenda": [
