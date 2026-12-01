@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T11:11",
+ "actualizado": "2026-12-01T11:28",
  "fuente": "Tablas de Sala de camara.cl y senado.cl, cargadas por el equipo en el panel",
  "sesiones": [
   {
@@ -455,6 +455,26 @@
   },
   {
    "camara": "Senado",
+   "numero": 90,
+   "fecha": "2026-12-01",
+   "horario": "15:00 a 16:00",
+   "clase": "Especial",
+   "fuente": "Senado, Tabla semanal (copiada)",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del día",
+     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado en su oportunidad, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día martes 1 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de recibir la cuenta pública del Ministerio del Medio Ambiente acerca del estado de avance del Programa de Regulación Ambiental 2024-2025, al 30 de junio de 2026, de conformidad con lo dispuesto en el artículo 7° quinquies de la ley N° 19.300, sobre Bases Generales del Medio Ambiente. A esta sesión se invitará a la señora Ministra del Medio Ambiente.",
+     "boletines": [],
+     "detalle": "",
+     "quorum": "Mayoría Simple"
+    }
+   ],
+   "cargado_por": "bernardo",
+   "leido": "2026-12-01T11:28"
+  },
+  {
+   "camara": "Senado",
    "numero": 91,
    "fecha": "2026-12-01",
    "horario": "16:00 a 20:00",
@@ -628,7 +648,7 @@
     }
    ],
    "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:11"
+   "leido": "2026-12-01T11:28"
   },
   {
    "camara": "Cámara de Diputados",
@@ -789,6 +809,27 @@
   },
   {
    "camara": "Senado",
+   "numero": 92,
+   "fecha": "2026-12-02",
+   "horario": "15:00 a 16:00",
+   "clase": "Especial",
+   "fuente": "Senado, Tabla semanal (copiada)",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del día",
+     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado con esta fecha, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día miércoles 2 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de pronunciarse acerca del oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para nombrar como Consejero del Consejo Directivo del Administrador del Fondo Autónomo de Protección Previsional, al señor Augusto Iglesias Palau, por el período que indica, con informe de la Comisión de Hacienda. (Boletín N° S 2.773-05). Con la urgencia establecida en el párrafo segundo del número 5) del artículo 53 de la Constitución Política de la República.",
+     "boletines": [],
+     "detalle": "",
+     "quorum": "Mayoría Simple",
+     "boletin_senado": "S 2773-05"
+    }
+   ],
+   "cargado_por": "bernardo",
+   "leido": "2026-12-01T11:28"
+  },
+  {
+   "camara": "Senado",
    "numero": 93,
    "fecha": "2026-12-02",
    "horario": "16:00 a 20:00",
@@ -846,7 +887,7 @@
     }
    ],
    "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:11"
+   "leido": "2026-12-01T11:28"
   },
   {
    "camara": "Cámara de Diputados",
