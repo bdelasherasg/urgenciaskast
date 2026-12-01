@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-11-30T22:34+00:00",
+ "actualizado": "2026-12-01T14:08+00:00",
  "leyes": {
   "2026": {
    "anno": 2026,
-   "mes_corte": "septiembre",
+   "mes_corte": "octubre",
    "unidad": "miles de pesos y miles de dólares de cada año",
    "fuente": {
-    "titulo": "Dirección de Presupuestos, datos abiertos: Ley de Presupuestos Inicial y Vigente a Septiembre de 2026 del Gobierno Central - Ley Regular",
-    "url": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-septiembre-de-2026-del-gobierno-central-ley-regular",
-    "archivo_partida": "https://datos.gob.cl/dataset/153cadc5-ded3-415a-8493-ae3a789c3d31/resource/ea63239e-9600-4297-821a-c3ae26461e84/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-septiembre-2026.csv",
-    "archivo_nacional": "https://datos.gob.cl/dataset/153cadc5-ded3-415a-8493-ae3a789c3d31/resource/a311ba71-4625-4a1f-83e3-99721355f6a2/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-septiembre-2026.csv",
+    "titulo": "Dirección de Presupuestos, datos abiertos: Ley de Presupuestos Inicial y Vigente a Octubre de 2026 del Gobierno Central - Ley Regular",
+    "url": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-octubre-de-2026-del-gobierno-central-ley-regular",
+    "archivo_partida": "https://datos.gob.cl/dataset/3e483890-66aa-4508-8afb-c8c639996cbc/resource/1e8221ec-0673-43b6-a01b-ca95fe1c24e6/download/ley-de-presupuestos-inicial-y-vigente_nivel-partida_a-octubre-2026.csv",
+    "archivo_nacional": "https://datos.gob.cl/dataset/3e483890-66aa-4508-8afb-c8c639996cbc/resource/804f9db7-34d3-4900-87a1-c0ed0e8c174c/download/ley-de-presupuestos-inicial-y-vigente_nivel-nacional_a-octubre-2026.csv",
     "publicado": "2026-11-30"
    },
    "total": {
     "dolares": {
      "inicial": 12368541,
-     "vigente": 12551249
+     "vigente": 12726249
     },
     "pesos": {
      "inicial": 94807997715,
-     "vigente": 96608348300
+     "vigente": 97599772918
     }
    },
    "partidas": {
@@ -27,7 +27,7 @@
      "nombre": "PRESIDENCIA DE LA REPÚBLICA",
      "pesos": {
       "inicial": 23551017,
-      "vigente": 23509904
+      "vigente": 23935579
      }
     },
     "02": {
@@ -41,21 +41,21 @@
      "nombre": "PODER JUDICIAL",
      "pesos": {
       "inicial": 761216544,
-      "vigente": 808376000
+      "vigente": 829133680
      }
     },
     "04": {
      "nombre": "CONTRALORÍA GENERAL DE LA REPÚBLICA",
      "pesos": {
       "inicial": 117176338,
-      "vigente": 123042766
+      "vigente": 140648149
      }
     },
     "05": {
      "nombre": "MINISTERIO DEL INTERIOR",
      "pesos": {
       "inicial": 722959366,
-      "vigente": 1108971151
+      "vigente": 1299923647
      }
     },
     "06": {
@@ -66,35 +66,35 @@
      },
      "pesos": {
       "inicial": 107791085,
-      "vigente": 107394121
+      "vigente": 108244121
      }
     },
     "07": {
      "nombre": "MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO",
      "pesos": {
       "inicial": 1619843493,
-      "vigente": 1568547772
+      "vigente": 1569550095
      }
     },
     "08": {
      "nombre": "MINISTERIO DE HACIENDA",
      "pesos": {
       "inicial": 784274970,
-      "vigente": 823717432
+      "vigente": 830427734
      }
     },
     "09": {
      "nombre": "MINISTERIO DE EDUCACIÓN",
      "pesos": {
       "inicial": 17482756263,
-      "vigente": 18622831950
+      "vigente": 18633936622
      }
     },
     "10": {
      "nombre": "MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS",
      "pesos": {
       "inicial": 1537414112,
-      "vigente": 1586155985
+      "vigente": 1745455777
      }
     },
     "11": {
@@ -105,42 +105,42 @@
      },
      "pesos": {
       "inicial": 2241624529,
-      "vigente": 2309539106
+      "vigente": 2321260528
      }
     },
     "12": {
      "nombre": "MINISTERIO DE OBRAS PÚBLICAS",
      "pesos": {
       "inicial": 4389970638,
-      "vigente": 4649141647
+      "vigente": 4662228601
      }
     },
     "13": {
      "nombre": "MINISTERIO DE AGRICULTURA",
      "pesos": {
       "inicial": 1019695771,
-      "vigente": 1133353056
+      "vigente": 1172681686
      }
     },
     "14": {
      "nombre": "MINISTERIO DE BIENES NACIONALES",
      "pesos": {
       "inicial": 61603249,
-      "vigente": 62944817
+      "vigente": 63086301
      }
     },
     "15": {
      "nombre": "MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL",
      "pesos": {
       "inicial": 16875755609,
-      "vigente": 16843517230
+      "vigente": 16877682390
      }
     },
     "16": {
      "nombre": "MINISTERIO DE SALUD",
      "pesos": {
       "inicial": 17251054647,
-      "vigente": 18446751923
+      "vigente": 19776434077
      }
     },
     "17": {
@@ -154,28 +154,28 @@
      "nombre": "MINISTERIO DE VIVIENDA Y URBANISMO",
      "pesos": {
       "inicial": 6673426789,
-      "vigente": 6542952616
+      "vigente": 6557766627
      }
     },
     "19": {
      "nombre": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
      "pesos": {
       "inicial": 1872061911,
-      "vigente": 1823675130
+      "vigente": 1884830308
      }
     },
     "20": {
      "nombre": "MINISTERIO SECRETARÍA GENERAL DE GOBIERNO",
      "pesos": {
       "inicial": 41049208,
-      "vigente": 40188065
+      "vigente": 40536932
      }
     },
     "21": {
      "nombre": "MINISTERIO DE DESARROLLO SOCIAL Y FAMILIA",
      "pesos": {
       "inicial": 1462658956,
-      "vigente": 1537538305
+      "vigente": 1542348528
      }
     },
     "22": {
@@ -189,35 +189,35 @@
      "nombre": "MINISTERIO PÚBLICO",
      "pesos": {
       "inicial": 295374855,
-      "vigente": 299046323
+      "vigente": 309143812
      }
     },
     "24": {
      "nombre": "MINISTERIO DE ENERGÍA",
      "pesos": {
       "inicial": 155706375,
-      "vigente": 159512904
+      "vigente": 161859494
      }
     },
     "25": {
      "nombre": "MINISTERIO DEL MEDIO AMBIENTE",
      "pesos": {
       "inicial": 96584129,
-      "vigente": 97183484
+      "vigente": 100522786
      }
     },
     "26": {
      "nombre": "MINISTERIO DEL DEPORTE",
      "pesos": {
       "inicial": 191442202,
-      "vigente": 196568836
+      "vigente": 199064830
      }
     },
     "27": {
      "nombre": "MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO",
      "pesos": {
       "inicial": 91388530,
-      "vigente": 91230312
+      "vigente": 92071934
      }
     },
     "28": {
@@ -238,14 +238,14 @@
      "nombre": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
      "pesos": {
       "inicial": 588755955,
-      "vigente": 607849767
+      "vigente": 604999767
      }
     },
     "31": {
      "nombre": "FINANCIAMIENTO GOBIERNOS REGIONALES",
      "pesos": {
       "inicial": 1900047503,
-      "vigente": 1912565171
+      "vigente": 1914763601
      }
     },
     "32": {
@@ -259,11 +259,11 @@
      "nombre": "TESORO PÚBLICO",
      "dolares": {
       "inicial": 12358217,
-      "vigente": 12518342
+      "vigente": 12693342
      },
      "pesos": {
       "inicial": 86762289424,
-      "vigente": 86841804295
+      "vigente": 87738919076
      }
     }
    }

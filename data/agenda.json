@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-30T19:36-03:00",
- "desde": "2026-11-30",
- "hasta": "2026-12-13",
+ "actualizado": "2026-12-01T11:10-03:00",
+ "desde": "2026-12-01",
+ "hasta": "2026-12-14",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
    "detalle": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1: HTTP Error 403: Forbidden",
-   "conservadas": 24,
+   "conservadas": 17,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
    "estado": "asistida",
-   "consultado": "2026-11-27T10:34",
-   "citaciones": 24,
+   "consultado": "2026-12-01T11:08",
+   "citaciones": 28,
    "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-50: HTTP Error 403: Forbidden",
    "control": [],
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
@@ -20,7 +20,7 @@
   "sala_camara": {
    "estado": "sin_actualizar",
    "detalle": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026: HTTP Error 503: Service Unavailable; https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarLegislaturaActual: HTTP Error 503: Service Unavailable; https://tramitacion.senado",
-   "conservadas": 6,
+   "conservadas": 5,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -31,9 +31,9 @@
   },
   "tabla_sala": {
    "estado": "asistida",
-   "tablas": 6,
-   "creadas": 8,
-   "sin_tabla": 7
+   "tablas": 5,
+   "creadas": 9,
+   "sin_tabla": 6
   },
   "votaciones_camara": {
    "estado": "sin_actualizar",
@@ -51,186 +51,14 @@
  },
  "sesiones": [
   {
-   "fecha": "2026-11-30",
-   "hora": "10:00",
-   "horario": "10:00 a 13:45",
-   "camara": "Senado",
-   "organo": "Comisión de Hacienda",
-   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
-   "materias": [
-    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
-   ],
-   "boletines": [
-    "18643-05"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "10:30",
-   "horario": "10:30 a 12:00",
-   "camara": "Senado",
-   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-   "lugar": "Sala N° 1 del ex edificio Congreso Nacional, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 17637-07 ) Continuar con el estudio del proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).",
-    "A esta sesión han sido invitados el Fiscal Nacional del Ministerio Público, señor Ángel Valencia, y los profesores de Derecho Penal, señoras Rocío Lorca y Tatiana Vargas, y señores José Luis Guzmán, Héctor Hernández, Alejandro Leiva y Francisco Maldonado."
-   ],
-   "boletines": [
-    "17637-07"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "11:00",
-   "horario": "11:00 a 12:30",
-   "camara": "Senado",
-   "organo": "Comisión de la Mujer y Equidad de Género",
-   "lugar": "Sala de Sesiones Ex Congreso Santiago",
-   "materias": [
-    "1.- Para tomar conocimiento de las medidas adoptadas por las Fuerzas Armadas, y de Orden y Seguridad Pública, respecto de las denuncias por acoso y abuso sexual de las que se ha tenido conocimiento público.",
-    "Se ha invitado especialmente a representantes de la Armada de Chile, del Ejército de Chile; de la Fuerza Aérea de Chile; de la Policía de Investigaciones y de Carabieneros de Chile."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "12:00",
-   "horario": "12:00 a 23:55",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 100,
-   "clase": "Ordinaria",
-   "tabla": "por_confirmar",
-   "id_camara": "4860",
-   "celebrada": false,
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "12:00",
-   "horario": "12:00 a 13:30",
-   "camara": "Senado",
-   "organo": "Comisión de Gobierno, Descentralización y Regionalización",
-   "lugar": "Salón de los Presidentes, Santiago",
-   "materias": [
-    "1.- Recibir en audiencia al Ministro del Interior, señor Claudio Alvarado; al Subsecretario del Interior, señor Máximo Pavez y al Director del Servicio Nacional de Migraciones, señor Frank Sauerbaum, con el fin de tomar conocimiento de la situación y estado actual de las expulsiones de inmigrantes.",
-    "2.- ( Bol.N° 18338-06 ) Escuchar exposiciones sobre el proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios (Boletines N°s 18.338-06; 17.211-06; 18.020-06, y 17.790-06, refundidos)."
-   ],
-   "boletines": [
-    "17211-06",
-    "17790-06",
-    "18020-06",
-    "18338-06"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:00",
-   "horario": "15:00 a 17:00",
-   "camara": "Senado",
-   "organo": "Comisión de Minería y Energía",
-   "lugar": "Sala de Sesiones, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 18821-08 ) Modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres.",
-    "A esta sesión fueron especialmente invitados la Ministra de Energía, señora Ximena Rincón; el Subsecretario de Transportes, señor Martín Mackenna; el Presidente de la Asociación de Vehículos Eléctricos de Chile A.G., señor Rodrigo Salcedo; el Gerente General de COPEC, señor Arturo Natho, y el Dr. Matías Díaz, Director del Departamento de Ingeniería Eléctrica de la Universidad de Santiago de Chile."
-   ],
-   "boletines": [
-    "18821-08"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "15:30",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Control del Sistema de Inteligencia del Estado",
-   "lugar": "Sala Pedro Pablo Álvarez-Salamanca",
-   "materias": [
-    "Recibir los informes de los organismos que se señalan enseguida, sobre el cumplimiento de los objetivos generales para los cuales están destinados los gastos reservados correspondiente al primer semestre de 2026:",
-    "- Ministerio de Seguridad Pública, en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863; en la ley N°21.730, que creó el Ministerio de Seguridad Pública, y el decreto supremo N°349, de 2025, del Ministerio de Hacienda, que creó la partida presupuestaria 32, capítulo 01, programa 01, subtítulo 22, glosa 03 que entrega recursos para gastos reservados a la Subsecretaría de Seguridad Pública.",
-    "- Agencia Nacional de Inteligencia (ANI) en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863.",
-    "Se ha invitado al señor Ministro de Seguridad Pública y a la señora Subsecretaria de Seguridad Pública.",
-    "Se ha invitado al señor Director de la Agencia."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "15:30 a 17:00",
-   "camara": "Senado",
-   "organo": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
-   "lugar": "Salón de Los Presidentes, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 12712-24 ) Continuar la discusión en particular del proyecto de ley, en segundo trámite constitucional, de Patrimonio Cultural (Boletín N° 12.712-24)."
-   ],
-   "boletines": [
-    "12712-24"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "Desde 15:30",
-   "camara": "Senado",
-   "organo": "Comisión de Hacienda",
-   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
-   "materias": [
-    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
-   ],
-   "boletines": [
-    "18643-05"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
    "fecha": "2026-12-01",
    "hora": "08:30",
-   "horario": "08:30",
+   "horario": "08:30 a 09:50",
    "camara": "Cámara de Diputados",
    "organo": "Comisión Especial Investigadora (CEI 12) Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
-   "lugar": "Sala Arturo Longton Guerrero",
+   "lugar": "Sala Arturo Longton Guerrero, tercer nivel (Presencial)",
    "materias": [
-    "Sesión ordinaria citada con objeto de escuchar, sobre la materia de la investigación, a la directora (S) del Servicio Nacional del Consumidor (SERNAC), señora Carolina González Venegas.",
-    "* Directora (S) del SERNAC."
+    "Sesión ordinaria citada con objeto de escuchar, sobre la materia de la investigación, a la directora (S) del Servicio Nacional del Consumidor (SERNAC), señora Carolina González Venegas. * Directora (S) del SERNAC."
    ],
    "boletines": [],
    "estado": "citada",
@@ -242,13 +70,12 @@
   {
    "fecha": "2026-12-01",
    "hora": "08:30",
-   "horario": "08:30",
+   "horario": "08:30 a 09:50",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión Especial Investigadora (CEI 13) Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas…",
-   "lugar": "Sala Ramón Pérez Opazo",
+   "organo": "Comisión Especial Investigadora (CEI 13) Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido ",
+   "lugar": "Sala Ramón Pérez Opazo, tercer nivel (Presencial)",
    "materias": [
-    "Tratar materias relacionas con el mandato que dio origen a esta instancia (CEI 13).",
-    "Para estos efectos se ha citado al Coordinador de Asesores del Gabinete Presidencial, señor Cristián Valenzuela Bustos; al Director de la Secretaría de Comunicaciones del Ministerio Secretaría General de Gobierno, señor Felipe Costabal González; al Presidente del Directorio de Codelco, señor Bernardo Fontaine Talavera y se ha invitado al periodista de investigación, señor Nicolás Sepúlveda Gambi."
+    "Tratar materias relacionas con el mandato que dio origen a esta instancia (CEI 13). Para estos efectos se ha citado al Coordinador de Asesores del Gabinete Presidencial, señor Cristián Valenzuela Bustos; al Director de la Secretaría de Comunicaciones del Ministerio Secretaría General de Gobierno, señor Felipe Costabal González; al Presidente del Directorio de Codelco, señor Bernardo Fontaine Talavera y se ha invitado al periodista de investigación, señor Nicolás Sepúlveda Gambi."
    ],
    "boletines": [],
    "estado": "citada",
@@ -260,13 +87,12 @@
   {
    "fecha": "2026-12-01",
    "hora": "08:30",
-   "horario": "08:30",
+   "horario": "08:30 a 09:50",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión Especial Investigadora (CEI 14) fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad",
-   "lugar": "Sala Juan Lobos Krause",
+   "organo": "Comisión Especial Investigadora (CEI 14) fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026",
+   "lugar": "Sala Juan Lobos Krause, tercer nivel (Presencial)",
    "materias": [
-    "tratar las materias propias de la investigación encomendada a la comisión.",
-    "Para tales efectos se encuentran invitados:",
+    "tratar las materias propias de la investigación encomendada a la comisión. Para tales efectos se encuentran invitados:",
     "1.- El Superintendente de Pensiones, señor Joaquín Cortes Huerta.",
     "2.- El Presidente de la Asociación de AFP de Chile, señor León Fernández de Castro Peñafiel.",
     "3.- El Ex Superintendente de Pensiones, señor Osvaldo Macías Muñoz."
@@ -359,11 +185,11 @@
   },
   {
    "fecha": "2026-12-01",
-   "hora": "10:15",
-   "horario": "10:15",
+   "hora": "10:30",
+   "horario": "10:30 a 12:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
-   "lugar": "Sala Francisco Bulnes Sanfuentes",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
    "materias": [
     "continuar con la discusión de los proyectos de ley refundidos relativos a la reforma del Instituto Nacional de Derechos Humanos (boletines N° 18574-17 y 18331-17).",
     "Para este objeto se acordó recibir al representante de la Agrupación Yo apoyo a Carabineros, señor Carlos Capurro y al director de la Escuela de Derecho de la Universidad de Talca, señor Gabriel Enrique Celis Danzinger."
@@ -404,10 +230,10 @@
   {
    "fecha": "2026-12-01",
    "hora": "11:00",
-   "horario": "11:00",
+   "horario": "11:00 a 12:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Ética y Transparencia",
-   "lugar": "Sala Pedro Pablo Álvarez-Salamanca",
+   "lugar": "Sala Pedro Pablo Álvarez-Salamanca, tercer nivel (Presencial)",
    "materias": [
     "tratar materias propias de su competencia."
    ],
@@ -491,10 +317,10 @@
   {
    "fecha": "2026-12-01",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Agricultura, Silvicultura y Desarrollo Rural",
-   "lugar": "Sala Pedro Pablo Álvarez-Salamanca",
+   "lugar": "Sala Pedro Pablo Álvarez-Salamanca, tercer nivel (Presencial)",
    "materias": [
     "Iniciar el estudio del Proyecto de ley iniciado en moción de la diputada señora Naveillan; y de los diputados señores Verdugo y Karlezi, que \"Modifica el Código de Comercio con el objeto de establecer un plazo perentorio para la inspección técnica presencial que deben realizar las compañías de seguro en caso de los siniestros agrícolas que se indican y consagrar una presunción legal en favor del asegurado\". Boletín N° 18.720-01.",
     "Continuar con la votación particular de los proyectos de ley sobre perros asilvestrados o ferales, correspondiente a los boletines 16.962-01, 18.269-01 y 18.400-01, refundidos."
@@ -514,13 +340,31 @@
   {
    "fecha": "2026-12-01",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
+   "materias": [
+    "Comenzar la discusión general del proyecto que modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía, boletín N° 18.903-07, urgencia suma. Han sido invitados los Ministros de Justicia y Derechos Humanos y Secretario General de la Presidencia."
+   ],
+   "boletines": [
+    "18903-07"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Deportes y Recreación",
-   "lugar": "Sala Octavio Jara Wolff",
+   "lugar": "Sala Octavio Jara Wolff, tercer nivel (Presencial)",
    "materias": [
-    "Continuar con la discusión general del proyecto de ley, iniciado en Mensaje de S.E. el Presidente de la República, que modifica el Capítulo VI del Título II del Libro I del Código del Trabajo, para ampliar la relación especial de trabajo a deportistas de modalidades o especialidades deportivas distintas al fútbol profesional, correspondiente al boletín N° 18730-29, con urgencia calificada de “simple”.",
-    "Para tales efectos, se encuentran invitados la Presidenta de la Asociación Nacional de Jugadoras de Fútbol Femenino (ANJUFF), doña Javiera Moreno Silva; el Presidente de la Federación Chilena de Balonmano, don Elizardo Vera Flores; la Presidenta de la Comisión de Deportistas (DAR Chile), doña Francisca Crovetto Chadid; el Presidente de la Federación Deportiva Nacional de Rugby, don Cristian Rudloff Gamarra, y el Presidente de la Federación de Vóleibol de Chile (Fevochi), don Jorge Pino Madrid."
+    "Continuar con la discusión general del proyecto de ley, iniciado en Mensaje de S.E. el Presidente de la República, que modifica el Capítulo VI del Título II del Libro I del Código del Trabajo, para ampliar la relación especial de trabajo a deportistas de modalidades o especialidades deportivas distintas al fútbol profesional, correspondiente al boletín N° 18730-29, con urgencia calificada de “simple”. Para tales efectos, se encuentran invitados la Presidenta de la Asociación Nacional de Jugadora"
    ],
    "boletines": [
     "18730-29"
@@ -534,17 +378,15 @@
   {
    "fecha": "2026-12-01",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Educación",
-   "lugar": "Sala de Conferencias Inés Enríquez",
+   "lugar": "Sala de Conferencias Inés Enríquez, segundo nivel (Presencial)",
    "materias": [
-    "Sesión ordinaria citada con objeto de ocuparse de los siguientes asuntos:",
+    "Sesión ordinaria citada con objeto de ocuparse de los siguientes asuntos: * Los indicados en la citación.",
     "1) De 15:00 a 16:30 horas: Continuar con la votación en particular del proyecto de ley, de origen en moción de los diputados y diputadas Paz Charpentier (A), José Kast, Hans Marowski, Ricardo Neumann, Javier Olivares y Javiera Rodríguez, que modifica la ley N° 20.370, general de educación, para regular a los apoderados en el sistema educacional chileno (boletín N° 18461-04), en primer trámite constitucional.",
     "La Comisión ha invitado al subsecretario de Educación, señor Daniel Rodríguez Morales.",
-    "2) De 16:30 a 17:00 horas:",
-    "Recibir en audiencia a los delegados nacionales de la carrera de Derecho de la Universidad La República, señores Rosa Durán, Elizabeth Medel y Rodrigo Norambuena, con el objeto de conocer la situación que afecta a los estudiantes y egresados de dicha institución de educación superior, a raíz de su proceso de cierre.",
-    "* Los indicados en la citación."
+    "2) De 16:30 a 17:00 horas: Recibir en audiencia a los delegados nacionales de la carrera de Derecho de la Universidad La República, señores Rosa Durán, Elizabeth Medel y Rodrigo Norambuena, con el objeto de conocer la situación que afecta a los estudiantes y egresados de dicha institución de educación superior, a raíz de su proceso de cierre."
    ],
    "boletines": [
     "18461-04"
@@ -558,21 +400,21 @@
   {
    "fecha": "2026-12-01",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
-   "lugar": "Sala Arturo Longton Guerrero",
+   "lugar": "Sala Arturo Longton Guerrero, tercer nivel (Presencial)",
    "materias": [
-    "Rehabilita la nacionalidad chilena a don Alex Pedro Zarzuri Cortés (Bol 17.543-06) Rehabilita la nacionalidad chilena a don Mauricio Lobos Fernández (Bol 17.544-06) Rehabilita la nacionalidad chilena a don Jorge Andrés Vergara Montero (Bol 17.551-06) Rehabilita la nacionalidad chilena a doña Leila Andrea Georgi ( B o l 17.649-06) Rehabilita la nacionalidad chilena a doña Irma Braschkat ( B o l 17.650-06) Rehabilita la nacionalidad chilena a doña Alejandra Iglesias Rivera ( B o l 17.803-06) Rehab",
-    "Continuar la discusión general del proyecto de ley, de origen en moción, en primer trámite constitucional, de los diputados señores Andrés Celis y Eduardo Durán; y de las diputadas señoras Claudia Mora, Ximena Ossandón (A), Andrea Parra, Joanna Pérez y Natalia Romero, que modifica el Decreto Ley N°3.063, de 1979, sobre rentas municipales para establecer el carácter obligatorio del otorgamiento de patentes provisorias en los casos que indica (Boletín N° 18.769-06).",
-    "Continuar la discusión general del proyecto de ley, de origen en moción, en primer trámite constitucional y reglamentario, que modifica la ley N °18.695, orgánica constitucional de Municipalidades, con el objeto de facultar a dichas entidades para requerir la clausura temporal de inmuebles que constituyan focos reiterados de incivilidades graves (Boletín N° 18.655-06).",
-    "Proyecto de ley que interpreta la Constitución Política de la República para fijar el sentido y alcance del inciso final del artículo 11 (Bol N°18.736-07).",
-    "Para esta iniciativa ha sido invitado el Presidente de Asociación Chilena de Municipalidades, señor Gustavo Alessandri Bascuñán.",
-    "Respecto de este proyecto, han sido invitados:",
-    "-el Ministro de Seguridad Pública, señor Carlos Martín Arrau García-Huidobro; y por su intermedio el Subsecretario de Prevención del Delito, señor Gonzalo Guerrero Valle.",
-    "- los alcaldes de las municipalidades de Estación Central, señor Felipe Muñoz Vallejos; y de Santiago, señor Mario Desbordes Jiménez;",
-    "-el Presidente de la Asociación Chilena de Municipalidades (AChM), señor Gustavo Alessandri Bascuñán;",
-    "-el Presidente de la Asociación de Municipalidades de Chile (AMUCH), señor José Manuel Palacios;"
+    "Rehabilita la nacionalidad chilena a don Alex Pedro Zarzuri Cortés (Bol 17.543-06)",
+    "Rehabilita la nacionalidad chilena a don Mauricio Lobos Fernández (Bol 17.544-06)",
+    "Rehabilita la nacionalidad chilena a don Jorge Andrés Vergara Montero (Bol 17.551-06)",
+    "Rehabilita la nacionalidad chilena a doña Leila Andrea Georgi (Bol 17.649-06)",
+    "Rehabilita la nacionalidad chilena a doña Irma Braschkat (Bol 17.650-06)",
+    "Rehabilita la nacionalidad chilena a doña Alejandra Iglesias Rivera (Bol 17.803-06)",
+    "Rehabilita la nacionalidad chilena a doña Fabiola Evelyn Delgado Quinteros (Bol 17.830-06)",
+    "Rehabilita la nacionalidad chilena al señor Alex Cristián De Kartzow Montt (Bol 17.900-17)",
+    "Rehabilita la nacionalidad chilena a doña Karen Parada Figueroa-Lange (Bol 17.905-06)",
+    "Rehabilita la nacionalidad chilena a la señora Cecilia del Carmen Salgado Alfaro (Bol 18.081-17)"
    ],
    "boletines": [
     "17543-06",
@@ -600,13 +442,12 @@
   {
    "fecha": "2026-12-01",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana",
-   "lugar": "Sala Manuel Bustos Huerta",
+   "lugar": "Sala Manuel Bustos Huerta, tercer nivel (Presencial)",
    "materias": [
-    "La sesión tiene por objeto recibir en audiencia al Director del Instituto Antártico Chileno (INACH), a fin de abordar los efectos del calentamiento global y sus causas en el territorio antártico nacional.",
-    "- El señor Director del Instituto Antártico Chileno (INACH), don Gino Casassa Rogazinski."
+    "La sesión tiene por objeto recibir en audiencia al Director del Instituto Antártico Chileno (INACH), a fin de abordar los efectos del calentamiento global y sus causas en el territorio antártico nacional. - El señor Director del Instituto Antártico Chileno (INACH), don Gino Casassa Rogazinski."
    ],
    "boletines": [],
    "estado": "citada",
@@ -688,15 +529,13 @@
   {
    "fecha": "2026-12-01",
    "hora": "17:30",
-   "horario": "17:30",
+   "horario": "17:30 a 19:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Defensa Nacional",
-   "lugar": "Sala N° 408",
+   "lugar": "Sala N° 408, cuarto nivel (Presencial)",
    "materias": [
-    "Continuar la discusión y votación en segundo trámite constitucional y segundo trámite reglamentario, del proyecto de ley iniciado en mensaje que “Crea la Comisión de Comercio Estratégico y regula la exportación de material de uso dual y de defensa y otras materias que indica.\". BOLETÍN N° 14773-02(S). Urgencia simple.",
-    "Continuar la tramitación en general del proyecto de ley iniciado en moción, en primer trámite constitucional y reglamentario, que ''Modifica las sanciones a los delitos de espionaje y protege la información estratégica del Estado''. BOLETÍN N° 18530-02. Urgencia simple.",
-    "Se ha invitado al señor Ministro de Relaciones Exteriores.",
-    "Se ha invitado al señor Ministro de Defensa Nacional. Asimismo, se ha invitado al Jefe del Centro de Estudios Estratégicos de la Academia de Guerra, o a quien designe en su representación, y al académico señor Francisco Javier Bedecarratz de la Universidad Autónoma de Chile . La Comisión acordó votar en general este proyecto de ley antes del término de la sesión."
+    "Continuar la discusión y votación en segundo trámite constitucional y segundo trámite reglamentario, del proyecto de ley iniciado en mensaje que “Crea la Comisión de Comercio Estratégico y regula la exportación de material de uso dual y de defensa y otras materias que indica.\". BOLETÍN N° 14773-02(S). Urgencia simple. Se ha invitado al señor Ministro de Relaciones Exteriores.",
+    "Continuar la tramitación en general del proyecto de ley iniciado en moción, en primer trámite constitucional y reglamentario, que ''Modifica las sanciones a los delitos de espionaje y protege la información estratégica del Estado''. BOLETÍN N° 18530-02. Urgencia simple. Se ha invitado al señor Ministro de Defensa Nacional. Asimismo, se ha invitado al Jefe del Centro de Estudios Estratégicos de la Academia de Guerra, o a quien designe en su representación, y al académico señor Francisco Javier Be"
    ],
    "boletines": [
     "14773-02",
@@ -711,21 +550,60 @@
   {
    "fecha": "2026-12-01",
    "hora": "17:30",
-   "horario": "17:30",
+   "horario": "17:30 a 19:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+   "lugar": "Sala Ramón Pérez Opazo, tercer nivel (Presencial)",
+   "materias": [
+    "Comenzar la discusión general del proyecto de ley iniciado en moción de los diputados señores Javier Olivares, Patricio Briones, Alex Nahuelquin y Juan Valenzuela, y de las diputadas señoras Lilian Betancurt, Flor Contreras, Tamara Ramírez, Paula Olmos, Zandra Parisi y Pamela Jiles, que modifica las leyes N° 19.496, sobre protección de los derechos de los consumidores, y N° 18.290, de Tránsito, para garantizar la alternativa de pago presencial por el servicio de estacionamiento en la vía pública",
+    "Para tales efectos se encuentran invitados el autor de la moción, diputado señor Javier Olivares; el Ministro de Economía, Fomento y Turismo, señor Daniel Mas, y el Ministro de Transportes y Telecomunicaciones, señor Louis de Grange.",
+    "NOTA: Se recuerda que el plazo para la formulación de indicaciones al proyecto de ley, iniciado en mensaje de S.E. el Presidente de la República, que fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción (CORFO) para participar como aportante en fondos de fondos y en fondos de capital de riesgo, boletín N° 18819-03, vence el viernes 11 de diciembre de 2026, a las 12:00 horas (medio día)."
+   ],
+   "boletines": [
+    "18513-03",
+    "18819-03"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "17:30",
+   "horario": "17:30 a 19:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Emergencia, Desastres y Bomberos",
+   "lugar": "Sala N° 410, cuarto nivel (Presencial)",
+   "materias": [
+    "Con el objeto de continuar analizando el tema de los tornados en Chile, específicamente en lo que compete a Bomberos de Chile. A esta sesión han sido invitados el abogado asesor jurídico de Bomberos de Chile, señor Fernando Recio Palma; el jefe del grupo de Búsqueda y Rescate de dicha institución en Puerto Montt, señor Víctor Henríquez Flores; y el Punto Focal Nacional Adjunto, señor Marcos Peñailillo Peñailillo."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "17:30",
+   "horario": "17:30 a 19:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Obras Públicas, Transportes y Telecomunicaciones",
-   "lugar": "Sala de Conferencias Inés Enríquez",
+   "lugar": "Sala de Conferencias Inés Enríquez, segundo nivel (Presencial)",
    "materias": [
     "Proyecto de Ley con urgencia calificada de simple, que perfecciona la Ley N°21.473, sobre publicidad visible desde caminos, vías o espacios públicos, en el sentido de facilitar la instalación de elementos publicitarios. Boletín N°17.820-09. Plazo de indicaciones: vence el 14 de diciembre 2026 a las 12:00 horas.",
-    "Proyecto iniciado en moción de los diputados señores Riquelme, Sánchez, Kunstmann, Menchaca, Vergara, Ross; Kast, don José Antonio, y Lorca; y de la diputada señora Del Real, con urgencia calificada de simple, que \"modifica la ley N°18.290, de Tránsito, con el objeto de elevar las sanciones por alteración de sistemas de escape y emisiones de vehículos motorizados\".",
-    "Proyectos refundidos:",
-    "Boletín N°18680-15, Boletí n N°18729-15, y Boletín N°18744-15. Plazo de indicaciones: vence el 14 de diciembre 2026 a las 12:00 horas.",
+    "Proyecto iniciado en moción de los diputados señores Riquelme, Sánchez, Kunstmann, Menchaca, Vergara, Ross; Kast, don José Antonio, y Lorca; y de la diputada señora Del Real, con urgencia calificada de simple, que \"modifica la ley N°18.290, de Tránsito, con el objeto de elevar las sanciones por alteración de sistemas de escape y emisiones de vehículos motorizados\". Proyectos refundidos: Boletín N°18680-15, Boletín N°18729-15, y Boletín N°18744-15. Plazo de indicaciones: vence el 14 de diciembre",
     "Mensaje de S. E. el Presidente de la República, con urgencia calificada de simple, por el cual da inicio a la tramitación del proyecto que \"modifica el decreto con fuerza de ley N°1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor\". Boletín N°18917-15.",
     "Se encuentra invitado el Biministro de Obras Públicas, Transportes y Telecomunicaciones.",
     "Moción, copatrocinada por los congresistas Alejandro Bernales, Felipe Camaño, Pier Karlezi, Patricio Pinilla (A) y Cristián Tapia, que establece un régimen transitorio de exención de sanciones para conductores de aplicaciones de transporte remunerado de pasajeros, hasta la entrada en vigencia de la ley N°21.553. Boletín N°18.223-15.",
     "Se encuentran invitados el Biministro de Obras Públicas, Transportes y Telecomunicaciones; el Diputado Patricio Pinilla Valencia, autor del proyecto; y los representantes del Sindicato de Conductores de Aplicaciones de Chile, SINCAPP.",
     "Proyecto de ley que \"Modifica la Ley General de Telecomunicaciones en materia de asignación de direcciones IP y deber de información de los proveedores de acceso a Internet\". Boletín N°16858-15.",
-    "Se encuentra invitado el Diputado Luis Pardo Sáinz, y la Subsecretaria de Telecomunicaciones, señora Romina Garrido Iglesias."
+    "Se encuentra invitado el Diputado Luis Pardo Sáinz, y la Subsecretaria de Telecomunicaciones, señora Romina Garrido Iglesias.",
+    "Moción de la Diputada Catalina del Real, que modifica la ley del Tránsito con el objeto de regular el uso de ciclos eléctricos, establecer exigencias a comercializadoras y plataformas de arriendos, crear una nueva categoría de cliclos eléctricos de alta velocidad y establece un seguro especial. Boletín N°18829-15.",
+    "Se encuentran invitados el Biministro de Obras Públicas, Transportes y Telecomunicaciones; CONASET, y representante de las empresas propietarias y operadoras de scooters eléctricos en Chile."
    ],
    "boletines": [
     "16858-15",
@@ -746,14 +624,13 @@
   {
    "fecha": "2026-12-01",
    "hora": "17:30",
-   "horario": "17:30",
+   "horario": "17:30 a 19:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Personas Mayores y Discapacidad",
-   "lugar": "Sala Octavio Jara Wolff",
+   "lugar": "Sala Octavio Jara Wolff, tercer nivel (Presencial)",
    "materias": [
-    "iniciar la discusión en particular del proyecto de ley que \"Modifica la ley N° 20.422, sobre igualdad de oportunidades e inclusión social de personas con discapacidad, para especificar el deber de señalización auditiva de estaciones y paradas en los servicios de transporte público.\". Boletín N° 18509-35.",
-    "Para este objeto se ha invitado a la ministra de Desarrollo Social y Familia;",
-    "al ministro de Transportes y Telecomunicaciones; al Director Nacional del Servicio de Registro Civil e Identificación, y al director de Senadis."
+    "Iniciar la discusión en particular del proyecto de ley que \"Modifica la ley N° 20.422, sobre igualdad de oportunidades e inclusión social de personas con discapacidad, para especificar el deber de señalización auditiva de estaciones y paradas en los servicios de transporte público.\". Boletín N° 18509-35.",
+    "Para este objeto se ha invitado a la ministra de Desarrollo Social y Familia; al ministro de Transportes y Telecomunicaciones; al Director Nacional del Servicio de Registro Civil e Identificación, y al director de Senadis."
    ],
    "boletines": [
     "18509-35"
@@ -767,14 +644,15 @@
   {
    "fecha": "2026-12-01",
    "hora": "17:30",
-   "horario": "17:30",
+   "horario": "17:30 a 19:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Salud",
-   "lugar": "Sala Juan Lobos Krause",
+   "lugar": "Sala Juan Lobos Krause, tercer nivel (Presencial)",
    "materias": [
     "1.- Continuar la discusión, y votación en general, del proyecto de ley que \"Modifica el Código Sanitario en materia de rotulación y etiquetado del recurso jurel\". Boletín N° 17.800-11. Urgencia Simple.",
     "Iniciar discusión del proyecto de ley que prohíbe y sanciona la realización de intervenciones quirúrgicas u hormonales en menores de dieciocho años, que tengan por objeto afirmar su identificación con el sexo opuesto. Boletín N° 18.041-18.",
-    "Iniciar discusión del proyecto de ley que dispone estándares de resistencia estructural, gestión de riesgos y mantención para las ambulancias terrestres. Boletines refundidos N°s 18.497-11 y 18.854-11 Iniciar discusión del proyecto de ley que establece medidas de protección para las personas con enfermedad celiaca en materia de información, alimentación segura y no discriminación. Boletín N°18.839-11"
+    "Iniciar discusión del proyecto de ley que dispone estándares de resistencia estructural, gestión de riesgos y mantención para las ambulancias terrestres. Boletines refundidos N°s 18.497-11 y 18.854-11",
+    "Iniciar discusión del proyecto de ley que establece medidas de protección para las personas con enfermedad celiaca en materia de información, alimentación segura y no discriminación. Boletín N°18.839-11"
    ],
    "boletines": [
     "17800-11",
@@ -792,10 +670,10 @@
   {
    "fecha": "2026-12-01",
    "hora": "17:30",
-   "horario": "17:30",
+   "horario": "17:30 a 19:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Trabajo y Seguridad Social",
-   "lugar": "Sala Manuel Bustos Huerta",
+   "lugar": "Sala Manuel Bustos Huerta, tercer nivel (Presencial)",
    "materias": [
     "La sesión tiene por objeto continuar la discusión en particular del proyecto de ley, originado en mensaje de S.E. el Presidente de la República, que “Perfecciona los mecanismos de adaptabilidad de la jornada de trabajo y establece un régimen especial para el sector turismo y actividades conexas”, correspondiente al boletín N° 18.478-13, en primer trámite constitucional y primer trámite reglamentario, con urgencia calificada de “suma”.",
     "Asimismo, en cumplimiento del acuerdo adoptado por la Comisión durante la tramitación de la referida iniciativa legal, se ha invitado a representantes de las siguientes organizaciones, con el objeto de conocer sus observaciones respecto de las disposiciones del proyecto que inciden en sus respectivos sectores:",
@@ -950,10 +828,27 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
+   "materias": [
+    "Recibir al Fiscal Nacional para que exponga el contenido, los principales hallazgos y las conclusiones del Informe de Crimen Organizado en Chile 2026. Ha sido invitado el Fiscal Nacional."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
-   "lugar": "Sala Ramón Pérez Opazo",
+   "lugar": "Sala Ramón Pérez Opazo, tercer nivel (Presencial)",
    "materias": [
     "continuar con la discusión en general de los proyectos de ley refundidos relativos a la reforma del Instituto Nacional de Derechos Humanos (boletines N° 18574-17 y 18331-17).",
     "Para este objeto, se acordó recibir al director centro DDHH Universidad de Chile, señor Salvador Millaleo; al académico exembajador de la OEA, señor Tomas Pascual, y al abogado de la Biblioteca del Congreso Nacional, señor Jaime Rojas."
@@ -971,17 +866,18 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Medio Ambiente y Recursos Naturales",
-   "lugar": "Sala Juan Lobos Krause",
+   "lugar": "Sala Juan Lobos Krause, tercer nivel (Presencial)",
    "materias": [
-    "Continuar la discusión general del proyecto de ley que establece la obligación de declarar los aportes provenientes desde el extranjero para personas jurídicas sin fines de lucro. Boletín N° 18.271-07. Urgencia Simple.",
-    "Se ha invitado a:",
+    "Continuar la discusión general del proyecto de ley que establece la obligación de declarar los aportes provenientes desde el extranjero para personas jurídicas sin fines de lucro. Boletín N° 18.271-07. Urgencia Simple. Se ha invitado a:",
     "• Sr. Carlos Martínez, investigador y profesor.",
     "• Sr. Alejandro Santibáñez, presidente de la Multisindical de Trabajadores Salmoneros.",
     "• Sra. Marta Oyarzo, vocera de la Coordinadora Nacional de Trabajadores de la Industria del Salmón.",
-    "• Sra. Paulina Urrutia, investigadora Libertad y Desarrollo."
+    "• Sra. Paulina Urrutia, investigadora Libertad y Desarrollo.",
+    "• Sr. Joaquin Barañao, Pivotes.",
+    "• Sr. Rodrigo Carrasco, presidente de Amichile y presidente de la Multigremial Los Lagos."
    ],
    "boletines": [
     "18271-07"
@@ -995,13 +891,12 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Minería y Energía",
-   "lugar": "Sala Octavio Jara Wolff",
+   "lugar": "Sala Octavio Jara Wolff, tercer nivel (Presencial)",
    "materias": [
-    "debatir en general sobre el proyecto de ley que Mejora la competencia y perfecciona el mercado del gas licuado, boletín 16035-03.",
-    "Para tales efectos se encuentran invitados:",
+    "debatir en general sobre el proyecto de ley que Mejora la competencia y perfecciona el mercado del gas licuado, boletín 16035-03. Para tales efectos se encuentran invitados:",
     "1.- El Fiscal Nacional Económico de Chile, señor Jorge Grunberg Pilowsky.",
     "2.- El ex Subsecretario de Energía, señor Julio Maturana Franca."
    ],
@@ -1017,16 +912,15 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Mujeres y Equidad de Género",
-   "lugar": "Sala Manuel Bustos Huerta",
+   "lugar": "Sala Manuel Bustos Huerta, tercer nivel (Presencial)",
    "materias": [
     "Continuar la discusión de los siguientes proyectos de ley, refundidos:",
     "- Mensaje de S.E. el Presidente de la República, que perfecciona las normas sobre medidas cautelares en los procedimientos de violencia intrafamiliar y de violencia contra las mujeres en razón de su género, y modifica las leyes que indica, correspondiente al boletín N° 18621-34, en primer trámite constitucional y reglamentario, con urgencia calificada de “simple”.",
-    "- Moción de las diputadas Francesca Muñoz González, Chiara Barchiesi Chávez, Sara Concha Smith, Flor Contreras Vivallo, Claudia Mora Vega, Eileen Urqueta Rojas y del diputado Tomás Kast Sommerhoff, que fortalece la protección de las mujeres víctimas de violencia y de las víctimas de violencia intrafamiliar, agravando la sanción aplicable al quebrantamiento de resoluciones judiciales dictadas en su favor, correspondiente al boletín N° 18682-34.",
-    "Recibir a la Subsecretaria de la Mujer y la Equidad de Género, señora Marcia Raphael Mora, a fin de conocer su opinión sobre el proyecto de ley que tipifica y sanciona la violencia digital, correspondiente al boletín N° 13928-07, radicado en el Senado, en segundo trámite constitucional.",
-    "Para estos efectos, la Subsecretaria de la Mujer y la Equidad de Género, señora Marcia Raphael Mora, se referirá a los fundamentos que justificarían el informe financiero del mensaje correspondiente al boletín N° 18621-34, que establece que no irrogará un mayor gasto fiscal."
+    "- Moción de las diputadas Francesca Muñoz González, Chiara Barchiesi Chávez, Sara Concha Smith, Flor Contreras Vivallo, Claudia Mora Vega, Eileen Urqueta Rojas y del diputado Tomás Kast Sommerhoff, que fortalece la protección de las mujeres víctimas de violencia y de las víctimas de violencia intrafamiliar, agravando la sanción aplicable al quebrantamiento de resoluciones judiciales dictadas en su favor, correspondiente al boletín N° 18682-34. Para estos efectos, la Subsecretaria de la Mujer y l",
+    "Recibir a la Subsecretaria de la Mujer y la Equidad de Género, señora Marcia Raphael Mora, a fin de conocer su opinión sobre el proyecto de ley que tipifica y sanciona la violencia digital, correspondiente al boletín N° 13928-07, radicado en el Senado, en segundo trámite constitucional."
    ],
    "boletines": [
     "13928-07",
@@ -1042,10 +936,10 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Pesca, Acuicultura e Intereses Marítimos",
-   "lugar": "Sala de Conferencias Inés Enríquez",
+   "lugar": "Sala de Conferencias Inés Enríquez, segundo nivel (Presencial)",
    "materias": [
     "Recibir al Gerente General de Casa de Moneda, quien dará a conocer las capacidades tecnológicas y soluciones de seguridad, identificación y trazabilidad con que cuenta dicha institución, las que pueden contribuir al fortalecimiento de los mecanismos de control y fiscalización del sector pesquero.",
     "Se encuentra invitado el señor Ricardo Méndez Barrera, Gerente General de Casa de Moneda de Chile."
@@ -1060,19 +954,15 @@
   {
    "fecha": "2026-12-02",
    "hora": "15:00",
-   "horario": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Vivienda, Desarrollo Urbano y Bienes Nacionales",
-   "lugar": "Sala N° 410",
+   "lugar": "Sala N° 410, cuarto nivel (Presencial)",
    "materias": [
     "Iniciar la discusión general del proyecto de ley, originado en moción de la diputada señora Macarena Santelices (A) y de los diputados señores Patricio Briones, Eduardo Cretton, Álvaro Jofré, Cristian Menchaca, Benjamín Moreno, Alex Nahuelquín, Luis Pardo y Daniel Valenzuela, que modifica leyes que indica con el objeto de hacer expedita la ejecución y formalización de viviendas de interés público y facilitar que estas se acojan al régimen de copropiedad inmobiliaria, correspondiente al boletín N",
-    "Iniciar la discusión general del proyecto de ley, originado en moción de los diputados señores Diego Vergara (A), Pier Karlezi, Cristian Menchaca, Benjamín Moreno, Cristian Neira y Mario Olavarría, y de la diputada señora Valentina Becerra, que modifica leyes que indica con el objeto de establecer una duración determinada en el cargo de director de obras municipales, correspondiente al boletín N° 18791-06.",
-    "Iniciar la discusión general del proyecto de ley, originado en moción de los diputados señores Camaño y Beltrán y de la diputada señora Nuyado, que prohíbe urbanizar o edificar en zonas con riesgo de inundación y establece sanciones por incumplimiento, correspondiente al boletín N° 18649-14.",
-    "Iniciar la discusión particular del proyecto de ley, originado en moción de los diputados señores Daniel Valenzuela y Beltrán, y de la diputada señora Nuyado, que modifica el decreto ley N° 1.305, de 1975, para garantizar que las postulaciones a los programas habitacionales puedan realizarse de manera individual o colectiva, correspondiente al boletín N° 18583-14.",
-    "Se encuentra invitado el Ministro de Vivienda y Urbanismo, señor Iván Poduje Capdeville, o quien designe en su representación.",
-    "Se encuentra invitado el Ministro de Vivienda y Urbanismo, señor Iván Poduje Capdeville, o quien designe en su representación.",
-    "Se encuentra invitado el Ministro de Vivienda y Urbanismo, señor Iván Poduje Capdeville, o quien designe en su representación.",
-    "Se encuentra invitado el Jefe de la División de Política Habitacional del Ministerio de Vivienda y Urbanismo, señor Carlos Huidobro Donoso."
+    "Iniciar la discusión general del proyecto de ley, originado en moción de los diputados señores Diego Vergara (A), Pier Karlezi, Cristian Menchaca, Benjamín Moreno, Cristian Neira y Mario Olavarría, y de la diputada señora Valentina Becerra, que modifica leyes que indica con el objeto de establecer una duración determinada en el cargo de director de obras municipales, correspondiente al boletín N° 18791-06. Se encuentra invitado el Ministro de Vivienda y Urbanismo, señor Iván Poduje Capdeville, o",
+    "Iniciar la discusión general del proyecto de ley, originado en moción de los diputados señores Camaño y Beltrán y de la diputada señora Nuyado, que prohíbe urbanizar o edificar en zonas con riesgo de inundación y establece sanciones por incumplimiento, correspondiente al boletín N° 18649-14. Se encuentra invitado el Ministro de Vivienda y Urbanismo, señor Iván Poduje Capdeville, o quien designe en su representación.",
+    "Iniciar la discusión particular del proyecto de ley, originado en moción de los diputados señores Daniel Valenzuela y Beltrán, y de la diputada señora Nuyado, que modifica el decreto ley N° 1.305, de 1975, para garantizar que las postulaciones a los programas habitacionales puedan realizarse de manera individual o colectiva, correspondiente al boletín N° 18583-14. Se encuentra invitado el Jefe de la División de Política Habitacional del Ministerio de Vivienda y Urbanismo, señor Carlos Huidobro D"
    ],
    "boletines": [
     "18583-14",
@@ -1151,35 +1041,68 @@
   {
    "fecha": "2026-12-03",
    "hora": "10:00",
-   "horario": "10:00",
+   "horario": "10:00 a 23:59",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
-   "lugar": "Sala de Lectura",
+   "lugar": "Sala de Lectura, primer nivel (Presencial)",
    "materias": [
-    "La COMISIÓN DE FUTURO, CIENCIAS, TECNOLOGÍA, CONOCIMIENTO E"
+    "La COMISIÓN DE FUTURO, CIENCIAS, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN celebrará sesión especial el próximo jueves 3 de diciembre, a partir de las 10:00 horas, en la sala de lectura de la sede del Congreso Nacional en Santiago, con objeto de proceder a la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto de ley que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia a",
+    "La Comisión ha invitado a la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.",
+    "* Ministra de Ciencia."
+   ],
+   "boletines": [
+    "17795-19"
+   ],
+   "estado": "sin efecto",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:30",
+   "horario": "10:30 a 12:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Personas Mayores y Discapacidad",
+   "lugar": "",
+   "materias": [
+    "Otros",
+    "(Presencial)",
+    "Conocer los antecedentes y circunstancias del incendio ocurrido en una residencia de personas mayores.",
+    "La sesión se desarrollará en el Centro Cultural de Pitrufquén, ubicado en Vicuña Mackenna 891, comuna de Pitrufquén, Región de la Araucanía",
+    "Para este objeto, se ha invitado a participar a las autoridades y a representantes de la sociedad civil que a continuación se señalan:",
+    "- A la Alcaldesa de Pitrufquén, Jacqueline Romero Inzunza.",
+    "- Al Gobernador Regional de La Araucanía, René Saffirio Espinoza.",
+    "- Al Subsecretario de Servicios Sociales Alejandro Fernández.",
+    "- A la Directora Senama nacional, Muriel Abad Andrades.",
+    "- A la Seremi de Desarrollo Social de La Araucanía, Paulina Fernández Peña."
    ],
    "boletines": [],
    "estado": "citada",
    "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
    "asistida": true,
    "tipo": "comision",
-   "actividad": "Otra"
+   "actividad": "Audiencia"
   },
   {
    "fecha": "2026-12-03",
-   "hora": "10:30",
-   "horario": "10:30",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Personas Mayores y Discapacidad",
-   "lugar": "Otros",
+   "organo": "Comisión de Zonas Extremas y Antártica Chilena",
+   "lugar": "",
    "materias": [
-    "conocer los antecedentes y circunstancias del incendio ocurrido en una residencia de personas mayores.",
-    "La sesión se desarrollará en el Centro Cultural de Pitrufquén, ubicado en Vicuña Mackenna 891, comuna de Pitrufquén, Región de la Araucanía Para este objeto, se ha invitado a participar a las autoridades y a representantes de la sociedad civil que a continuación se señalan:",
-    "Al Subsecretario de Servicios Sociales, Alejandro Fernández A la Subsecretaria de Salud Pública, Alejandra Pizarro Ibáñez.",
-    "A la Seremi de la Región de La Araucanía, Paulina Fernández Peña.",
-    "Alcaldes y alcaldesas del distrito.",
-    "Concejales y concejalas del distrito.",
-    "Organizaciones locales de personas mayores y de personas con discapacidad."
+    "Otra",
+    "(Presencial)",
+    "Esta sesión especial se celebrará en el Salón Pleno del Gobierno Regional de Tarapacá, ubicado en avenida Arturo Prat N° 1099, Iquique, con el objeto de recibir en audiencia al Subsecretario de Desarrollo Regional y Administrativo, quien informará acerca de los avances en las materias planteadas por las comunas de la Región de Tarapacá, contenidas en el informe de audiencias territoriales elaborado por esta Comisión y remitido a dicha Subsecretaría. - El señor Subsecretario de Desarrollo Regiona",
+    "- Gobernador Regional de Tarapacá, señor José Miguel Carvajal Gallardo;",
+    "- Consejeros Regionales de Tarapacá;",
+    "- Alcalde de Iquique, señor Mauricio Soria Macchiavello;",
+    "- Alcalde de Alto Hospicio, señor Patricio Ferreira Rivera;",
+    "- Alcalde de Pozo Almonte, señor Richard Godoy Aguirre;",
+    "- Alcalde de Pica, señor Iván Infante Chacón;",
+    "- Alcalde de Huara, señor José Bartolo Vinaya;"
    ],
    "boletines": [],
    "estado": "citada",
@@ -1190,197 +1113,6 @@
   }
  ],
  "pasadas": [
-  {
-   "fecha": "2026-11-23",
-   "hora": "10:00",
-   "horario": "10:00 a 13:45",
-   "camara": "Senado",
-   "organo": "Comisión de Hacienda",
-   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
-   "materias": [
-    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
-   ],
-   "boletines": [
-    "18643-05"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "10:30",
-   "horario": "10:30 a 12:00",
-   "camara": "Senado",
-   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-   "lugar": "Sala N° 1 del ex edificio Congreso Nacional, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 17637-07 ) Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales.",
-    "Para el estudio de este proyecto han sido invitados la Ministra de Desarrollo Social y Familia, señora María Jesús Wulf Le May, y el Director del Centro UC para la Seguridad Pública, señor Cristóbal Weinborn.",
-    "2.- ( Bol.N° 18764-07 ) Sanciona la administración temeraria de los fondos de pensiones.",
-    "Para este punto han sido invitados el Superintendente de Pensiones de Chile, señor Joaquín Cortez Huerta, y el Presidente de la Asociación de AFP de Chile, señor León Fernández de Castro."
-   ],
-   "boletines": [
-    "17637-07",
-    "18764-07"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "11:00",
-   "horario": "11:00 a 12:30",
-   "camara": "Senado",
-   "organo": "Comisión de Gobierno, Descentralización y Regionalización",
-   "lugar": "Sala N° 144, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 18850-06 ) Iniciar la discusión del proyecto de ley, en primer trámite constitucional, que establece un límite a la reelección de los dirigentes vecinales (Boletín N° 18.850-06).",
-    "2.- ( Bol.N° 18338-06 ) Escuchar exposiciones sobre el proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios (Boletines N°s 18.338-06; 17.211-06; 18.020-06, y 17.790-06, refundidos)."
-   ],
-   "boletines": [
-    "17211-06",
-    "17790-06",
-    "18020-06",
-    "18338-06",
-    "18850-06"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "11:15",
-   "horario": "11:15 a 14:15",
-   "camara": "Senado",
-   "organo": "Comisión de Minería y Energía",
-   "lugar": "Sala de Sesiones, Santiago",
-   "materias": [
-    "1.- Seminario: \"Resiliencia de la Infraestructura Energética en Chile\".",
-    "Visión del Gobierno: Ministra de Energía, señora Ximena Rincón.",
-    "Marco internacional: De la Agencia Internacional de Energía, AIE, el analista en electricidad, sistemas eléctricos, redes, y seguridad del suministro eléctrico, señor Javier Jorquera.",
-    "Panel 1. Resistir y recuperarse: lecciones del apagón del 25F.",
-    "Modera: Sen. Daniel Núñez.",
-    "Exponen:",
-    "- Del Coordinador Eléctrico Nacional, el Director Ejecutivo, señor Ramón Castañeda.",
-    "- De Transelec, el Gerente General, señor Arturo Le Blanc.",
-    "- De Senapred, la Directora Nacional, señora Alicia Cebrian.",
-    "Panel 2. Redes para el futuro: Buenas prácticas. Nuevos riesgos climáticos y de seguridad."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "12:30",
-   "horario": "12:30 a 14:00",
-   "camara": "Senado",
-   "organo": "Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales",
-   "lugar": "Salón de Los Presidentes, Senado Santiago.",
-   "materias": [
-    "1.- ( Bol.N° 16553-12 ) Continuar el estudio del proyecto de ley, en segundo trámite constitucional, que fortalece y mejora la eficacia de la fiscalización y el cumplimiento de la regulación ambiental a cargo de la Superintendencia del Medio Ambiente, y regula otras materias que indica.",
-    "A esta sesión han sido invitados la Ministra del Medio Ambiente, señora Francisca Toledo, y el Superintendente del Medio Ambiente, señor Emanuel Ibarra."
-   ],
-   "boletines": [
-    "16553-12"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "15:00",
-   "horario": "15:00 a 18:00",
-   "camara": "Senado",
-   "organo": "Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
-   "lugar": "Salón Pedro León Gallo Goyenechea, edificio del ex Congreso",
-   "materias": [
-    "1.- Conocer la opinión de diversas autoridades, académicos, representantes de organizaciones y de experiencias comparadas, respecto de ?Derechos Humanos y Empresas?, en el marco de las iniciativas legislativas vinculadas a esta materia, correspondientes a los proyectos de ley contenidos en los boletines Nos 17.196-17 y 17.446-17.",
-    "Invitados:",
-    "La Directora de la Oficina de la OIT para el Cono Sur de América Latina, señora Yukiko Arai.",
-    "La Embajadora de la Unión Europea, señora Claudia Gintersdorfer.",
-    "El Representante de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, ACNUDH, señor Hernán Vales.",
-    "El Académico de la Pontificia Universidad Católica, señor Juan Ibáñez.",
-    "El Académico de la Universidad Chile, señor Abel Piñones.",
-    "El Académico de la Universidad Chile, señor Salvador Millaleo."
-   ],
-   "boletines": [
-    "17196-17",
-    "17446-17"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "15:30",
-   "horario": "15:30 a 20:27",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [
-    "Ley de Presupuestos para el Sector Público correspondiente al año 2027. Boletín N° 18702-05."
-   ],
-   "boletines": [
-    "18702-05"
-   ],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 97,
-   "clase": "Ordinaria",
-   "tabla": "cargada",
-   "id_camara": "4857",
-   "celebrada": true,
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Ley de Presupuestos para el Sector Público correspondiente al año 2027. Boletín N° 18702-05.",
-     "boletines": [
-      "18702-05"
-     ],
-     "detalle": "*** Las solicitudes de votación separada deberán efectuarse dentro de los 30 minutos de iniciada la sesión."
-    }
-   ],
-   "tabla_leida": "2026-11-25T16:13",
-   "asistida": true,
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-23",
-   "hora": "15:30",
-   "horario": "15:30 a 17:00",
-   "camara": "Senado",
-   "organo": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
-   "lugar": "Salón de Los Presidentes, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 18559-37 ) De 15:30 a 16:00 horas:",
-    "Iniciar la discusión en general, del proyecto de ley, en primer trámite constitucional, que autoriza erigir un monumento, en la región de Arica y Parinacota, en homenaje a \"La Cantinera\", heroína de la Guerra del Pacífico (Boletín N° 18.559-37).",
-    "2.- ( Bol.N° 12712-24 ) De 16:00 a 17:00 horas:",
-    "Continuar la discusión en particular del proyecto de ley, en segundo trámite constitucional, de Patrimonio Cultural (Boletín N° 12.712-24)."
-   ],
-   "boletines": [
-    "12712-24",
-    "18559-37"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
   {
    "fecha": "2026-11-24",
    "hora": "09:30",
@@ -2581,57 +2313,180 @@
    "tabla_leida": "2026-11-27T10:35",
    "asistida": true,
    "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "10:00",
+   "horario": "10:00 a 13:45",
+   "camara": "Senado",
+   "organo": "Comisión de Hacienda",
+   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
+   "materias": [
+    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
+   ],
+   "boletines": [
+    "18643-05"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "10:30",
+   "horario": "10:30 a 12:00",
+   "camara": "Senado",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala N° 1 del ex edificio Congreso Nacional, Santiago",
+   "materias": [
+    "1.- ( Bol.N° 17637-07 ) Continuar con el estudio del proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).",
+    "A esta sesión han sido invitados el Fiscal Nacional del Ministerio Público, señor Ángel Valencia, y los profesores de Derecho Penal, señoras Rocío Lorca y Tatiana Vargas, y señores José Luis Guzmán, Héctor Hernández, Alejandro Leiva y Francisco Maldonado."
+   ],
+   "boletines": [
+    "17637-07"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "11:00",
+   "horario": "11:00 a 12:30",
+   "camara": "Senado",
+   "organo": "Comisión de la Mujer y Equidad de Género",
+   "lugar": "Sala de Sesiones Ex Congreso Santiago",
+   "materias": [
+    "1.- Para tomar conocimiento de las medidas adoptadas por las Fuerzas Armadas, y de Orden y Seguridad Pública, respecto de las denuncias por acoso y abuso sexual de las que se ha tenido conocimiento público.",
+    "Se ha invitado especialmente a representantes de la Armada de Chile, del Ejército de Chile; de la Fuerza Aérea de Chile; de la Policía de Investigaciones y de Carabieneros de Chile."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "12:00",
+   "horario": "12:00 a 23:55",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 100,
+   "clase": "Ordinaria",
+   "tabla": "por_confirmar",
+   "id_camara": "4860",
+   "celebrada": false,
+   "actividad": "Sala"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "12:00",
+   "horario": "12:00 a 13:30",
+   "camara": "Senado",
+   "organo": "Comisión de Gobierno, Descentralización y Regionalización",
+   "lugar": "Salón de los Presidentes, Santiago",
+   "materias": [
+    "1.- Recibir en audiencia al Ministro del Interior, señor Claudio Alvarado; al Subsecretario del Interior, señor Máximo Pavez y al Director del Servicio Nacional de Migraciones, señor Frank Sauerbaum, con el fin de tomar conocimiento de la situación y estado actual de las expulsiones de inmigrantes.",
+    "2.- ( Bol.N° 18338-06 ) Escuchar exposiciones sobre el proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios (Boletines N°s 18.338-06; 17.211-06; 18.020-06, y 17.790-06, refundidos)."
+   ],
+   "boletines": [
+    "17211-06",
+    "17790-06",
+    "18020-06",
+    "18338-06"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Senado",
+   "organo": "Comisión de Minería y Energía",
+   "lugar": "Sala de Sesiones, Santiago",
+   "materias": [
+    "1.- ( Bol.N° 18821-08 ) Modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres.",
+    "A esta sesión fueron especialmente invitados la Ministra de Energía, señora Ximena Rincón; el Subsecretario de Transportes, señor Martín Mackenna; el Presidente de la Asociación de Vehículos Eléctricos de Chile A.G., señor Rodrigo Salcedo; el Gerente General de COPEC, señor Arturo Natho, y el Dr. Matías Díaz, Director del Departamento de Ingeniería Eléctrica de la Universidad de Santiago de Chile."
+   ],
+   "boletines": [
+    "18821-08"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "15:30",
+   "horario": "15:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Control del Sistema de Inteligencia del Estado",
+   "lugar": "Sala Pedro Pablo Álvarez-Salamanca",
+   "materias": [
+    "Recibir los informes de los organismos que se señalan enseguida, sobre el cumplimiento de los objetivos generales para los cuales están destinados los gastos reservados correspondiente al primer semestre de 2026:",
+    "- Ministerio de Seguridad Pública, en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863; en la ley N°21.730, que creó el Ministerio de Seguridad Pública, y el decreto supremo N°349, de 2025, del Ministerio de Hacienda, que creó la partida presupuestaria 32, capítulo 01, programa 01, subtítulo 22, glosa 03 que entrega recursos para gastos reservados a la Subsecretaría de Seguridad Pública.",
+    "- Agencia Nacional de Inteligencia (ANI) en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863.",
+    "Se ha invitado al señor Ministro de Seguridad Pública y a la señora Subsecretaria de Seguridad Pública.",
+    "Se ha invitado al señor Director de la Agencia."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "15:30",
+   "horario": "15:30 a 17:00",
+   "camara": "Senado",
+   "organo": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
+   "lugar": "Salón de Los Presidentes, Santiago",
+   "materias": [
+    "1.- ( Bol.N° 12712-24 ) Continuar la discusión en particular del proyecto de ley, en segundo trámite constitucional, de Patrimonio Cultural (Boletín N° 12.712-24)."
+   ],
+   "boletines": [
+    "12712-24"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "15:30",
+   "horario": "Desde 15:30",
+   "camara": "Senado",
+   "organo": "Comisión de Hacienda",
+   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
+   "materias": [
+    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
+   ],
+   "boletines": [
+    "18643-05"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
   }
  ],
  "probables": [
-  {
-   "boletin": "16300-07",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "17662-07",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18211-25",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18314-07",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18584-25",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18585-25",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18881-25",
-   "vence": "2026-11-30",
-   "tipo": "Discusión inmediata",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18819-03",
-   "vence": "2026-12-01",
-   "tipo": "Suma",
-   "camara": "Cámara de Diputados"
-  },
   {
    "boletin": "18754-17",
    "vence": "2026-12-08",
@@ -2645,13 +2500,13 @@
    "camara": "Cámara de Diputados"
   },
   {
-   "boletin": "18903-07",
-   "vence": "2026-12-08",
+   "boletin": "12213-07",
+   "vence": "2026-12-09",
    "tipo": "Suma",
-   "camara": "Cámara de Diputados"
+   "camara": "Senado"
   },
   {
-   "boletin": "12213-07",
+   "boletin": "12712-24",
    "vence": "2026-12-09",
    "tipo": "Suma",
    "camara": "Senado"
@@ -8087,50 +7942,6 @@
    },
    "dias_tramite": 881
   },
-  "17196-17": {
-   "boletin": "17196-17",
-   "titulo": "Modifica la ley N° 18.046, Ley sobre Sociedades Anónimas, con el objeto de establecer obligaciones para promover la protección de derechos humanos, a las personas jurídicas que indica.",
-   "fecha_ingreso": "2024-10-21",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2024-10-21",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2024-10-21",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17196-17",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17196-17",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=17821&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 770
-  },
   "17211-06": {
    "boletin": "17211-06",
    "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de establecer los requisitos que indica, para las empresas que ofrecen el suministro de raciones alimenticias.",
@@ -8224,50 +8035,6 @@
     "plazo_dias": null
    },
    "dias_tramite": 720
-  },
-  "17446-17": {
-   "boletin": "17446-17",
-   "titulo": "Establece y regula la debida diligencia de las empresas en el respeto a los derechos humanos, el medio ambiente y el cambio climático",
-   "fecha_ingreso": "2025-04-03",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2025-04-03",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2025-04-08",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17446-17",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17446-17",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18078&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 606
   },
   "17543-06": {
    "boletin": "17543-06",
@@ -12229,62 +11996,6 @@
    },
    "dias_tramite": 117
   },
-  "18559-37": {
-   "boletin": "18559-37",
-   "titulo": "Autoriza erigir un monumento, en la región de Arica y Parinacota, en homenaje a \"La Cantinera\", heroína de la Guerra del Pacífico",
-   "fecha_ingreso": "2026-08-10",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Discusión general",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2026-08-10",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-11",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-24",
-     "descripcion": "Primer informe de comisión de Cultura, Patrimonio, Artes, Deportes y Recreación.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-24",
-     "descripcion": "Cuenta de primer informe de comisión .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18559-37",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18559-37",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19249&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 112
-  },
   "18583-14": {
    "boletin": "18583-14",
    "titulo": "Modifica el decreto ley N°1.305, de 1975, para garantizar que las postulaciones a los programas habitacionales puedan realizarse de modo individual o colectivo",
@@ -13602,50 +13313,6 @@
     "plazo_dias": null
    },
    "dias_tramite": 28
-  },
-  "18850-06": {
-   "boletin": "18850-06",
-   "titulo": "Proyecto de ley que consagra un límite a la reelección de los dirigentes vecinales",
-   "fecha_ingreso": "2026-11-04",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Gobierno, Descentralización y Regionalización",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2026-11-04",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-10",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18850-06",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18850-06",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19533&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 26
   },
   "18854-11": {
    "boletin": "18854-11",
