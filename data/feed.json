@@ -1,9 +1,9 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-11-30T05:35-03:00",
+ "actualizado": "2026-12-01T13:06-03:00",
  "conteos": {
-  "urgencias_vigentes": 36,
+  "urgencias_vigentes": 13,
   "discusion_inmediata": 0,
   "vencen_7_dias": 2,
   "citaciones_7_dias": 35
@@ -24,14 +24,6 @@
    "urgencia": "Suma",
    "vence": "2026-12-01",
    "url": "https://urgenciaskast.cl/p/18819-03.html"
-  },
-  {
-   "boletin": "18331-17",
-   "titulo": "Modifica la ley N° 20.405, del Instituto Nacional de Derechos Humanos, en materia de transparencia, responsabilidad institucional, gobierno corporativo y rendición de cuentas",
-   "sintesis": "Modifica la ley del Instituto Nacional de Derechos Humanos para cambiar su gobierno, su transparencia y su rendición de cuentas. Es una moción en primer trámite en la Cámara, con urgencia Suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-08",
-   "url": "https://urgenciaskast.cl/p/18331-17.html"
   },
   {
    "boletin": "18754-17",
@@ -56,6 +48,14 @@
    "urgencia": "Suma",
    "vence": "2026-12-08",
    "url": "https://urgenciaskast.cl/p/18903-07.html"
+  },
+  {
+   "boletin": "18072-02",
+   "titulo": "Modifica la ley orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante restituyendo la denominación Gobernación Marítima de Chiloé",
+   "sintesis": "Cambia el nombre de la Gobernación Marítima de Castro por Gobernación Marítima de Chiloé. Una comisión del Senado lo aprobó y sigue en primer trámite.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18072-02.html"
   }
  ],
  "agenda": [
@@ -81,13 +81,13 @@
    "proyectos": [
     {
      "boletin": "15047-11",
-     "titulo": "Modifica la ley N°20.850, que Crea un sistema de protección financiera para diagnósticos y tratamientos de alto costo y rinde homenaje póstumo a don Luis Ricarte Soto Gallegos, para modificar la distribución del Fondo y lograr una mayor disponibilidad de recursos en beneficio de los pacientes",
+     "titulo": "",
      "sintesis": "Sube el aporte fiscal anual al fondo de la Ley Ricarte Soto y cambia cómo se usa y se vigila. Ya fue aprobado por la Cámara y está en segundo trámite en el Senado, con urgencia suma.",
      "url": "https://urgenciaskast.cl/p/15047-11.html"
     },
     {
      "boletin": "17567-11",
-     "titulo": "Optimiza el mecanismo de sustentabilidad del Fondo para Diagnósticos y Tratamientos de Alto Costo y modifica la ley N° 20.850, que crea un Sistema de Protección Financiera para Diagnósticos y Tratamientos de Alto Costo y rinde homenaje póstumo a don Luis Ricarte Soto Gallegos",
+     "titulo": "",
      "sintesis": "Cambia la Ley Ricarte Soto para dar más recursos y sustentabilidad al fondo de tratamientos de alto costo. La Cámara lo aprobó y está en segundo trámite en el Senado, con urgencia suma.",
      "url": "https://urgenciaskast.cl/p/17567-11.html"
     }
@@ -96,18 +96,32 @@
   {
    "fecha": "2026-12-01",
    "hora": "10:00",
+   "camara": "Senado",
+   "organo": "Comisión de Vivienda y Urbanismo",
+   "proyectos": [
+    {
+     "boletin": "18644-14",
+     "titulo": "Modifica la Ley General de Urbanismo y Construcciones, con el objeto facilitar el emplazamiento y construcción de edificaciones destinadas a los fines propios de Bomberos de Chile, y establece un nuevo período para la regularización de edificaciones preexistentes",
+     "sintesis": "Incluye las obras de Bomberos en la excepción de permisos municipales para facilitar la construcción de cuarteles y abre un plazo hasta 2029 para regularizar los existentes. Está en segundo trámite, en el Senado.",
+     "url": "https://urgenciaskast.cl/p/18644-14.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "10:04",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "proyectos": [
     {
      "boletin": "17737-14",
-     "titulo": "Modifica la ley N° 21.442, que aprueba nueva Ley de Copropiedad Inmobiliaria, a fin de facultar a los administradores de condominios para emitir certificados de residencia",
+     "titulo": "",
      "sintesis": "Permite que el administrador de un condominio emita certificados de residencia. El Senado le hizo cambios y la Cámara debe revisarlos, en tercer trámite y con urgencia suma.",
      "url": "https://urgenciaskast.cl/p/17737-14.html"
     },
     {
      "boletin": "18189-14",
-     "titulo": "Modifica la ley N° 20.898, con el objeto de ampliar el régimen excepcional de regularización de viviendas y actualizar la fecha de su aplicación",
+     "titulo": "",
      "sintesis": "Amplía hasta 2029 el plazo para regularizar viviendas sin recepción definitiva y sube límites de superficie y avalúo. El Senado lo aprobó con cambios y volvió a la Cámara.",
      "url": "https://urgenciaskast.cl/p/18189-14.html"
     },
@@ -205,27 +219,13 @@
   },
   {
    "fecha": "2026-12-01",
-   "hora": "10:00",
-   "camara": "Senado",
-   "organo": "Comisión de Vivienda y Urbanismo",
-   "proyectos": [
-    {
-     "boletin": "18644-14",
-     "titulo": "Modifica la Ley General de Urbanismo y Construcciones, con el objeto facilitar el emplazamiento y construcción de edificaciones destinadas a los fines propios de Bomberos de Chile, y establece un nuevo período para la regularización de edificaciones preexistentes",
-     "sintesis": "Incluye las obras de Bomberos en la excepción de permisos municipales para facilitar la construcción de cuarteles y abre un plazo hasta 2029 para regularizar los existentes. Está en segundo trámite, en el Senado.",
-     "url": "https://urgenciaskast.cl/p/18644-14.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
    "hora": "10:30",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
    "proyectos": [
     {
      "boletin": "18331-17",
-     "titulo": "Modifica la ley N° 20.405, del Instituto Nacional de Derechos Humanos, en materia de transparencia, responsabilidad institucional, gobierno corporativo y rendición de cuentas",
+     "titulo": "",
      "sintesis": "Modifica la ley del Instituto Nacional de Derechos Humanos para cambiar su gobierno, su transparencia y su rendición de cuentas. Es una moción en primer trámite en la Cámara, con urgencia Suma.",
      "url": "https://urgenciaskast.cl/p/18331-17.html"
     }
@@ -273,7 +273,7 @@
    "proyectos": [
     {
      "boletin": "16553-12",
-     "titulo": "Fortalece y mejora la eficacia de la fiscalización y el cumplimiento de la regulación ambiental a cargo de la Superintendencia del Medio Ambiente, y regula otras materias que indica",
+     "titulo": "",
      "sintesis": "Da más facultades a la Superintendencia del Medio Ambiente para fiscalizar y sancionar, y fija reglas sobre ruidos. Está en segundo trámite en el Senado, con segundo informe de comisión y urgencia suma.",
      "url": "https://urgenciaskast.cl/p/16553-12.html"
     }
