@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T11:26-03:00",
+ "actualizado": "2026-12-01T11:31-03:00",
  "desde": "2026-12-01",
  "hasta": "2026-12-14",
  "fuentes": {
@@ -31,9 +31,9 @@
   },
   "tabla_sala": {
    "estado": "asistida",
-   "tablas": 10,
+   "tablas": 12,
    "creadas": 1,
-   "sin_tabla": 2
+   "sin_tabla": 0
   },
   "votaciones_camara": {
    "estado": "sin_actualizar",
@@ -675,16 +675,30 @@
    "camara": "Senado",
    "organo": "Sala del Senado",
    "lugar": "",
-   "materias": [],
+   "materias": [
+    "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado en su oportunidad, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día martes 1 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de recibir la cuenta pública del Ministerio del Medio Ambiente acerca del estado de avance del Programa de Regulación Ambiental 2024-2025, al 30 de junio de 2026, de conformidad con lo dispuesto en el artículo 7° quinquies de la ley N° 19.3"
+   ],
    "boletines": [],
    "estado": "citada",
    "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
    "tipo": "sala",
    "numero": 90,
    "clase": "Especial",
-   "tabla": "por_confirmar",
+   "tabla": "cargada",
    "id_senado": "10344",
-   "actividad": "Sala"
+   "actividad": "Audiencia",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del día",
+     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado en su oportunidad, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día martes 1 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de recibir la cuenta pública del Ministerio del Medio Ambiente acerca del estado de avance del Programa de Regulación Ambiental 2024-2025, al 30 de junio de 2026, de conformidad con lo dispuesto en el artículo 7° quinquies de la ley N° 19.300, sobre Bases Generales del Medio Ambiente. A esta sesión se invitará a la señora Ministra del Medio Ambiente.",
+     "boletines": [],
+     "detalle": "",
+     "quorum": "Mayoría Simple"
+    }
+   ],
+   "tabla_leida": "2026-12-01T11:28",
+   "asistida": true
   },
   {
    "fecha": "2026-12-01",
@@ -888,7 +902,7 @@
      "boletin_senado": "S 2774-12"
     }
    ],
-   "tabla_leida": "2026-12-01T11:11",
+   "tabla_leida": "2026-12-01T11:28",
    "asistida": true
   },
   {
@@ -1560,16 +1574,31 @@
    "camara": "Senado",
    "organo": "Sala del Senado",
    "lugar": "",
-   "materias": [],
+   "materias": [
+    "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado con esta fecha, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día miércoles 2 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de pronunciarse acerca del oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para nombrar como Consejero del Consejo Directivo del Administrador del Fondo Autónomo de Protección Prevision"
+   ],
    "boletines": [],
    "estado": "citada",
    "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
    "tipo": "sala",
    "numero": 92,
    "clase": "Especial",
-   "tabla": "por_confirmar",
+   "tabla": "cargada",
    "id_senado": "10347",
-   "actividad": "Sala"
+   "actividad": "Otra",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del día",
+     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado con esta fecha, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día miércoles 2 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de pronunciarse acerca del oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para nombrar como Consejero del Consejo Directivo del Administrador del Fondo Autónomo de Protección Previsional, al señor Augusto Iglesias Palau, por el período que indica, con informe de la Comisión de Hacienda. (Boletín N° S 2.773-05). Con la urgencia establecida en el párrafo segundo del número 5) del artículo 53 de la Constitución Política de la República.",
+     "boletines": [],
+     "detalle": "",
+     "quorum": "Mayoría Simple",
+     "boletin_senado": "S 2773-05"
+    }
+   ],
+   "tabla_leida": "2026-12-01T11:28",
+   "asistida": true
   },
   {
    "fecha": "2026-12-02",
@@ -1649,7 +1678,7 @@
      }
     }
    ],
-   "tabla_leida": "2026-12-01T11:11",
+   "tabla_leida": "2026-12-01T11:28",
    "asistida": true
   },
   {
