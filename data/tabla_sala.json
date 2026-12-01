@@ -435,6 +435,25 @@
    "leido": "2026-11-27T10:35"
   },
   {
+   "camara": "Cámara de Diputados",
+   "numero": null,
+   "fecha": "2026-11-30",
+   "horario": "",
+   "clase": "",
+   "fuente": "Tabla Semanal de la Cámara (PDF)",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del Día",
+     "texto": "Sesión ordinaria de Acusación constitucional deducida por diez diputadas y diputados en contra del Ministro de Justicia y Derechos Humanos, señor Fernando Rabat Celis, de conformidad con lo dispuesto en los artículos 52 N° 2 letra b) de la Constitución Política de la República, y 37 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso Nacional.",
+     "boletines": [],
+     "detalle": "Artículos 42 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso · Nacional, y 334 y siguientes del Reglamento de la Corporación"
+    }
+   ],
+   "cargado_por": "bernardo",
+   "leido": "2026-12-01T11:09"
+  },
+  {
    "camara": "Senado",
    "numero": 91,
    "fecha": "2026-12-01",
@@ -612,89 +631,9 @@
    "leido": "2026-12-01T11:11"
   },
   {
-   "camara": "Senado",
-   "numero": 93,
-   "fecha": "2026-12-02",
-   "horario": "16:00 a 20:00",
-   "clase": "Ordinaria",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que establece un beneficio de compensación por la compra de pañales y de medicamentos (Boletín N° 18255-31). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18255-31"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar (Boletín N° 18389-04). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18389-04"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.968, que crea los Tribunales de Familia, con el objeto de garantizar el debido proceso en causas relativas a niños, niñas y adolescentes. (Boletín N° 14950-07).",
-     "boletines": [
-      "14950-07"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la Ley Orgánica de la Empresa de los Ferrocarriles del Estado, con el objeto de establecer una exención de derechos y tributos municipales por la ejecución de obras ferroviarias y declarar dichas obras como infraestructura ejecutada por el Estado (Boletín N° 18436-15). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18436-15"
-     ],
-     "detalle": "",
-     "quorum": "L.O.C.",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:11"
-  },
-  {
    "camara": "Cámara de Diputados",
    "numero": null,
-   "fecha": "2026-12-30",
-   "horario": "",
-   "clase": "",
-   "fuente": "Tabla Semanal de la Cámara (PDF)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de Acusación constitucional deducida por diez diputadas y diputados en contra del Ministro de Justicia y Derechos Humanos, señor Fernando Rabat Celis, de conformidad con lo dispuesto en los artículos 52 N° 2 letra b) de la Constitución Política de la República, y 37 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso Nacional.",
-     "boletines": [],
-     "detalle": "Artículos 42 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso · Nacional, y 334 y siguientes del Reglamento de la Corporación"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:09"
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "numero": null,
-   "fecha": "2027-01-01",
+   "fecha": "2026-12-01",
    "horario": "",
    "clase": "",
    "fuente": "Tabla Semanal de la Cámara (PDF)",
@@ -849,9 +788,70 @@
    "leido": "2026-12-01T11:09"
   },
   {
+   "camara": "Senado",
+   "numero": 93,
+   "fecha": "2026-12-02",
+   "horario": "16:00 a 20:00",
+   "clase": "Ordinaria",
+   "fuente": "Senado, Tabla semanal (copiada)",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del día",
+     "texto": "Proyecto de ley, en segundo trámite constitucional, que establece un beneficio de compensación por la compra de pañales y de medicamentos (Boletín N° 18255-31). Con urgencia calificada de Suma.",
+     "boletines": [
+      "18255-31"
+     ],
+     "detalle": "",
+     "quorum": "Mayoría Simple",
+     "urgencia": {
+      "tipo": "Suma"
+     }
+    },
+    {
+     "orden": 2,
+     "seccion": "Orden del día",
+     "texto": "Proyecto de ley, en segundo trámite constitucional, que faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar (Boletín N° 18389-04). Con urgencia calificada de Suma.",
+     "boletines": [
+      "18389-04"
+     ],
+     "detalle": "",
+     "quorum": "Mayoría Simple",
+     "urgencia": {
+      "tipo": "Suma"
+     }
+    },
+    {
+     "orden": 3,
+     "seccion": "Orden del día",
+     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.968, que crea los Tribunales de Familia, con el objeto de garantizar el debido proceso en causas relativas a niños, niñas y adolescentes. (Boletín N° 14950-07).",
+     "boletines": [
+      "14950-07"
+     ],
+     "detalle": "",
+     "quorum": "Mayoría Simple"
+    },
+    {
+     "orden": 4,
+     "seccion": "Orden del día",
+     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la Ley Orgánica de la Empresa de los Ferrocarriles del Estado, con el objeto de establecer una exención de derechos y tributos municipales por la ejecución de obras ferroviarias y declarar dichas obras como infraestructura ejecutada por el Estado (Boletín N° 18436-15). Con urgencia calificada de Suma.",
+     "boletines": [
+      "18436-15"
+     ],
+     "detalle": "",
+     "quorum": "L.O.C.",
+     "urgencia": {
+      "tipo": "Suma"
+     }
+    }
+   ],
+   "cargado_por": "bernardo",
+   "leido": "2026-12-01T11:11"
+  },
+  {
    "camara": "Cámara de Diputados",
    "numero": null,
-   "fecha": "2027-01-02",
+   "fecha": "2026-12-02",
    "horario": "",
    "clase": "",
    "fuente": "Tabla Semanal de la Cámara (PDF)",
