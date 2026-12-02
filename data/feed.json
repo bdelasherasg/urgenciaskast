@@ -1,30 +1,14 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-01T13:06-03:00",
+ "actualizado": "2026-12-02T12:09-03:00",
  "conteos": {
-  "urgencias_vigentes": 13,
+  "urgencias_vigentes": 11,
   "discusion_inmediata": 0,
-  "vencen_7_dias": 2,
-  "citaciones_7_dias": 35
+  "vencen_7_dias": 3,
+  "citaciones_7_dias": 14
  },
  "proximos_vencimientos": [
-  {
-   "boletin": "18478-13",
-   "titulo": "Perfecciona los mecanismos de adaptabilidad de la jornada de trabajo y establece un régimen especial para el sector turismo y actividades conexas",
-   "sintesis": "Amplía los plazos para distribuir la jornada de trabajo y crea un régimen especial para el turismo. Está en primer trámite en la Cámara, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-01",
-   "url": "https://urgenciaskast.cl/p/18478-13.html"
-  },
-  {
-   "boletin": "18819-03",
-   "titulo": "Fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción para participar como aportante en fondos de fondos y en fondos de capital de riesgo",
-   "sintesis": "Autoriza a CORFO a aportar a fondos de capital de riesgo y fondos de fondos para movilizar inversión privada. Está en primer trámite en la Cámara, con urgencia Suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-01",
-   "url": "https://urgenciaskast.cl/p/18819-03.html"
-  },
   {
    "boletin": "18754-17",
    "titulo": "Reforma el Instituto Nacional de Derechos Humanos",
@@ -56,170 +40,222 @@
    "urgencia": "Suma",
    "vence": "2026-12-09",
    "url": "https://urgenciaskast.cl/p/18072-02.html"
+  },
+  {
+   "boletin": "18255-31",
+   "titulo": "Establece un beneficio de compensación por la compra de pañales y de medicamentos",
+   "sintesis": "Crea un beneficio que devuelve el IVA de pañales y medicamentos de uso permanente a los hogares del 80 por ciento más vulnerable. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18255-31.html"
+  },
+  {
+   "boletin": "18258-07",
+   "titulo": "Modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros",
+   "sintesis": "Permite a las Fuerzas Armadas hacer controles de identidad y detenciones en flagrancia durante los estados de emergencia y catástrofe. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18258-07.html"
   }
  ],
  "agenda": [
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
+   "hora": "09:00",
+   "camara": "Senado",
+   "organo": "Comisión de Transportes y Telecomunicaciones",
+   "proyectos": [
+    {
+     "boletin": "17702-15",
+     "titulo": "Modifica la ley N° 18.290, de Tránsito, para tipificar y sancionar la conducción temeraria de vehículos",
+     "sintesis": "Cambia las reglas contra las carreras no autorizadas y las maniobras peligrosas con vehículos, y sube sanciones. La Cámara lo aprobó y el Senado revisa indicaciones en segundo trámite.",
+     "url": "https://urgenciaskast.cl/p/17702-15.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
    "hora": "09:30",
    "camara": "Senado",
-   "organo": "Comisión de Economía",
+   "organo": "Comisión de Recursos Hídricos, Desertificación y Sequía",
    "proyectos": [
     {
-     "boletin": "14838-03",
-     "titulo": "Regula el desarrollo de plataformas de apuestas en línea",
-     "sintesis": "Regula las plataformas de apuestas en línea y encarga su supervisión a la Superintendencia de Casinos de Juego. Está en segundo trámite en el Senado, sin urgencia.",
-     "url": "https://urgenciaskast.cl/p/14838-03.html"
+     "boletin": "17877-33",
+     "titulo": "Modifica la ley N° 20.998, con el propósito de modernizar y fortalecer el régimen jurídico aplicable a los servicios sanitarios rurales.",
+     "sintesis": "Modifica la ley de servicios sanitarios rurales para fortalecer los comités y cooperativas de agua potable rural. Está en primer trámite en el Senado, con urgencia simple.",
+     "url": "https://urgenciaskast.cl/p/17877-33.html"
     }
    ]
   },
   {
-   "fecha": "2026-12-01",
-   "hora": "09:30",
-   "camara": "Senado",
-   "organo": "Comisión de Salud",
-   "proyectos": [
-    {
-     "boletin": "15047-11",
-     "titulo": "",
-     "sintesis": "Sube el aporte fiscal anual al fondo de la Ley Ricarte Soto y cambia cómo se usa y se vigila. Ya fue aprobado por la Cámara y está en segundo trámite en el Senado, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/15047-11.html"
-    },
-    {
-     "boletin": "17567-11",
-     "titulo": "",
-     "sintesis": "Cambia la Ley Ricarte Soto para dar más recursos y sustentabilidad al fondo de tratamientos de alto costo. La Cámara lo aprobó y está en segundo trámite en el Senado, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/17567-11.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "10:00",
-   "camara": "Senado",
-   "organo": "Comisión de Vivienda y Urbanismo",
-   "proyectos": [
-    {
-     "boletin": "18644-14",
-     "titulo": "Modifica la Ley General de Urbanismo y Construcciones, con el objeto facilitar el emplazamiento y construcción de edificaciones destinadas a los fines propios de Bomberos de Chile, y establece un nuevo período para la regularización de edificaciones preexistentes",
-     "sintesis": "Incluye las obras de Bomberos en la excepción de permisos municipales para facilitar la construcción de cuarteles y abre un plazo hasta 2029 para regularizar los existentes. Está en segundo trámite, en el Senado.",
-     "url": "https://urgenciaskast.cl/p/18644-14.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "10:04",
+   "fecha": "2026-12-02",
+   "hora": "10:08",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "proyectos": [
     {
-     "boletin": "17737-14",
+     "boletin": "18341-25",
+     "titulo": "Crea el registro de actos vandálicos e incivilidades",
+     "sintesis": "Crea un registro de actos vandálicos e incivilidades, con restricciones temporales a beneficios del Estado. Está en primer trámite en la Cámara, con urgencia suma.",
+     "url": "https://urgenciaskast.cl/p/18341-25.html"
+    },
+    {
+     "boletin": "16397-15",
+     "titulo": "Modifica la ley N° 18.290, de Tránsito, para aumentar las sanciones por no usar sistemas de retención infantil y por trasladar menores de 12 años en asientos delanteros",
+     "sintesis": "Sube la multa y la suspensión de licencia por no usar sistemas de retención infantil o llevar a menores de 12 años en el asiento delantero. Tiene urgencia simple y espera su votación en particular en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/16397-15.html"
+    },
+    {
+     "boletin": "18208-25",
+     "titulo": "Modifica el Código Procesal Penal, para regular la continuidad del juicio oral y permitir la dictación de sentencia definitiva ante la incomparecencia injustificada del acusado",
+     "sintesis": "Permite que el juicio oral penal siga y termine con sentencia aunque el acusado no comparezca sin justificación. El Senado lo aprobó y está en segundo trámite en la Cámara, con urgencia simple.",
+     "url": "https://urgenciaskast.cl/p/18208-25.html"
+    },
+    {
+     "boletin": "18378-18",
+     "titulo": "Fortalece el ejercicio de la responsabilidad parental",
+     "sintesis": "Hace exigibles los deberes de los padres de guiar y supervisar a sus hijos, y crea un procedimiento en los tribunales de familia. La comisión despachó el proyecto. Tiene urgencia simple.",
+     "url": "https://urgenciaskast.cl/p/18378-18.html"
+    },
+    {
+     "boletin": "13828-19",
      "titulo": "",
-     "sintesis": "Permite que el administrador de un condominio emita certificados de residencia. El Senado le hizo cambios y la Cámara debe revisarlos, en tercer trámite y con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/17737-14.html"
+     "sintesis": "Regula las neurotecnologías, que leen o modifican la actividad del cerebro, y protege los datos neuronales de las personas. El Senado lo aprobó en 2021. Hoy lo discute la Cámara.",
+     "url": "https://urgenciaskast.cl/p/13828-19.html"
     },
     {
-     "boletin": "18189-14",
+     "boletin": "13529-34",
      "titulo": "",
-     "sintesis": "Amplía hasta 2029 el plazo para regularizar viviendas sin recepción definitiva y sube límites de superficie y avalúo. El Senado lo aprobó con cambios y volvió a la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18189-14.html"
+     "sintesis": "Obliga a los lugares privados de uso público a poner en sus baños el fono de ayuda por violencia contra la mujer. La Comisión de la Mujer lo aprobó en general. La Cámara lo debate.",
+     "url": "https://urgenciaskast.cl/p/13529-34.html"
     },
     {
-     "boletin": "16708-11",
+     "boletin": "17247-13",
      "titulo": "",
-     "sintesis": "Agrega la prevención de la infertilidad a las tareas de las matronas y permite indicar exámenes preventivos. El Senado lo aprobó. La Cámara lo aprobó en general y su comisión despachó el proyecto.",
-     "url": "https://urgenciaskast.cl/p/16708-11.html"
+     "sintesis": "Declara que el personal a contrata renovado por un segundo año seguido tiene confianza legítima de que seguirá en su cargo. La Comisión de Trabajo lo aprobó en general. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/17247-13.html"
     },
     {
-     "boletin": "16709-11",
-     "titulo": "Modifica la ley N° 20.418, que fija normas sobre información, orientación y prestaciones en materia de regulación de la fertilidad, para promover la información y educación sobre la infertilidad",
-     "sintesis": "Agrega la infertilidad a la información y orientación que la ley de regulación de la fertilidad reconoce a las personas. El Senado lo aprobó. La Cámara lo aprobó en general y espera su votación en particular.",
-     "url": "https://urgenciaskast.cl/p/16709-11.html"
-    },
-    {
-     "boletin": "15387-12",
+     "boletin": "17462-11",
      "titulo": "",
-     "sintesis": "Prohíbe las competiciones no autorizadas entre perros que pongan en peligro su integridad y las sanciona como maltrato animal. La Cámara lo aprobó en general. Espera su votación en particular.",
-     "url": "https://urgenciaskast.cl/p/15387-12.html"
+     "sintesis": "Permite informar en los centros de salud sobre el cáncer de tiroides y crear un registro nacional de pacientes. La Comisión de Salud lo aprobó en general y espera su discusión en la Sala.",
+     "url": "https://urgenciaskast.cl/p/17462-11.html"
     },
     {
-     "boletin": "18228-04",
+     "boletin": "17049-13",
      "titulo": "",
-     "sintesis": "Fija reglas para que la Tesorería cobre las deudas del CAE según la capacidad de pago del deudor. La comisión rechazó la idea de legislar. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18228-04.html"
+     "sintesis": "Extiende el permiso postnatal parental de las madres y el permiso pagado de los padres. Tres comisiones lo informaron. La Sala de la Cámara dejó pendiente su discusión general.",
+     "url": "https://urgenciaskast.cl/p/17049-13.html"
     },
     {
-     "boletin": "16593-06",
+     "boletin": "16172-17",
      "titulo": "",
-     "sintesis": "Amplía el concepto de lobby y agrava las sanciones por incumplir la ley del lobby. Está refundido con otros dos proyectos. Falta la votación general en la Sala de la Cámara.",
-     "url": "https://urgenciaskast.cl/p/16593-06.html"
+     "sintesis": "Restringe las causales para ser reconocido como indígena y elimina el requisito de autoidentificación. La Comisión de Derechos Humanos lo aprobó en general. Espera su discusión en la Sala de la Cámara.",
+     "url": "https://urgenciaskast.cl/p/16172-17.html"
     },
     {
-     "boletin": "16888-06",
+     "boletin": "18329-06",
+     "titulo": "Sanciona la ocupación de bienes nacionales de uso público mediante instalaciones precarias que sirven de base a la comisión de delitos",
+     "sintesis": "Castiga con cárcel instalar o usar carpas o rucos en el espacio público cuando dentro hay armas, drogas o especies robadas. La comisión aprobó la idea de legislar. Tiene urgencia simple.",
+     "url": "https://urgenciaskast.cl/p/18329-06.html"
+    },
+    {
+     "boletin": "18349-06",
+     "titulo": "Modifica el Código Penal y el Código Procesal Penal para tipificar como delito el empleo de bienes de uso público o de libre acceso al público para habitar o pernoctar y establecerlo como un delito de flagrancia permanente",
+     "sintesis": "Crea el delito de ocupar el espacio público para habitar o pernoctar y permite detener en flagrancia mientras dure la ocupación. Se tramita refundido con otra moción y tiene urgencia simple.",
+     "url": "https://urgenciaskast.cl/p/18349-06.html"
+    },
+    {
+     "boletin": "15779-03",
      "titulo": "",
-     "sintesis": "Moderniza la ley del lobby: crea los representantes calificados de intereses y amplía las autoridades obligadas. Es mensaje del gobierno y está refundido con dos mociones. Falta su votación general en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/16888-06.html"
+     "sintesis": "Busca que arriendos, aranceles educacionales, créditos hipotecarios y planes de salud se fijen en pesos y no en unidades de fomento. Está en primer trámite en la Cámara, refundido con otra moción.",
+     "url": "https://urgenciaskast.cl/p/15779-03.html"
     },
     {
-     "boletin": "16988-06",
+     "boletin": "15787-03",
      "titulo": "",
-     "sintesis": "Amplía el concepto de lobista y suma obligaciones de transparencia para sus actividades. Está refundido con otros dos proyectos. Falta la votación general en la Sala de la Cámara.",
-     "url": "https://urgenciaskast.cl/p/16988-06.html"
+     "sintesis": "Prohíbe que los contratos de servicios educacionales se pacten en unidades de fomento y exige que se fijen en moneda nacional. Está en primer trámite en la Cámara, refundido con otra moción.",
+     "url": "https://urgenciaskast.cl/p/15787-03.html"
     },
     {
-     "boletin": "17999-07",
+     "boletin": "18205-29",
      "titulo": "",
-     "sintesis": "Prohíbe que el Presidente indulte a personas condenadas por crímenes de lesa humanidad. La Comisión de Constitución lo rechazó en general. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/17999-07.html"
+     "sintesis": "Crea una ley propia para el fútbol amateur: lo declara de interés público y fija medidas de seguridad y transparencia. La Comisión de Deportes lo aprobó en general, en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18205-29.html"
     },
     {
-     "boletin": "17337-07",
+     "boletin": "18334-10",
      "titulo": "",
-     "sintesis": "Prohíbe la maternidad subrogada, o vientre de alquiler, anula esos contratos y crea delitos para quienes la promuevan. La Comisión de la Familia lo aprobó en general. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/17337-07.html"
+     "sintesis": "Aprueba una enmienda que amplía la Junta de Gobernadores del Organismo Internacional de Energía Atómica. El Senado ya lo aprobó y la comisión de la Cámara despachó el proyecto.",
+     "url": "https://urgenciaskast.cl/p/18334-10.html"
     },
     {
-     "boletin": "18166-24",
+     "boletin": "12760-29",
      "titulo": "",
-     "sintesis": "Obliga a las productoras de conciertos masivos a informar la visibilidad de cada sector antes de vender las entradas. La Comisión de Cultura lo aprobó en general. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18166-24.html"
-    },
-    {
-     "boletin": "18267-24",
-     "titulo": "",
-     "sintesis": "Protege las condiciones de los teloneros chilenos en conciertos de artistas extranjeros y crea multas por incumplir. Se tramita refundido con otra moción, en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18267-24.html"
-    },
-    {
-     "boletin": "17709-02",
-     "titulo": "",
-     "sintesis": "Obliga a controlar cada año, al azar, el consumo de drogas de todo el personal de las fuerzas armadas y policiales. La Comisión de Defensa lo rechazó en general y la Cámara aplazó su discusión.",
-     "url": "https://urgenciaskast.cl/p/17709-02.html"
-    },
-    {
-     "boletin": "18198-15",
-     "titulo": "",
-     "sintesis": "Refuerza la seguridad en el mar: exige radiobalizas, controles de alcohol y drogas a bordo, y sanciona borrar registros. La Comisión de Pesca lo aprobó en general, en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18198-15.html"
-    },
-    {
-     "boletin": "18345-13",
-     "titulo": "",
-     "sintesis": "Protege el sueldo del trabajador frente a embargos, aunque ya esté depositado en su cuenta bancaria. La Comisión de Educación lo rechazó en general. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18345-13.html"
-    },
-    {
-     "boletin": "18594-25",
-     "titulo": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección",
-     "sintesis": "Agrava las penas de la extorsión usada para controlar un territorio, como el cobro de protección, y castiga a quienes recaudan esos pagos. Tiene urgencia simple, en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18594-25.html"
+     "sintesis": "Pone por ley el nombre Luis Caco Suárez al gimnasio fiscal de Ancud. Es una moción de 2019 que la Comisión de Deportes de la Cámara aprobó el 3 de noviembre de 2026, en primer trámite.",
+     "url": "https://urgenciaskast.cl/p/12760-29.html"
     }
    ]
   },
   {
-   "fecha": "2026-12-01",
-   "hora": "10:30",
+   "fecha": "2026-12-02",
+   "hora": "11:00",
+   "camara": "Senado",
+   "organo": "Comisión Mixta para Boletín Nº 15975-25",
+   "proyectos": [
+    {
+     "boletin": "15975-25",
+     "titulo": "Crea el Subsistema de Inteligencia Económica y establece otras medidas para la prevención y alerta de actividades que digan relación con el crimen organizado",
+     "sintesis": "Crea un sistema para analizar información económica y detectar el crimen organizado y el lavado de dinero, con la UAF, el SII y Aduanas. Está en Comisión Mixta, que busca resolver las diferencias entre las cámaras.",
+     "url": "https://urgenciaskast.cl/p/15975-25.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "11:00",
+   "camara": "Senado",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "proyectos": [
+    {
+     "boletin": "17637-07",
+     "titulo": "",
+     "sintesis": "Crea en el Código Penal el delito de reclutar a niños, niñas o adolescentes para bandas criminales. La Cámara lo aprobó; ahora lo revisa la comisión de Constitución del Senado.",
+     "url": "https://urgenciaskast.cl/p/17637-07.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "12:30",
+   "camara": "Senado",
+   "organo": "Comisión de Obras Públicas",
+   "proyectos": [
+    {
+     "boletin": "8654-15",
+     "titulo": "",
+     "sintesis": "Cambia el autocontrol de pesaje de camiones en las empresas que generan carga, para proteger los caminos. Está en segundo trámite en el Senado, en su segundo informe de comisión.",
+     "url": "https://urgenciaskast.cl/p/8654-15.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "12:30",
+   "camara": "Senado",
+   "organo": "Comisión de Trabajo y Previsión Social",
+   "proyectos": [
+    {
+     "boletin": "11929-13",
+     "titulo": "",
+     "sintesis": "Crea el contrato por horas en el Código del Trabajo, con hasta 120 horas al mes. Está en primer trámite en el Senado, con urgencia suma.",
+     "url": "https://urgenciaskast.cl/p/11929-13.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:00",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
    "proyectos": [
@@ -232,124 +268,88 @@
    ]
   },
   {
-   "fecha": "2026-12-01",
-   "hora": "10:30",
-   "camara": "Senado",
-   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-   "proyectos": [
-    {
-     "boletin": "18258-07",
-     "titulo": "Modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros",
-     "sintesis": "Permite a las Fuerzas Armadas hacer controles de identidad y detenciones en flagrancia durante los estados de emergencia y catástrofe. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/18258-07.html"
-    },
-    {
-     "boletin": "18764-07",
-     "titulo": "Sanciona la administración temeraria de los fondos de pensiones",
-     "sintesis": "Crea un delito para quienes, en una AFP, causan por imprudencia grave un perjuicio relevante a los fondos de pensiones. Está en primer trámite, en la Comisión de Constitución del Senado.",
-     "url": "https://urgenciaskast.cl/p/18764-07.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "11:00",
-   "camara": "Senado",
-   "organo": "Comisión de Seguridad Pública",
-   "proyectos": [
-    {
-     "boletin": "18707-07",
-     "titulo": "Prohíbe la concesión de penas sustitutivas a las privativas o restrictivas de libertad respecto de los delitos que indica, con el objeto de asegurar el cumplimiento efectivo de las condenas",
-     "sintesis": "Prohíbe reemplazar la cárcel por otras penas en delitos como homicidio, extorsión y algunos de corrupción. Está en primer trámite en el Senado, con urgencia simple.",
-     "url": "https://urgenciaskast.cl/p/18707-07.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
-   "hora": "12:30",
-   "camara": "Senado",
-   "organo": "Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales",
-   "proyectos": [
-    {
-     "boletin": "16553-12",
-     "titulo": "",
-     "sintesis": "Da más facultades a la Superintendencia del Medio Ambiente para fiscalizar y sancionar, y fija reglas sobre ruidos. Está en segundo trámite en el Senado, con segundo informe de comisión y urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/16553-12.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "15:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Agricultura, Silvicultura y Desarrollo Rural",
+   "organo": "Comisión de Medio Ambiente y Recursos Naturales",
    "proyectos": [
     {
-     "boletin": "16962-01",
-     "titulo": "Modifica cuerpos legales que indica para establecer, como deber del Estado, la protección de la fauna silvestre",
-     "sintesis": "Establece como deber del Estado proteger la fauna silvestre y evitar que sus especies se extingan. Está en primer trámite en la Cámara, en discusión en la Comisión de Agricultura.",
-     "url": "https://urgenciaskast.cl/p/16962-01.html"
-    },
-    {
-     "boletin": "18269-01",
-     "titulo": "Establece medidas de prevención y control de riesgos asociados a perros salvajes o ferales, en la seguridad de las personas, el ganado y la fauna silvestre",
-     "sintesis": "Permite tomar medidas, como la captura, contra perros salvajes que atacan ganado, con denuncia previa. Está en primer trámite en la Cámara, en discusión en la Comisión de Agricultura.",
-     "url": "https://urgenciaskast.cl/p/18269-01.html"
-    },
-    {
-     "boletin": "18400-01",
-     "titulo": "Establece medidas a favor de la seguridad de las personas y la protección de la biodiversidad y la fauna local, por medio del control de los perros asilvestrados o ferales",
-     "sintesis": "Declara especie dañina e invasora a los perros asilvestrados y permite capturarlos y controlarlos bajo protocolos. Está en primer trámite en la Cámara, en discusión en la Comisión de Agricultura.",
-     "url": "https://urgenciaskast.cl/p/18400-01.html"
-    },
-    {
-     "boletin": "18720-01",
-     "titulo": "Modifica el Código de Comercio con el objeto de establecer un plazo perentorio para la inspección técnica presencial que deben realizar las compañías de seguro en caso de los siniestros agrícolas que se indican y consagrar una presunción legal en favor del asegurado",
-     "sintesis": "Propone dar a las aseguradoras 15 días para inspeccionar en terreno daños en cultivos; si no cumplen, se presume cierto lo declarado por el asegurado. Está en primer trámite en la Cámara.",
-     "url": "https://urgenciaskast.cl/p/18720-01.html"
+     "boletin": "18271-07",
+     "titulo": "Establece la obligación de declarar los aportes provenientes desde el extranjero para personas jurídicas sin fines de lucro",
+     "sintesis": "Obliga a las organizaciones sin fines de lucro a declarar los aportes que reciben desde el extranjero, con multa si no lo hacen. Está en primer trámite en la Cámara de Diputados.",
+     "url": "https://urgenciaskast.cl/p/18271-07.html"
     }
    ]
   },
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "15:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "organo": "Comisión de Minería y Energía",
    "proyectos": [
     {
-     "boletin": "18903-07",
-     "titulo": "Modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía",
-     "sintesis": "Hace electrónica la mayoría de las notificaciones en juicios civiles y ajusta la apelación y las pruebas. Está en primer trámite, en la Comisión de Constitución de la Cámara, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/18903-07.html"
+     "boletin": "16035-03",
+     "titulo": "Mejora la competencia y perfecciona el mercado del gas licuado",
+     "sintesis": "Propone separar la venta mayorista y minorista de gas licuado, prohibir contratos de exclusividad y controlar la ubicación de los cilindros. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/16035-03.html"
     }
    ]
   },
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "15:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Deportes y Recreación",
+   "organo": "Comisión de Mujeres y Equidad de Género",
    "proyectos": [
     {
-     "boletin": "18730-29",
-     "titulo": "Modifica el Capítulo VI del Título II del Libro I del Código del Trabajo, para ampliar la relación especial de trabajo a deportistas de modalidades o especialidades deportivas distintas al fútbol profesional",
-     "sintesis": "Extiende a deportistas de otras disciplinas, distintas del fútbol profesional, las reglas laborales especiales del Código del Trabajo. Está en primer trámite en la Cámara de Diputados, con urgencia simple.",
-     "url": "https://urgenciaskast.cl/p/18730-29.html"
+     "boletin": "13928-07",
+     "titulo": "Tipifica y sanciona la violencia digital",
+     "sintesis": "Propone castigar en el Código Penal la difusión de imágenes íntimas sin permiso, el hostigamiento y otras conductas de violencia digital. La Cámara lo aprobó y está en el Senado.",
+     "url": "https://urgenciaskast.cl/p/13928-07.html"
+    },
+    {
+     "boletin": "18621-34",
+     "titulo": "Perfecciona las normas sobre medidas cautelares en los procedimientos de violencia intrafamiliar y de violencia contra las mujeres en razón de su género, y modifica las leyes que indica",
+     "sintesis": "Perfecciona las medidas de protección que dictan los jueces en casos de violencia intrafamiliar y de violencia contra las mujeres por razón de género. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18621-34.html"
+    },
+    {
+     "boletin": "18682-34",
+     "titulo": "Fortalece la protección de las mujeres víctimas de violencia y de las víctimas de violencia intrafamiliar, agravando la sanción aplicable al quebrantamiento de resoluciones judiciales dictadas en su favor",
+     "sintesis": "Aumenta el castigo a quien incumpla órdenes judiciales que protegen a víctimas de violencia intrafamiliar o contra las mujeres. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18682-34.html"
     }
    ]
   },
   {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "hora": "15:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Educación",
+   "organo": "Comisión de Vivienda, Desarrollo Urbano y Bienes Nacionales",
    "proyectos": [
     {
-     "boletin": "18461-04",
-     "titulo": "Modifica la ley N°20.370, general de educación, para regular a los apoderados en el sistema educacional chileno",
-     "sintesis": "Regula quién puede ser apoderado en los colegios, su orden de prioridad, un límite de estudiantes por apoderado y la forma de delegar. Es una moción en primer trámite en la Cámara, sin urgencia.",
-     "url": "https://urgenciaskast.cl/p/18461-04.html"
+     "boletin": "18583-14",
+     "titulo": "Modifica el decreto ley N°1.305, de 1975, para garantizar que las postulaciones a los programas habitacionales puedan realizarse de modo individual o colectivo",
+     "sintesis": "Prohíbe exigir que las familias pertenezcan a un comité u otra organización para postular a programas de vivienda del Estado. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18583-14.html"
+    },
+    {
+     "boletin": "18649-14",
+     "titulo": "Prohíbe urbanizar o edificar en zonas con riesgo de inundación y establece sanciones por incumplimiento",
+     "sintesis": "Prohíbe urbanizar y construir en zonas con riesgo de inundación, con multas y sanciones para quienes lo incumplan. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18649-14.html"
+    },
+    {
+     "boletin": "18746-14",
+     "titulo": "Modifica leyes que indica con el objeto de hacer expedita la ejecución y formalización de viviendas de interés público y facilitar que estas se acojan al régimen de copropiedad inmobiliaria",
+     "sintesis": "Propone dar más cuotas para pagar derechos municipales, liberar de cobros notariales y ajustar la ley de condominios en viviendas de interés público. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18746-14.html"
+    },
+    {
+     "boletin": "18791-06",
+     "titulo": "Modifica leyes que indica con el objeto de establecer una duración determinada en el cargo de director de obras municipales",
+     "sintesis": "Limita a cuatro años el cargo de director de obras municipales, renovable por concurso y con un máximo de dos períodos seguidos. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18791-06.html"
     }
    ]
   }
