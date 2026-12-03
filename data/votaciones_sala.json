@@ -1,8 +1,22 @@
 {
- "actualizado": "2026-12-02T12:09-03:00",
- "desde": "2026-11-18",
+ "actualizado": "2026-12-03T14:19-03:00",
+ "desde": "2026-11-19",
  "fuente": "Cámara de Diputadas y Diputados, datos abiertos (votaciones de Sala)",
  "votaciones": [
+  {
+   "fecha": "2026-12-02",
+   "boletin": "16397-15",
+   "votaciones": 1,
+   "aprobadas": 1,
+   "rechazadas": 0,
+   "ultima": {
+    "hora": "13:17",
+    "resultado": "Aprobado",
+    "si": 134,
+    "no": 1,
+    "abstencion": 0
+   }
+  },
   {
    "fecha": "2026-12-01",
    "boletin": "18189-14",
@@ -113,20 +127,6 @@
     "si": 70,
     "no": 69,
     "abstencion": 0
-   }
-  },
-  {
-   "fecha": "2026-11-18",
-   "boletin": "14782-13",
-   "votaciones": 25,
-   "aprobadas": 21,
-   "rechazadas": 4,
-   "ultima": {
-    "hora": "14:56",
-    "resultado": "Aprobado",
-    "si": 86,
-    "no": 53,
-    "abstencion": 4
    }
   }
  ],
