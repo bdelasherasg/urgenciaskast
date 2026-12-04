@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-03T14:21-03:00",
- "desde": "2026-12-03",
- "hasta": "2026-12-16",
+ "actualizado": "2026-12-04T06:43-03:00",
+ "desde": "2026-12-04",
+ "hasta": "2026-12-17",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -10,16 +10,15 @@
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
-   "estado": "asistida",
-   "consultado": "2026-12-01T11:08",
-   "citaciones": 3,
+   "estado": "sin_actualizar",
    "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-50: HTTP Error 403: Forbidden",
    "control": [],
+   "conservadas": 0,
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-03T14:19",
+   "consultado": "2026-12-04T06:42",
    "sesiones": 4,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -37,7 +36,7 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-03T14:19",
+   "consultado": "2026-12-04T06:42",
    "grupos": 9
   },
   "resultados_senado": {
@@ -51,79 +50,6 @@
   }
  },
  "sesiones": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "10:00",
-   "horario": "10:00 a 23:59",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
-   "lugar": "Sala de Lectura, primer nivel (Presencial)",
-   "materias": [
-    "La COMISIÓN DE FUTURO, CIENCIAS, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN celebrará sesión especial el próximo jueves 3 de diciembre, a partir de las 10:00 horas, en la sala de lectura de la sede del Congreso Nacional en Santiago, con objeto de proceder a la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto de ley que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia a",
-    "La Comisión ha invitado a la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.",
-    "* Ministra de Ciencia."
-   ],
-   "boletines": [
-    "17795-19"
-   ],
-   "estado": "sin efecto",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Votación"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "10:30",
-   "horario": "10:30 a 12:30",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Personas Mayores y Discapacidad",
-   "lugar": "",
-   "materias": [
-    "Otros",
-    "(Presencial)",
-    "Conocer los antecedentes y circunstancias del incendio ocurrido en una residencia de personas mayores.",
-    "La sesión se desarrollará en el Centro Cultural de Pitrufquén, ubicado en Vicuña Mackenna 891, comuna de Pitrufquén, Región de la Araucanía",
-    "Para este objeto, se ha invitado a participar a las autoridades y a representantes de la sociedad civil que a continuación se señalan:",
-    "- A la Alcaldesa de Pitrufquén, Jacqueline Romero Inzunza.",
-    "- Al Gobernador Regional de La Araucanía, René Saffirio Espinoza.",
-    "- Al Subsecretario de Servicios Sociales Alejandro Fernández.",
-    "- A la Directora Senama nacional, Muriel Abad Andrades.",
-    "- A la Seremi de Desarrollo Social de La Araucanía, Paulina Fernández Peña."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "15:00",
-   "horario": "15:00 a 17:00",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Zonas Extremas y Antártica Chilena",
-   "lugar": "",
-   "materias": [
-    "Otra",
-    "(Presencial)",
-    "Esta sesión especial se celebrará en el Salón Pleno del Gobierno Regional de Tarapacá, ubicado en avenida Arturo Prat N° 1099, Iquique, con el objeto de recibir en audiencia al Subsecretario de Desarrollo Regional y Administrativo, quien informará acerca de los avances en las materias planteadas por las comunas de la Región de Tarapacá, contenidas en el informe de audiencias territoriales elaborado por esta Comisión y remitido a dicha Subsecretaría. - El señor Subsecretario de Desarrollo Regiona",
-    "- Gobernador Regional de Tarapacá, señor José Miguel Carvajal Gallardo;",
-    "- Consejeros Regionales de Tarapacá;",
-    "- Alcalde de Iquique, señor Mauricio Soria Macchiavello;",
-    "- Alcalde de Alto Hospicio, señor Patricio Ferreira Rivera;",
-    "- Alcalde de Pozo Almonte, señor Richard Godoy Aguirre;",
-    "- Alcalde de Pica, señor Iván Infante Chacón;",
-    "- Alcalde de Huara, señor José Bartolo Vinaya;"
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
   {
    "fecha": "2026-12-14",
    "hora": "17:00",
@@ -1959,6 +1885,79 @@
    ],
    "tabla_leida": "2026-12-01T11:28",
    "asistida": true
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:00",
+   "horario": "10:00 a 23:59",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+   "lugar": "Sala de Lectura, primer nivel (Presencial)",
+   "materias": [
+    "La COMISIÓN DE FUTURO, CIENCIAS, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN celebrará sesión especial el próximo jueves 3 de diciembre, a partir de las 10:00 horas, en la sala de lectura de la sede del Congreso Nacional en Santiago, con objeto de proceder a la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto de ley que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia a",
+    "La Comisión ha invitado a la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.",
+    "* Ministra de Ciencia."
+   ],
+   "boletines": [
+    "17795-19"
+   ],
+   "estado": "sin efecto",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:30",
+   "horario": "10:30 a 12:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Personas Mayores y Discapacidad",
+   "lugar": "",
+   "materias": [
+    "Otros",
+    "(Presencial)",
+    "Conocer los antecedentes y circunstancias del incendio ocurrido en una residencia de personas mayores.",
+    "La sesión se desarrollará en el Centro Cultural de Pitrufquén, ubicado en Vicuña Mackenna 891, comuna de Pitrufquén, Región de la Araucanía",
+    "Para este objeto, se ha invitado a participar a las autoridades y a representantes de la sociedad civil que a continuación se señalan:",
+    "- A la Alcaldesa de Pitrufquén, Jacqueline Romero Inzunza.",
+    "- Al Gobernador Regional de La Araucanía, René Saffirio Espinoza.",
+    "- Al Subsecretario de Servicios Sociales Alejandro Fernández.",
+    "- A la Directora Senama nacional, Muriel Abad Andrades.",
+    "- A la Seremi de Desarrollo Social de La Araucanía, Paulina Fernández Peña."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Zonas Extremas y Antártica Chilena",
+   "lugar": "",
+   "materias": [
+    "Otra",
+    "(Presencial)",
+    "Esta sesión especial se celebrará en el Salón Pleno del Gobierno Regional de Tarapacá, ubicado en avenida Arturo Prat N° 1099, Iquique, con el objeto de recibir en audiencia al Subsecretario de Desarrollo Regional y Administrativo, quien informará acerca de los avances en las materias planteadas por las comunas de la Región de Tarapacá, contenidas en el informe de audiencias territoriales elaborado por esta Comisión y remitido a dicha Subsecretaría. - El señor Subsecretario de Desarrollo Regiona",
+    "- Gobernador Regional de Tarapacá, señor José Miguel Carvajal Gallardo;",
+    "- Consejeros Regionales de Tarapacá;",
+    "- Alcalde de Iquique, señor Mauricio Soria Macchiavello;",
+    "- Alcalde de Alto Hospicio, señor Patricio Ferreira Rivera;",
+    "- Alcalde de Pozo Almonte, señor Richard Godoy Aguirre;",
+    "- Alcalde de Pica, señor Iván Infante Chacón;",
+    "- Alcalde de Huara, señor José Bartolo Vinaya;"
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
   }
  ],
  "probables": [
@@ -2029,15 +2028,7 @@
    "camara": "Cámara de Diputados"
   }
  ],
- "plazos_indicaciones": [
-  {
-   "boletin": "18860-15",
-   "materia": "Proyecto de ley que modifica el Código de Comercio para regular las condiciones de contratación y pago de los servicios de transporte de carga por carretera por empresas de menor tamaño",
-   "fecha": "2026-12-03",
-   "hora": "12:00",
-   "donde": "Para presentar en secretaría"
-  }
- ],
+ "plazos_indicaciones": [],
  "proyectos": {
   "13928-07": {
    "boletin": "13928-07",
