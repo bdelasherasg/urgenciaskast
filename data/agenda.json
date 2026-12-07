@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-06T23:35-03:00",
- "desde": "2026-12-06",
- "hasta": "2026-12-19",
+ "actualizado": "2026-12-07T10:27-03:00",
+ "desde": "2026-12-07",
+ "hasta": "2026-12-20",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -11,15 +11,15 @@
   },
   "camara": {
    "estado": "sin_actualizar",
-   "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-50: HTTP Error 403: Forbidden",
+   "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-50: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-51: HTTP Error 403: Forbidden",
    "control": [],
    "conservadas": 0,
-   "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+   "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-50"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-06T23:34",
-   "sesiones": 4,
+   "consultado": "2026-12-07T10:26",
+   "sesiones": 7,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -32,11 +32,11 @@
    "estado": "asistida",
    "tablas": 7,
    "creadas": 6,
-   "sin_tabla": 1
+   "sin_tabla": 4
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-06T23:34",
+   "consultado": "2026-12-07T10:26",
    "grupos": 9
   },
   "resultados_senado": {
@@ -66,6 +66,63 @@
    "clase": "Ordinaria",
    "tabla": "por_confirmar",
    "id_camara": "4863",
+   "celebrada": false,
+   "actividad": "Sala"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "10:00",
+   "horario": "10:00 a 14:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 104,
+   "clase": "Ordinaria",
+   "tabla": "por_confirmar",
+   "id_camara": "4864",
+   "celebrada": false,
+   "actividad": "Sala"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "horario": "19:30 a 21:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 105,
+   "clase": "Especial",
+   "tabla": "por_confirmar",
+   "id_camara": "4865",
+   "celebrada": false,
+   "actividad": "Sala"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "10:00",
+   "horario": "10:00 a 14:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 106,
+   "clase": "Ordinaria",
+   "tabla": "por_confirmar",
+   "id_camara": "4866",
    "celebrada": false,
    "actividad": "Sala"
   }
