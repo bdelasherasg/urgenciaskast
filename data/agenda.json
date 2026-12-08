@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-07T10:27-03:00",
- "desde": "2026-12-07",
- "hasta": "2026-12-20",
+ "actualizado": "2026-12-08T01:26-03:00",
+ "desde": "2026-12-08",
+ "hasta": "2026-12-21",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -18,8 +18,8 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-07T10:26",
-   "sesiones": 7,
+   "consultado": "2026-12-08T01:25",
+   "sesiones": 6,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -30,14 +30,14 @@
   },
   "tabla_sala": {
    "estado": "asistida",
-   "tablas": 7,
-   "creadas": 6,
+   "tablas": 6,
+   "creadas": 7,
    "sin_tabla": 4
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-07T10:26",
-   "grupos": 9
+   "consultado": "2026-12-08T01:25",
+   "grupos": 8
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -128,190 +128,6 @@
   }
  ],
  "pasadas": [
-  {
-   "fecha": "2026-11-30",
-   "hora": "10:00",
-   "horario": "10:00 a 13:45",
-   "camara": "Senado",
-   "organo": "Comisión de Hacienda",
-   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
-   "materias": [
-    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
-   ],
-   "boletines": [
-    "18643-05"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "10:30",
-   "horario": "10:30 a 12:00",
-   "camara": "Senado",
-   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-   "lugar": "Sala N° 1 del ex edificio Congreso Nacional, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 17637-07 ) Continuar con el estudio del proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).",
-    "A esta sesión han sido invitados el Fiscal Nacional del Ministerio Público, señor Ángel Valencia, y los profesores de Derecho Penal, señoras Rocío Lorca y Tatiana Vargas, y señores José Luis Guzmán, Héctor Hernández, Alejandro Leiva y Francisco Maldonado."
-   ],
-   "boletines": [
-    "17637-07"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "11:00",
-   "horario": "11:00 a 12:30",
-   "camara": "Senado",
-   "organo": "Comisión de la Mujer y Equidad de Género",
-   "lugar": "Sala de Sesiones Ex Congreso Santiago",
-   "materias": [
-    "1.- Para tomar conocimiento de las medidas adoptadas por las Fuerzas Armadas, y de Orden y Seguridad Pública, respecto de las denuncias por acoso y abuso sexual de las que se ha tenido conocimiento público.",
-    "Se ha invitado especialmente a representantes de la Armada de Chile, del Ejército de Chile; de la Fuerza Aérea de Chile; de la Policía de Investigaciones y de Carabieneros de Chile."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "12:00",
-   "horario": "12:00 a 13:30",
-   "camara": "Senado",
-   "organo": "Comisión de Gobierno, Descentralización y Regionalización",
-   "lugar": "Salón de los Presidentes, Santiago",
-   "materias": [
-    "1.- Recibir en audiencia al Ministro del Interior, señor Claudio Alvarado; al Subsecretario del Interior, señor Máximo Pavez y al Director del Servicio Nacional de Migraciones, señor Frank Sauerbaum, con el fin de tomar conocimiento de la situación y estado actual de las expulsiones de inmigrantes.",
-    "2.- ( Bol.N° 18338-06 ) Escuchar exposiciones sobre el proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios (Boletines N°s 18.338-06; 17.211-06; 18.020-06, y 17.790-06, refundidos)."
-   ],
-   "boletines": [
-    "17211-06",
-    "17790-06",
-    "18020-06",
-    "18338-06"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "12:01",
-   "horario": "12:01 a 18:22",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [
-    "Sesión ordinaria de Acusación constitucional deducida por diez diputadas y diputados en contra del Ministro de Justicia y Derechos Humanos, señor Fernando Rabat Celis, de conformidad con lo dispuesto en los artículos 52 N° 2 letra b) de la Constitución Política de la República, y 37 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso Nacional."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 100,
-   "clase": "Ordinaria",
-   "tabla": "cargada",
-   "id_camara": "4860",
-   "celebrada": true,
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de Acusación constitucional deducida por diez diputadas y diputados en contra del Ministro de Justicia y Derechos Humanos, señor Fernando Rabat Celis, de conformidad con lo dispuesto en los artículos 52 N° 2 letra b) de la Constitución Política de la República, y 37 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso Nacional.",
-     "boletines": [],
-     "detalle": "Artículos 42 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso · Nacional, y 334 y siguientes del Reglamento de la Corporación"
-    }
-   ],
-   "tabla_leida": "2026-12-01T11:09",
-   "asistida": true,
-   "actividad": "Otra"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:00",
-   "horario": "15:00 a 17:00",
-   "camara": "Senado",
-   "organo": "Comisión de Minería y Energía",
-   "lugar": "Sala de Sesiones, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 18821-08 ) Modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres.",
-    "A esta sesión fueron especialmente invitados la Ministra de Energía, señora Ximena Rincón; el Subsecretario de Transportes, señor Martín Mackenna; el Presidente de la Asociación de Vehículos Eléctricos de Chile A.G., señor Rodrigo Salcedo; el Gerente General de COPEC, señor Arturo Natho, y el Dr. Matías Díaz, Director del Departamento de Ingeniería Eléctrica de la Universidad de Santiago de Chile."
-   ],
-   "boletines": [
-    "18821-08"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "15:30",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Control del Sistema de Inteligencia del Estado",
-   "lugar": "Sala Pedro Pablo Álvarez-Salamanca",
-   "materias": [
-    "Recibir los informes de los organismos que se señalan enseguida, sobre el cumplimiento de los objetivos generales para los cuales están destinados los gastos reservados correspondiente al primer semestre de 2026:",
-    "- Ministerio de Seguridad Pública, en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863; en la ley N°21.730, que creó el Ministerio de Seguridad Pública, y el decreto supremo N°349, de 2025, del Ministerio de Hacienda, que creó la partida presupuestaria 32, capítulo 01, programa 01, subtítulo 22, glosa 03 que entrega recursos para gastos reservados a la Subsecretaría de Seguridad Pública.",
-    "- Agencia Nacional de Inteligencia (ANI) en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863.",
-    "Se ha invitado al señor Ministro de Seguridad Pública y a la señora Subsecretaria de Seguridad Pública.",
-    "Se ha invitado al señor Director de la Agencia."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "15:30 a 17:00",
-   "camara": "Senado",
-   "organo": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
-   "lugar": "Salón de Los Presidentes, Santiago",
-   "materias": [
-    "1.- ( Bol.N° 12712-24 ) Continuar la discusión en particular del proyecto de ley, en segundo trámite constitucional, de Patrimonio Cultural (Boletín N° 12.712-24)."
-   ],
-   "boletines": [
-    "12712-24"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2026-11-30",
-   "hora": "15:30",
-   "horario": "Desde 15:30",
-   "camara": "Senado",
-   "organo": "Comisión de Hacienda",
-   "lugar": "Sala N° 3, tercer piso, Senado en SANTIAGO",
-   "materias": [
-    "1.- ( Bol.N° 18643-05 ) Reforma al mercado de capitales y financiamiento de la casa propia"
-   ],
-   "boletines": [
-    "18643-05"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
   {
    "fecha": "2026-12-01",
    "hora": "08:30",
@@ -5863,56 +5679,6 @@
    },
    "dias_tramite": 881
   },
-  "17211-06": {
-   "boletin": "17211-06",
-   "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de establecer los requisitos que indica, para las empresas que ofrecen el suministro de raciones alimenticias.",
-   "fecha_ingreso": "2024-10-29",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Gobierno, Descentralización y Regionalización",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2024-10-29",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2024-10-30",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-04",
-     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondiente a los Boletines N° 18.338-06, 18.020-06, 17.211-06 y 17.790-06",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17211-06",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17211-06",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=17837&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 762
-  },
   "17293-27": {
    "boletin": "17293-27",
    "titulo": "Modifica la ley N° 21.255, que Establece el Estatuto Antártico Chileno, en materia de difusión del territorio antártico chileno y su representación cartográfica",
@@ -6443,56 +6209,6 @@
     "mixta": false
    },
    "dias_tramite": 504
-  },
-  "17790-06": {
-   "boletin": "17790-06",
-   "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección de las personas trabajadoras de empresas prestadoras de servicios de alimentación.",
-   "fecha_ingreso": "2025-08-20",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Gobierno, Descentralización y Regionalización",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2025-08-20",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2025-09-02",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-04",
-     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondiente a los Boletines N° 18.338-06, 18.020-06, 17.211-06 y 17.790-06",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17790-06",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17790-06",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18442&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 467
   },
   "17795-19": {
    "boletin": "17795-19",
@@ -7354,56 +7070,6 @@
    },
    "dias_tramite": 419
   },
-  "18020-06": {
-   "boletin": "18020-06",
-   "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, en materia de condiciones laborales del personal que se desempeña en la manipulación de alimentos",
-   "fecha_ingreso": "2025-12-16",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Gobierno, Descentralización y Regionalización",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2025-12-16",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2025-12-17",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-04",
-     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondiente a los Boletines N° 18.338-06, 18.020-06, 17.211-06 y 17.790-06",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18020-06",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18020-06",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18683&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 349
-  },
   "18041-18": {
    "boletin": "18041-18",
    "titulo": "Prohíbe y sanciona la realización de intervenciones quirúrgicas u hormonales en menores de dieciocho años, que tengan por objeto afirmar su identificación con el sexo opuesto",
@@ -8173,68 +7839,6 @@
     "mixta": false
    },
    "dias_tramite": 178
-  },
-  "18338-06": {
-   "boletin": "18338-06",
-   "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios",
-   "fecha_ingreso": "2026-06-10",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Gobierno, Descentralización y Regionalización",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2026-06-10",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-16",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno, Descentralización y Regionalización",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-16",
-     "descripcion": "La Sala acuerda que el proyecto de ley, una vez despachado por la Comisión de Gobierno, Descentralización y Regionalización, sea conocido por la Comisión de Educación, en dos sesiones.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-23",
-     "descripcion": "El Honorable Senador señor De Urresti adhiere a este proyecto de ley",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-04",
-     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondientes a los Boletines N° 18.338-06, 18.020-06, 17.211-06 y 17.790-06",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18338-06",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18338-06",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19014&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 173
   },
   "18349-06": {
    "boletin": "18349-06",
@@ -10281,50 +9885,6 @@
     "plazo_dias": null
    },
    "dias_tramite": 48
-  },
-  "18821-08": {
-   "boletin": "18821-08",
-   "titulo": "Modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres",
-   "fecha_ingreso": "2026-10-28",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Minería y Energía",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2026-10-28",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-10-28",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Minería y Energía",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18821-08",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18821-08",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19504&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 33
   },
   "18829-15": {
    "boletin": "18829-15",
