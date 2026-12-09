@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T02:46-03:00",
+ "actualizado": "2026-12-09T17:59-03:00",
  "desde": "2026-12-09",
  "hasta": "2026-12-22",
  "fuentes": {
@@ -18,7 +18,7 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-09T02:46",
+   "consultado": "2026-12-09T17:58",
    "sesiones": 5,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -36,7 +36,7 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-09T02:46",
+   "consultado": "2026-12-09T17:59",
    "grupos": 6
   },
   "resultados_senado": {
