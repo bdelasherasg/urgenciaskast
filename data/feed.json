@@ -1,38 +1,14 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-08T15:26-03:00",
+ "actualizado": "2026-12-09T02:45-03:00",
  "conteos": {
-  "urgencias_vigentes": 11,
+  "urgencias_vigentes": 8,
   "discusion_inmediata": 0,
-  "vencen_7_dias": 11,
+  "vencen_7_dias": 8,
   "citaciones_7_dias": 0
  },
  "proximos_vencimientos": [
-  {
-   "boletin": "18754-17",
-   "titulo": "Reforma el Instituto Nacional de Derechos Humanos",
-   "sintesis": "Reforma el Instituto Nacional de Derechos Humanos: reduce su Consejo de 11 a 5 miembros, crea una Dirección Ejecutiva y elimina su facultad de presentar querellas. Está en primer trámite en la Cámara, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-08",
-   "url": "https://urgenciaskast.cl/p/18754-17.html"
-  },
-  {
-   "boletin": "18803-13",
-   "titulo": "Modifica la ley N° 21.063, que crea el seguro para el acompañamiento de niños y niñas (Ley Sanna), para incorporar nueva contingencia y extender la cobertura en aquellas que indica",
-   "sintesis": "Amplía el seguro Ley Sanna, que da permiso y subsidio a quienes acompañan a un niño con una condición grave de salud. Está en primer trámite en la Cámara, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-08",
-   "url": "https://urgenciaskast.cl/p/18803-13.html"
-  },
-  {
-   "boletin": "18903-07",
-   "titulo": "Modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía",
-   "sintesis": "Hace electrónica la mayoría de las notificaciones en juicios civiles y ajusta la apelación y las pruebas. Está en primer trámite, en la Comisión de Constitución de la Cámara, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-08",
-   "url": "https://urgenciaskast.cl/p/18903-07.html"
-  },
   {
    "boletin": "18072-02",
    "titulo": "Modifica la ley orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante restituyendo la denominación Gobernación Marítima de Chiloé",
@@ -56,6 +32,30 @@
    "urgencia": "Suma",
    "vence": "2026-12-09",
    "url": "https://urgenciaskast.cl/p/18258-07.html"
+  },
+  {
+   "boletin": "18389-04",
+   "titulo": "Faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar",
+   "sintesis": "Permite que los colegios con más postulantes que cupos elijan a sus alumnos con entrevistas y otros criterios, en vez del azar. Está en el Senado, en discusión general, con suma urgencia.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18389-04.html"
+  },
+  {
+   "boletin": "18436-15",
+   "titulo": "Modifica la Ley Orgánica de la Empresa de los Ferrocarriles del Estado, con el objeto de establecer una exención de derechos y tributos municipales por la ejecución de obras ferroviarias y declarar dichas obras como infraestructura ejecutada por el Estado",
+   "sintesis": "Exime a la Empresa de los Ferrocarriles del Estado de derechos municipales por sus obras ferroviarias y las declara obras del Estado que no necesitan permiso municipal. Está en el Senado.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18436-15.html"
+  },
+  {
+   "boletin": "18464-14",
+   "titulo": "Modifica el decreto ley N° 2.695, de 1979, estableciendo un nuevo procedimiento para la regularización de la posesión de la pequeña propiedad raíz y la constitución del dominio sobre ella, en situaciones de emergencia",
+   "sintesis": "Crea un procedimiento más rápido para regularizar la posesión de viviendas de personas afectadas por sismos y otras catástrofes. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
+   "urgencia": "Suma",
+   "vence": "2026-12-09",
+   "url": "https://urgenciaskast.cl/p/18464-14.html"
   }
  ],
  "agenda": [],
