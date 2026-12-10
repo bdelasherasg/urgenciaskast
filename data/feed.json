@@ -1,61 +1,21 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-09T17:58-03:00",
+ "actualizado": "2026-12-10T06:38-03:00",
  "conteos": {
-  "urgencias_vigentes": 8,
+  "urgencias_vigentes": 1,
   "discusion_inmediata": 0,
-  "vencen_7_dias": 8,
+  "vencen_7_dias": 1,
   "citaciones_7_dias": 0
  },
  "proximos_vencimientos": [
   {
-   "boletin": "18072-02",
-   "titulo": "Modifica la ley orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante restituyendo la denominación Gobernación Marítima de Chiloé",
-   "sintesis": "Cambia el nombre de la Gobernación Marítima de Castro por Gobernación Marítima de Chiloé. Una comisión del Senado lo aprobó y sigue en primer trámite.",
+   "boletin": "18341-25",
+   "titulo": "Crea el registro de actos vandálicos e incivilidades",
+   "sintesis": "Crea un registro de actos vandálicos e incivilidades, con restricciones temporales a beneficios del Estado. Está en primer trámite en la Cámara, con urgencia suma.",
    "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18072-02.html"
-  },
-  {
-   "boletin": "18255-31",
-   "titulo": "Establece un beneficio de compensación por la compra de pañales y de medicamentos",
-   "sintesis": "Crea un beneficio que devuelve el IVA de pañales y medicamentos de uso permanente a los hogares del 80 por ciento más vulnerable. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18255-31.html"
-  },
-  {
-   "boletin": "18258-07",
-   "titulo": "Modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros",
-   "sintesis": "Permite a las Fuerzas Armadas hacer controles de identidad y detenciones en flagrancia durante los estados de emergencia y catástrofe. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18258-07.html"
-  },
-  {
-   "boletin": "18389-04",
-   "titulo": "Faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar",
-   "sintesis": "Permite que los colegios con más postulantes que cupos elijan a sus alumnos con entrevistas y otros criterios, en vez del azar. Está en el Senado, en discusión general, con suma urgencia.",
-   "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18389-04.html"
-  },
-  {
-   "boletin": "18436-15",
-   "titulo": "Modifica la Ley Orgánica de la Empresa de los Ferrocarriles del Estado, con el objeto de establecer una exención de derechos y tributos municipales por la ejecución de obras ferroviarias y declarar dichas obras como infraestructura ejecutada por el Estado",
-   "sintesis": "Exime a la Empresa de los Ferrocarriles del Estado de derechos municipales por sus obras ferroviarias y las declara obras del Estado que no necesitan permiso municipal. Está en el Senado.",
-   "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18436-15.html"
-  },
-  {
-   "boletin": "18464-14",
-   "titulo": "Modifica el decreto ley N° 2.695, de 1979, estableciendo un nuevo procedimiento para la regularización de la posesión de la pequeña propiedad raíz y la constitución del dominio sobre ella, en situaciones de emergencia",
-   "sintesis": "Crea un procedimiento más rápido para regularizar la posesión de viviendas de personas afectadas por sismos y otras catástrofes. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
-   "urgencia": "Suma",
-   "vence": "2026-12-09",
-   "url": "https://urgenciaskast.cl/p/18464-14.html"
+   "vence": "2026-12-10",
+   "url": "https://urgenciaskast.cl/p/18341-25.html"
   }
  ],
  "agenda": [],
