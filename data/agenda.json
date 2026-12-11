@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-10T06:38-03:00",
- "desde": "2026-12-10",
- "hasta": "2026-12-23",
+ "actualizado": "2026-12-11T02:54-03:00",
+ "desde": "2026-12-11",
+ "hasta": "2026-12-24",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -18,7 +18,7 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-10T06:38",
+   "consultado": "2026-12-11T02:53",
    "sesiones": 4,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -36,7 +36,7 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-10T06:38",
+   "consultado": "2026-12-11T02:53",
    "grupos": 3
   },
   "resultados_senado": {
@@ -127,284 +127,10 @@
    "actividad": "Sala"
   }
  ],
- "pasadas": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "10:00",
-   "horario": "10:00 a 23:59",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
-   "lugar": "Sala de Lectura, primer nivel (Presencial)",
-   "materias": [
-    "La COMISIÓN DE FUTURO, CIENCIAS, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN celebrará sesión especial el próximo jueves 3 de diciembre, a partir de las 10:00 horas, en la sala de lectura de la sede del Congreso Nacional en Santiago, con objeto de proceder a la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto de ley que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia a",
-    "La Comisión ha invitado a la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.",
-    "* Ministra de Ciencia."
-   ],
-   "boletines": [
-    "17795-19"
-   ],
-   "estado": "sin efecto",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Votación"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "10:30",
-   "horario": "10:30 a 12:30",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Personas Mayores y Discapacidad",
-   "lugar": "",
-   "materias": [
-    "Otros",
-    "(Presencial)",
-    "Conocer los antecedentes y circunstancias del incendio ocurrido en una residencia de personas mayores.",
-    "La sesión se desarrollará en el Centro Cultural de Pitrufquén, ubicado en Vicuña Mackenna 891, comuna de Pitrufquén, Región de la Araucanía",
-    "Para este objeto, se ha invitado a participar a las autoridades y a representantes de la sociedad civil que a continuación se señalan:",
-    "- A la Alcaldesa de Pitrufquén, Jacqueline Romero Inzunza.",
-    "- Al Gobernador Regional de La Araucanía, René Saffirio Espinoza.",
-    "- Al Subsecretario de Servicios Sociales Alejandro Fernández.",
-    "- A la Directora Senama nacional, Muriel Abad Andrades.",
-    "- A la Seremi de Desarrollo Social de La Araucanía, Paulina Fernández Peña."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "15:00",
-   "horario": "15:00 a 17:00",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión de Zonas Extremas y Antártica Chilena",
-   "lugar": "",
-   "materias": [
-    "Otra",
-    "(Presencial)",
-    "Esta sesión especial se celebrará en el Salón Pleno del Gobierno Regional de Tarapacá, ubicado en avenida Arturo Prat N° 1099, Iquique, con el objeto de recibir en audiencia al Subsecretario de Desarrollo Regional y Administrativo, quien informará acerca de los avances en las materias planteadas por las comunas de la Región de Tarapacá, contenidas en el informe de audiencias territoriales elaborado por esta Comisión y remitido a dicha Subsecretaría. - El señor Subsecretario de Desarrollo Regiona",
-    "- Gobernador Regional de Tarapacá, señor José Miguel Carvajal Gallardo;",
-    "- Consejeros Regionales de Tarapacá;",
-    "- Alcalde de Iquique, señor Mauricio Soria Macchiavello;",
-    "- Alcalde de Alto Hospicio, señor Patricio Ferreira Rivera;",
-    "- Alcalde de Pozo Almonte, señor Richard Godoy Aguirre;",
-    "- Alcalde de Pica, señor Iván Infante Chacón;",
-    "- Alcalde de Huara, señor José Bartolo Vinaya;"
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  }
- ],
- "probables": [
-  {
-   "boletin": "18341-25",
-   "vence": "2026-12-10",
-   "tipo": "Suma",
-   "camara": "Cámara de Diputados"
-  }
- ],
+ "pasadas": [],
+ "probables": [],
  "plazos_indicaciones": [],
  "proyectos": {
-  "17795-19": {
-   "boletin": "17795-19",
-   "titulo": "Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-   "fecha_ingreso": "2025-08-21",
-   "iniciativa": "Moción",
-   "camara_origen": "Cámara de Diputados",
-   "urgencia_actual": "Simple",
-   "etapa": "Primer trámite constitucional (C.Diputados)",
-   "subetapa": "Segundo informe de comisión de Ciencias y Tecnología",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-10-13",
-     "retiro": "2025-11-04",
-     "camara": "Cámara de Diputados",
-     "oficio": "1150-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-11-04",
-     "retiro": "2025-12-03",
-     "camara": "Cámara de Diputados",
-     "oficio": "1226-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-12-03",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "1316-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-01-06",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "1458-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-03-02",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "1603-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-09-02",
-     "retiro": "2026-09-28",
-     "camara": "Cámara de Diputados",
-     "oficio": "298-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-09-28",
-     "retiro": "2026-10-26",
-     "camara": "Cámara de Diputados",
-     "oficio": "346-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-10-26",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "406-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2025-08-21",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-09-01",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-10-13",
-     "descripcion": "Cuenta del Mensaje 1150-373 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-04",
-     "descripcion": "Cuenta del Mensaje 1226-373 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-12-03",
-     "descripcion": "Cuenta del Mensaje 1316-373 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-01-06",
-     "descripcion": "Cuenta del Mensaje 1458-373 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-01-12",
-     "descripcion": "Oficio del Presidente de la República (N° 287-373), mediante el cual formula indicación al proyecto. Se adjunta informe financiero N° 16/12.01.2026.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-03-02",
-     "descripcion": "Cuenta del Mensaje 1603-373 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-04-06",
-     "descripcion": "Primer informe de comisión de Ciencias y Tecnología.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-04-13",
-     "descripcion": "Cuenta de primer informe de comisión .  .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-06",
-     "descripcion": "Queda pendiente .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-13",
-     "descripcion": "Discusión general . Queda pendiente .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-22",
-     "descripcion": "Discusión general . Aprobado en general",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-22",
-     "descripcion": "Comunica a la Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación que la Sala aprobó en general el proyecto. Por haber sido objeto de indicaciones, se remiten los antecedentes para segundo informe reglamentario.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-02",
-     "descripcion": "Cuenta del Mensaje 298-374 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-28",
-     "descripcion": "Cuenta del Mensaje 346-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-10-26",
-     "descripcion": "Cuenta del Mensaje 406-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17795-19",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17795-19",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18447&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 2,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 3,
-   "camara_actual": "Cámara de Diputados",
-   "urgencia_vigente": {
-    "tipo": "Simple",
-    "desde": "2026-10-26",
-    "vence": "2026-11-25",
-    "camara": "Cámara de Diputados",
-    "estado": "vencida",
-    "plazo_dias": 30,
-    "oficio": "406-374",
-    "mixta": false
-   },
-   "dias_tramite": 466
-  },
   "18702-05": {
    "boletin": "18702-05",
    "titulo": "Ley de Presupuestos para el Sector Público correspondiente al año 2027",
