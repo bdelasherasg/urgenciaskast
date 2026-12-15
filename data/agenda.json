@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-14T11:05-03:00",
- "desde": "2026-12-14",
- "hasta": "2026-12-27",
+ "actualizado": "2026-12-15T09:02-03:00",
+ "desde": "2026-12-15",
+ "hasta": "2026-12-28",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -18,7 +18,7 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-14T11:05",
+   "consultado": "2026-12-15T09:01",
    "sesiones": 4,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -32,12 +32,12 @@
    "estado": "asistida",
    "tablas": 0,
    "creadas": 13,
-   "sin_tabla": 4
+   "sin_tabla": 3
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-14T11:05",
-   "grupos": 3
+   "consultado": "2026-12-15T09:01",
+   "grupos": 5
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -50,25 +50,6 @@
   }
  },
  "sesiones": [
-  {
-   "fecha": "2026-12-14",
-   "hora": "17:00",
-   "horario": "17:00 a 19:00",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 103,
-   "clase": "Ordinaria",
-   "tabla": "por_confirmar",
-   "id_camara": "4863",
-   "celebrada": false,
-   "actividad": "Sala"
-  },
   {
    "fecha": "2026-12-15",
    "hora": "10:00",
@@ -90,8 +71,8 @@
   },
   {
    "fecha": "2026-12-15",
-   "hora": "19:30",
-   "horario": "19:30 a 21:00",
+   "hora": "19:00",
+   "horario": "19:00 a 20:30",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "lugar": "",
@@ -127,7 +108,27 @@
    "actividad": "Sala"
   }
  ],
- "pasadas": [],
+ "pasadas": [
+  {
+   "fecha": "2026-12-14",
+   "hora": "17:00",
+   "horario": "17:00 a 20:34",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 103,
+   "clase": "Ordinaria",
+   "tabla": "por_confirmar",
+   "id_camara": "4863",
+   "celebrada": true,
+   "actividad": "Sala"
+  }
+ ],
  "probables": [],
  "plazos_indicaciones": [],
  "proyectos": {
