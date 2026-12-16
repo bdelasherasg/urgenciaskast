@@ -1,8 +1,50 @@
 {
- "actualizado": "2026-12-15T09:01-03:00",
- "desde": "2026-12-01",
+ "actualizado": "2026-12-16T02:58-03:00",
+ "desde": "2026-12-02",
  "fuente": "Cámara de Diputadas y Diputados, datos abiertos (votaciones de Sala)",
  "votaciones": [
+  {
+   "fecha": "2026-12-15",
+   "boletin": "18378-18",
+   "votaciones": 3,
+   "aprobadas": 2,
+   "rechazadas": 1,
+   "ultima": {
+    "hora": "13:16",
+    "resultado": "Rechazado",
+    "si": 54,
+    "no": 63,
+    "abstencion": 13
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "boletin": "16709-11",
+   "votaciones": 3,
+   "aprobadas": 3,
+   "rechazadas": 0,
+   "ultima": {
+    "hora": "13:13",
+    "resultado": "Aprobado",
+    "si": 121,
+    "no": 4,
+    "abstencion": 5
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "boletin": "16708-11",
+   "votaciones": 2,
+   "aprobadas": 1,
+   "rechazadas": 1,
+   "ultima": {
+    "hora": "13:10",
+    "resultado": "Rechazado",
+    "si": 47,
+    "no": 74,
+    "abstencion": 5
+   }
+  },
   {
    "fecha": "2026-12-14",
    "boletin": "18940-05",
@@ -42,34 +84,6 @@
     "resultado": "Aprobado",
     "si": 134,
     "no": 1,
-    "abstencion": 0
-   }
-  },
-  {
-   "fecha": "2026-12-01",
-   "boletin": "18189-14",
-   "votaciones": 2,
-   "aprobadas": 2,
-   "rechazadas": 0,
-   "ultima": {
-    "hora": "13:12",
-    "resultado": "Aprobado",
-    "si": 121,
-    "no": 11,
-    "abstencion": 4
-   }
-  },
-  {
-   "fecha": "2026-12-01",
-   "boletin": "17737-14",
-   "votaciones": 1,
-   "aprobadas": 1,
-   "rechazadas": 0,
-   "ultima": {
-    "hora": "13:09",
-    "resultado": "Aprobado",
-    "si": 135,
-    "no": 0,
     "abstencion": 0
    }
   }
