@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20T18:38-03:00",
- "desde": "2026-12-20",
- "hasta": "2027-01-02",
+ "actualizado": "2026-12-21T02:41-03:00",
+ "desde": "2026-12-21",
+ "hasta": "2027-01-03",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -11,14 +11,14 @@
   },
   "camara": {
    "estado": "sin_actualizar",
-   "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-51: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52: HTTP Error 403: Forbidden",
+   "detalle": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52: HTTP Error 403: Forbidden; https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-53: HTTP Error 403: Forbidden",
    "control": [],
    "conservadas": 0,
-   "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-51"
+   "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-20T18:37",
+   "consultado": "2026-12-21T02:41",
    "sesiones": 7,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -36,7 +36,7 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-20T18:38",
+   "consultado": "2026-12-21T02:41",
    "grupos": 6
   },
   "resultados_senado": {
