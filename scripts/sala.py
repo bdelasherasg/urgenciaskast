@@ -5,7 +5,9 @@ Fuentes automáticas (servicios públicos documentados, que responden desde GitH
   - Senado: servicio público de tramitación, sesiones.php?legislatura=N (fecha, hora y tipo; trae las futuras).
   - Cámara: datos abiertos, WSLegislativo.retornarVotacionesXAnno (cada votación de Sala, con su boletín).
 Qué proyectos trata cada sesión (la tabla) no lo entrega ninguna fuente automática: lo carga el equipo en el panel
-(data/tabla_sala.json). Nada aquí se obtiene saltando los bloqueos de camara.cl o senado.cl.
+(data/tabla_sala.json). Las páginas públicas que rechazan la lectura simple (citaciones y resultados de comisiones de
+camara.cl) se pueden leer con un scraper de navegador en una tarea programada: solo contenido público, sin iniciar
+sesión y a ritmo bajo.
 
 Las funciones de lectura no consultan la red: reciben el texto de la respuesta, para poder probarlas.
 """
