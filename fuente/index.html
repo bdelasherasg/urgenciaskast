@@ -1,41 +1,52 @@
 <!--meta {"titulo": "Urgencias Kast: urgencias y agenda del Congreso", "og_titulo": "Urgencias Kast: lo que el gobierno apura y lo que el Congreso discute, explicado", "descripcion": "Seguimiento diario de las urgencias del Ejecutivo y de la agenda del Congreso para las próximas dos semanas, con resúmenes verificables y lenguaje claro. Una producción de Lo Común.", "pagina": "portada", "nav": ""}-->
+<div class="cabeza cabeza-con-ilu">
 <section class="envoltura heroe" aria-labelledby="h-portada">
   <p class="actualizado" id="actualizado"><span class="vivo" aria-hidden="true"></span>Datos oficiales actualizados cada tres horas</p>
   <h1 id="h-portada">Lo que el gobierno apura y lo que el Congreso discute, <em>explicado</em>.</h1>
   <p class="bajada">Urgencias Kast sigue cada proyecto que el Ejecutivo prioriza y la agenda de ambas cámaras para las próximas dos semanas. Cada proyecto tiene un resumen verificable, las posiciones públicas de las organizaciones y la explicación de sus plazos, en lenguaje claro y con la fuente de cada dato.</p>
-  <nav class="publicos" aria-label="Para quién es Urgencias Kast">
-    <a href="#usos">Equipos parlamentarios y asesores</a><a href="#usos">Partidos y centros de estudio</a><a href="#usos">Empresas y gremios</a><a href="#usos">Sindicatos y organizaciones sociales</a><a href="#usos">Periodistas e investigadores</a>
-  </nav>
-  <div class="heroe-acciones"><a class="boton" href="#urgencias">Ver los proyectos en discusión</a><a class="boton boton-vidrio" href="{{BASE}}agenda.html">Agenda día por día</a></div>
-  <div class="vidrio por-que">
-    <div><p class="eyebrow">Por qué seguimos las urgencias</p><h2>En Chile, el gobierno conduce la agenda del Congreso con las urgencias.</h2></div>
-    <p>En un régimen presidencial, el Ejecutivo decide qué proyectos se discuten primero poniéndoles una <button type="button" class="termino" data-t="urgencia">urgencia</button>: un plazo que obliga a una cámara a votarlos. Seguir las urgencias es seguir las prioridades del gobierno, y por eso cada una tiene aquí su plazo, sus renovaciones y su historia. Como el trabajo diario no se agota en ellas, sumamos todo lo que el Congreso discutirá en las próximas dos semanas.</p>
-  </div>
+  <div class="heroe-acciones"><a class="boton" href="#urgencias">Ver los proyectos en discusión</a><a class="boton boton-vidrio" href="{{BASE}}agenda.html">Ver la agenda día por día</a></div>
 </section>
+<div class="ilu ilu-moneda" aria-hidden="true"></div>
+</div>
 
-<section class="envoltura seccion" aria-labelledby="h-cifras">
-  <h2 class="solo-lector" id="h-cifras">Cifras del día</h2>
-  <div class="cifras" id="cifras"><p class="vacio">Cargando…</p></div>
-  <div class="vidrio reloj-caja" id="reloj">
-    <div><p class="eyebrow">Próximo plazo que vence</p><h2 id="reloj-titulo">Cargando…</h2><div class="chips" id="reloj-meta"></div></div>
-    <div class="reloj" role="timer" aria-live="off" aria-label="Tiempo que falta para el vencimiento">
+<div class="zona-tablero">
+<div class="envoltura">
+  <section class="tablero" aria-labelledby="h-cifras">
+    <h2 class="solo-lector" id="h-cifras">Cifras del día</h2>
+    <div class="tablero-alto">
+      <div id="dos-semanas"></div>
+      <div class="cifras" id="cifras"><p class="vacio">Cargando las cifras del día…</p></div>
+    </div>
+    <div class="reloj-caja" id="reloj">
+      <div><p class="eyebrow">Próximo plazo que vence</p><h2 id="reloj-titulo">Cargando los plazos…</h2><div class="chips" id="reloj-meta"></div></div>
+      <div class="reloj" role="timer" aria-live="off" aria-label="Tiempo que falta para el vencimiento">
       <div><strong id="r-d">0</strong><span>días</span></div><div><strong id="r-h">00</strong><span>horas</span></div><div><strong id="r-m">00</strong><span>min</span></div><div><strong id="r-s">00</strong><span>seg</span></div>
     </div>
-  </div>
-</section>
+    </div>
+  </section>
+  <nav class="publicos" aria-label="Para quién es Urgencias Kast">
+    <a href="#uso-parlamentarios">Equipos parlamentarios y asesores</a><a href="#uso-partidos">Partidos y centros de estudio</a><a href="#uso-empresas">Empresas y gremios</a><a href="#uso-sindicatos">Sindicatos y organizaciones sociales</a><a href="#uso-prensa">Periodistas e investigadores</a>
+  </nav>
+</div>
+</div>
 
 <section class="envoltura envoltura-ancha seccion" id="urgencias" aria-labelledby="h-urg">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Actividad del Congreso · día a día</p>
-  <h2 class="titulo-seccion" id="h-urg">Lo que el Congreso hace cada día</h2>
+  <h2 id="h-urg">Lo que el Congreso hace cada día</h2>
   <p class="bajada-seccion">Todo lo que se trata en la Sala y en las comisiones del Senado y la Cámara, en el orden en que ocurre: proyectos de ley, el Presupuesto, audiencias, exposiciones de ministros y comisiones investigadoras. Al final, los proyectos con <button type="button" class="termino" data-t="urgencia">urgencia</button> vigente que aún no tienen sesión citada. Toque una fila para abrir la ficha del proyecto.</p>
-  <form class="vidrio filtros" onsubmit="return false" aria-label="Filtrar la actividad">
+  </div>
+  <form class="filtros" onsubmit="return false" aria-label="Filtrar la actividad">
     <label for="f-texto">Buscar<input id="f-texto" type="search" placeholder="Tema, comisión o boletín" autocomplete="off"></label>
     <label for="f-periodo">Periodo<select id="f-periodo"><option value="hoy">Hoy</option><option value="7" selected>Próximos 7 días</option><option value="14">Dos semanas</option><option value="pasados">Últimos 7 días, con resultados</option></select></label>
-    <label for="f-camara">Cámara<select id="f-camara"><option value="">Ambas</option><option value="Cámara de Diputados">Cámara</option><option value="Senado">Senado</option></select></label>
-    <label for="f-donde">Dónde<select id="f-donde"><option value="">Sala y comisiones</option><option value="sala">Solo Sala</option><option value="comisiones">Solo comisiones</option></select></label>
-    <label for="f-actividad">Actividad<select id="f-actividad"><option value="">Todas</option><option>Discusión</option><option>Votación</option><option>Audiencia</option><option>Investigadora</option><option>Sala</option><option>Otra</option></select></label>
-    <label for="f-urgencia">Urgencia<select id="f-urgencia"><option value="">Todas</option><option>Discusión inmediata</option><option>Suma</option><option>Simple</option><option value="sin">Sin urgencia vigente</option></select></label>
-    <label class="check" for="f-ley"><input id="f-ley" type="checkbox"> Solo proyectos de ley</label>
+    <button type="button" class="boton abre-filtros" aria-expanded="false" aria-controls="filtros-mas" data-abre>Más filtros</button>
+    <div class="filtros-mas" id="filtros-mas">
+      <label for="f-camara">Cámara<select id="f-camara"><option value="">Ambas</option><option value="Cámara de Diputados">Cámara</option><option value="Senado">Senado</option></select></label>
+      <label for="f-donde">Dónde<select id="f-donde"><option value="">Sala y comisiones</option><option value="sala">Solo Sala</option><option value="comisiones">Solo comisiones</option></select></label>
+      <label for="f-actividad">Actividad<select id="f-actividad"><option value="">Todas</option><option>Discusión</option><option>Votación</option><option>Audiencia</option><option>Investigadora</option><option>Sala</option><option>Otra</option></select></label>
+      <label for="f-urgencia">Urgencia<select id="f-urgencia"><option value="">Todas</option><option>Discusión inmediata</option><option>Suma</option><option>Simple</option><option value="sin">Sin urgencia vigente</option></select></label>
+      <label class="check" for="f-ley"><input id="f-ley" type="checkbox"> Solo proyectos de ley</label>
+    </div>
   </form>
   <p class="nota" id="n-urgencias" aria-live="polite"></p>
   <div class="tabla-marco">
@@ -52,47 +63,67 @@
       <tbody id="tabla-cuerpo">{{TABLA_ESTATICA}}</tbody>
     </table>
   </div>
-  <p class="nota leyenda"><span class="et-ficha et-completa">Análisis</span> resumen con fuente por oración, posiciones de organizaciones y encuadre. <span class="et-ficha">Resumen</span> solo el resumen. <span class="et-ficha et-datos">Datos</span> datos oficiales y tramitación, con el análisis en preparación. <b>En revisión</b>: ficha del piloto de prueba, redactada de forma automática y aún sin revisión del equipo. <b>Tabla por confirmar</b>: la sesión de Sala está citada y su tabla todavía no se publica. En los últimos 7 días, la columna muestra el resultado: lo que informa la Cámara de cada sesión de comisión y las votaciones de su Sala.</p>
+  <p class="nota leyenda"><span><span class="et-ficha et-completa">Análisis</span> resumen con fuente por oración, posiciones de organizaciones y encuadre.</span> <span><span class="et-ficha">Resumen</span> solo el resumen.</span> <span><span class="et-ficha et-datos">Datos</span> datos oficiales y tramitación, con el análisis en preparación.</span> <span><b>En revisión</b>: ficha del piloto de prueba, redactada de forma automática y aún sin revisión del equipo.</span> <span><b>Tabla por confirmar</b>: la sesión de Sala está citada y su tabla todavía no se publica.</span> <span>En los últimos 7 días, la columna muestra el resultado: lo que informa la Cámara de cada sesión de comisión y las votaciones de su Sala.</span></p>
   <p class="nota">Fuentes: citaciones de comisiones y tablas de Sala del Senado y de la Cámara (las de la Cámara y las tablas del Senado las copia el equipo desde camara.cl y senado.cl), servicio de tramitación del Senado y datos abiertos de la Cámara de Diputadas y Diputados. Plazos según la Ley 18.918. <a href="{{BASE}}agenda.html">Ver la agenda día por día</a> · <a href="{{BASE}}como-leer.html">Cómo leer estos datos</a> · <a href="{{BASE}}data/urgencias.json">Descargar los datos</a></p>
 </section>
 
-<section class="envoltura seccion" id="fuentes-datos" aria-labelledby="h-fuentes-datos">
-  <p class="eyebrow">De dónde sale cada dato</p>
-  <h2 class="titulo-seccion" id="h-fuentes-datos">Todo viene de fuentes oficiales, y cada dato se puede revisar</h2>
-  <p class="bajada-seccion">Detrás de cada fila de la tabla y de cada ficha hay un trabajo diario de lectura, cruce y revisión de documentos públicos. Esto es lo que usamos en cada sección y cómo lo confirmamos.</p>
-  <div class="origenes">
-    <article class="vidrio origen">
-      <p class="origen-num">Urgencias y plazos</p>
-      <p>Usamos el servicio público de tramitación del Senado, que registra el historial de urgencias de cada boletín, y los datos abiertos de la Cámara de Diputadas y Diputados, que listan los mensajes presidenciales ingresados. Los consultamos cada tres horas. Los plazos los calculamos según la ley orgánica del Congreso (Ley 18.918, artículos 27, 28 y 70).</p>
-      <p class="origen-fuente">tramitacion.senado.cl · opendata.camara.cl</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Agenda y citaciones</p>
-      <p>Las citaciones del Senado salen de las que publica cada una de sus comisiones. Las de la Cámara las copiamos cada semana desde camara.cl: en la agenda aparecen como «Cargada por el equipo», con el enlace para confirmarlas allí. Cuando una urgencia vence sin citación publicada, el proyecto aparece como «Probable».</p>
-      <p class="origen-fuente">senado.cl · camara.cl</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Qué pasó en las comisiones</p>
-      <p>El resultado de cada sesión de las comisiones de la Cámara (si el proyecto se aprobó, se despachó o quedó pendiente) lo copiamos desde las páginas de resultados semanales que publica la Cámara, y lo mostramos en la ficha de cada proyecto.</p>
-      <p class="origen-fuente">camara.cl · resultados de comisiones</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Resumen de cada proyecto</p>
-      <p>Partimos del texto del mensaje presidencial o de la moción, y sumamos los informes de comisión y los oficios, tal como los publican el Senado y la Cámara. Leemos esos documentos varias veces al día para recoger los nuevos. Cada oración del resumen enlaza al documento del que sale.</p>
-      <p class="origen-fuente">Expediente oficial de cada boletín</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Costo fiscal</p>
-      <p>Sale del informe financiero de la Dirección de Presupuestos que acompaña al proyecto, con sus cifras exactas. Si el proyecto es una moción parlamentaria, que no trae informe financiero, lo explicamos. Si el informe no está disponible, lo decimos.</p>
-      <p class="origen-fuente">Dirección de Presupuestos, informes financieros</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Posiciones y debate público</p>
-      <p>Leemos a diario las notas de una lista fija de once medios nacionales: La Tercera, Emol, Diario Financiero, T13, BioBioChile, CIPER, The Clinic, Ex-Ante, El Ciudadano, La Nación e Interferencia. Solo registramos lo que una organización declaró en público, con su fecha y el enlace a la nota.</p>
-      <p class="origen-fuente">Lista fija de 11 medios</p>
-    </article>
+<section class="por-que" aria-labelledby="h-porque">
+  <div class="envoltura">
+    <div><p class="eyebrow">Por qué seguimos las urgencias</p><h2 id="h-porque">En Chile, el gobierno conduce la agenda del Congreso con las urgencias.</h2></div>
+    <p>En un régimen presidencial, el Ejecutivo decide qué proyectos se discuten primero poniéndoles una <button type="button" class="termino" data-t="urgencia">urgencia</button>: un plazo que obliga a una cámara a votarlos. Seguir las urgencias es seguir las prioridades del gobierno, y por eso cada una tiene aquí su plazo, sus renovaciones y su historia. Como el trabajo diario no se agota en ellas, sumamos todo lo que el Congreso discutirá en las próximas dos semanas.</p>
   </div>
-  <div class="vidrio confirmaciones">
+</section>
+
+<section class="envoltura seccion" id="usos" aria-labelledby="h-usos">
+  <div class="cabeza-seccion">
+  <p class="eyebrow">Para su trabajo</p>
+  <h2 id="h-usos">Una herramienta diaria para quien trabaja con el Congreso</h2>
+  <p class="bajada-seccion">Urgencias Kast es gratuito y sus datos son abiertos. Así lo usan las organizaciones que siguen la tramitación de un proyecto.</p>
+  </div>
+  <div class="usos">
+    <div class="uso" id="uso-parlamentarios"><h3>Equipos parlamentarios y asesores</h3><p>Preparar la semana: qué comisión verá cada proyecto, qué plazo vence y qué dice el proyecto en un minuto, con la fuente de cada dato para citarla en un informe.</p><a class="enlace-accion" href="{{BASE}}agenda.html">Ver la agenda <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-partidos"><h3>Partidos y centros de estudio</h3><p>Seguir las prioridades del gobierno: qué proyectos apura, cuántas veces renovó cada urgencia y qué posiciones públicas tomaron las organizaciones de cada sector.</p><a class="enlace-accion" href="#urgencias">Ver los proyectos con urgencia <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-empresas"><h3>Empresas y gremios</h3><p>Anticipar cuándo se discute un proyecto que toca a su sector, leer qué cambia en la ley vigente y sumar la posición pública de su organización al registro de la ficha.</p><a class="enlace-accion" href="{{BASE}}asesoria.html#posiciones">Enviar una posición <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-sindicatos"><h3>Sindicatos y organizaciones sociales</h3><p>Saber dónde y cuándo se discute lo que afecta a sus representados, para pedir audiencia en la comisión a tiempo y llevar la posición de su organización.</p><a class="enlace-accion" href="{{BASE}}agenda.html">Ver qué se discute <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-prensa"><h3>Periodistas e investigadores</h3><p>Descargar el historial de cada urgencia, sus renovaciones y sus plazos, con la fuente oficial de cada dato, actualizado cada tres horas y bajo licencia CC BY-SA 4.0.</p><a class="enlace-accion" href="{{BASE}}como-leer.html">Ver cómo leer los datos <span class="ico" aria-hidden="true"></span></a></div>
+  </div>
+</section>
+
+<div class="franja-clara">
+<section class="envoltura seccion" id="fuentes-datos" aria-labelledby="h-fuentes-datos">
+  <div class="cabeza-seccion">
+  <p class="eyebrow">De dónde sale cada dato</p>
+  <h2 id="h-fuentes-datos">Todo viene de fuentes oficiales, y cada dato se puede revisar</h2>
+  <p class="bajada-seccion">Detrás de cada fila de la tabla y de cada ficha hay un trabajo diario de lectura, cruce y revisión de documentos públicos. Esto es lo que usamos en cada sección y cómo lo confirmamos.</p>
+  </div>
+  <div class="verificacion">
+  <div class="origenes">
+    <details class="origen" name="origen" open>
+        <summary><h3 class="origen-num">Urgencias y plazos</h3><span class="origen-fuente">tramitacion.senado.cl · opendata.camara.cl</span></summary>
+        <p>Usamos el servicio público de tramitación del Senado, que registra el historial de urgencias de cada boletín, y los datos abiertos de la Cámara de Diputadas y Diputados, que listan los mensajes presidenciales ingresados. Los consultamos cada tres horas. Los plazos los calculamos según la ley orgánica del Congreso (Ley 18.918, artículos 27, 28 y 70).</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Agenda y citaciones</h3><span class="origen-fuente">senado.cl · camara.cl</span></summary>
+        <p>Las citaciones del Senado salen de las que publica cada una de sus comisiones. Las de la Cámara las copiamos cada semana desde camara.cl: en la agenda aparecen como «Cargada por el equipo», con el enlace para confirmarlas allí. Cuando una urgencia vence sin citación publicada, el proyecto aparece como «Probable».</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Qué pasó en las comisiones</h3><span class="origen-fuente">camara.cl · resultados de comisiones</span></summary>
+        <p>El resultado de cada sesión de las comisiones de la Cámara (si el proyecto se aprobó, se despachó o quedó pendiente) lo copiamos desde las páginas de resultados semanales que publica la Cámara, y lo mostramos en la ficha de cada proyecto.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Resumen de cada proyecto</h3><span class="origen-fuente">Expediente oficial de cada boletín</span></summary>
+        <p>Partimos del texto del mensaje presidencial o de la moción, y sumamos los informes de comisión y los oficios, tal como los publican el Senado y la Cámara. Leemos esos documentos varias veces al día para recoger los nuevos. Cada oración del resumen enlaza al documento del que sale.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Costo fiscal</h3><span class="origen-fuente">Dirección de Presupuestos, informes financieros</span></summary>
+        <p>Sale del informe financiero de la Dirección de Presupuestos que acompaña al proyecto, con sus cifras exactas. Si el proyecto es una moción parlamentaria, que no trae informe financiero, lo explicamos. Si el informe no está disponible, lo decimos.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Posiciones y debate público</h3><span class="origen-fuente">Lista fija de 11 medios</span></summary>
+        <p>Leemos a diario las notas de una lista fija de once medios nacionales: La Tercera, Emol, Diario Financiero, T13, BioBioChile, CIPER, The Clinic, Ex-Ante, El Ciudadano, La Nación e Interferencia. Solo registramos lo que una organización declaró en público, con su fecha y el enlace a la nota.</p>
+      </details>
+  </div>
+  <div class="confirmaciones">
     <h3>Cómo cruzamos y confirmamos los datos</h3>
     <ol class="pasos">
       <li>Cruzamos el registro de urgencias del Senado con los proyectos ingresados en la Cámara. Quitamos las urgencias repetidas y distinguimos una renovación de un cambio de tipo de urgencia.</li>
@@ -105,58 +136,54 @@
     </ol>
     <p class="nota">¿Encontró un error? Escríbanos a <b data-correo></b> indicando el boletín: las correcciones se publican con fecha. Todos los datos se pueden <a href="{{BASE}}data/urgencias.json">descargar</a> bajo licencia CC BY-SA 4.0. <a href="{{BASE}}como-leer.html">Cómo leer estos datos</a>.</p>
   </div>
-</section>
-
-<section class="envoltura seccion" id="usos" aria-labelledby="h-usos">
-  <p class="eyebrow">Para su trabajo</p>
-  <h2 class="titulo-seccion" id="h-usos">Una herramienta diaria para quien trabaja con el Congreso</h2>
-  <p class="bajada-seccion">Urgencias Kast es gratuito y sus datos son abiertos. Así lo usan las organizaciones que siguen la tramitación de un proyecto.</p>
-  <div class="usos">
-    <div class="vidrio uso"><h3>Equipos parlamentarios y asesores</h3><p>Preparar la semana: qué comisión verá cada proyecto, qué plazo vence y qué dice el proyecto en un minuto, con la fuente de cada dato para citarla en un informe.</p><a href="{{BASE}}agenda.html">Ver la agenda</a></div>
-    <div class="vidrio uso"><h3>Partidos y centros de estudio</h3><p>Seguir las prioridades del gobierno: qué proyectos apura, cuántas veces renovó cada urgencia y qué posiciones públicas tomaron las organizaciones de cada sector.</p><a href="#urgencias">Ver las urgencias</a></div>
-    <div class="vidrio uso"><h3>Empresas y gremios</h3><p>Anticipar cuándo se discute un proyecto que toca a su sector, leer qué cambia en la ley vigente y sumar la posición pública de su organización al registro de la ficha.</p><a href="{{BASE}}asesoria.html#posiciones">Enviar una posición</a></div>
-    <div class="vidrio uso"><h3>Sindicatos y organizaciones sociales</h3><p>Saber dónde y cuándo se discute lo que afecta a sus representados, para pedir audiencia en la comisión a tiempo y llevar la posición de su organización.</p><a href="{{BASE}}agenda.html">Ver qué se discute</a></div>
-    <div class="vidrio uso"><h3>Periodistas e investigadores</h3><p>Descargar el historial de cada urgencia, sus renovaciones y sus plazos, con la fuente oficial de cada dato, actualizado cada tres horas y bajo licencia CC BY-SA 4.0.</p><a href="{{BASE}}como-leer.html">Cómo leer los datos</a></div>
   </div>
 </section>
+</div>
 
-<section class="envoltura seccion" aria-labelledby="h-analisis">
+<section class="envoltura seccion" id="prueba-publica" aria-labelledby="h-analisis">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Prueba pública</p>
-  <h2 class="titulo-seccion" id="h-analisis">Análisis de fondo, con el hecho que los refutaría</h2>
+  <h2 id="h-analisis">Análisis de fondo, con el hecho que los refutaría</h2>
   <p class="bajada-seccion">Cada dos semanas, Lo Común toma afirmaciones del debate público, declara qué hecho las refutaría y busca ese hecho.</p>
+  </div>
   {{DESTACADO}}
 </section>
 
 <section class="envoltura seccion" id="locomun" aria-labelledby="h-locomun">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Monitor económico de Lo Común</p>
-  <h2 class="titulo-seccion" id="h-locomun">Cuánto está en juego, y para quién</h2>
+  <h2 id="h-locomun">Cuánto está en juego, y para quién</h2>
   <p class="bajada-seccion">Estudios de mercado y de empleo sobre materias que discute el Congreso, elaborados por Lo Común con datos públicos y sin encargo de terceros. Sirven a equipos parlamentarios, gremios, empresas y organizaciones que necesitan dimensionar un proyecto.</p>
-  <div class="estudios"><p class="vacio">Cargando…</p></div>
-  <p class="nota" style="margin-top:16px">Más producción pública en <a href="https://locomun.cl" rel="noopener">locomun.cl</a>.</p>
+  </div>
+  <div class="estudios"><p class="vacio">Cargando los estudios…</p></div>
+  <p class="nota">Más producción pública en <a href="https://locomun.cl" rel="noopener">locomun.cl</a>.</p>
 </section>
 
-<section class="envoltura seccion">
-  <div class="vidrio banda">
+<section class="envoltura seccion" aria-label="Organizaciones y aportes">
+  <div class="dos-bandas">
+    <div class="banda">
+      <div><p class="eyebrow">Para organizaciones</p><h2>¿Su organización se pronunció sobre un proyecto?</h2>
+      <p>Gremios, empresas, sindicatos y organizaciones sociales pueden enviarnos el enlace a su declaración pública. La revisamos y la sumamos al registro de posiciones del proyecto, con las mismas reglas para todos.</p></div>
+      <div class="acciones"><a class="boton boton-vidrio" href="{{BASE}}asesoria.html#posiciones">Enviar una posición</a></div>
+    </div>
+    <div class="banda">
+      <div><p class="eyebrow">Aportes</p><h2>Gratuito, independiente y sostenido por quienes lo usan</h2>
+      <p>Urgencias Kast no recibe financiamiento de actores políticos. Con aportes voluntarios sumaremos las urgencias simples, las indicaciones del Ejecutivo y avisos por correo.</p></div>
+      <div class="acciones"><a class="boton boton-vidrio" href="{{APORTE}}" target="_blank" rel="noopener">Invítanos a un café · $5.000</a><a class="boton boton-vidrio" href="{{BASE}}aportar.html">Ver cómo aportar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cierre-asesoria cabeza cabeza-con-ilu" aria-label="Asesoría de Lo Común">
+  <div class="envoltura">
+  <div class="banda">
     <div>
       <p class="eyebrow">Asesoría de Lo Común · para parlamentarios, bancadas y partidos</p>
       <h2>Del dato a la posición, y de la posición a la noticia</h2>
       <p>Urgencias Kast muestra qué dice cada proyecto. La asesoría de Lo Común entrega lo que se necesita para conducir su discusión: las posturas que de verdad existen, el costo político de cada una, el potencial mediático del tema y las palabras para ganar el debate. Lo hacemos con herramientas de las ciencias sociales modernas y posmodernas, y cada recomendación lleva su fundamento.</p>
     </div>
-    <div class="acciones"><a class="boton" href="{{BASE}}asesoria.html#solicitar">Solicitar una asesoría</a><a class="boton boton-vidrio" href="{{BASE}}asesoria.html">Cómo trabajamos</a></div>
+    <div class="acciones"><a class="boton" href="{{BASE}}asesoria.html#solicitar">Solicitar una asesoría</a><a class="boton boton-vidrio" href="{{BASE}}asesoria.html">Ver cómo trabajamos</a></div>
   </div>
-</section>
-
-<section class="envoltura seccion" style="padding-bottom:64px">
-  <div class="dos-bandas">
-    <div class="vidrio banda">
-      <div><p class="eyebrow">Para organizaciones</p><h2>¿Su organización se pronunció sobre un proyecto?</h2>
-      <p>Gremios, empresas, sindicatos y organizaciones sociales pueden enviarnos el enlace a su declaración pública. La revisamos y la sumamos al registro de posiciones del proyecto, con las mismas reglas para todos.</p></div>
-      <div class="acciones"><a class="boton boton-vidrio" href="{{BASE}}asesoria.html#posiciones">Enviar una posición</a></div>
-    </div>
-    <div class="vidrio banda">
-      <div><p class="eyebrow">Aportes</p><h2>Gratuito, independiente y sostenido por quienes lo usan</h2>
-      <p>Urgencias Kast no recibe financiamiento de actores políticos. Con aportes voluntarios sumaremos las urgencias simples, las indicaciones del Ejecutivo y avisos por correo.</p></div>
-      <div class="acciones"><a class="boton boton-vidrio" href="{{APORTE}}" target="_blank" rel="noopener">Invítanos a un café · $5.000</a><a class="boton boton-vidrio" href="{{BASE}}aportar.html">Cómo aportar</a></div>
-    </div>
   </div>
+  <div class="ilu ilu-congreso" aria-hidden="true"></div>
 </section>
