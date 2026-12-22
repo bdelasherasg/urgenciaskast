@@ -969,6 +969,7 @@
       }).join('') + '</ol>' +
       (F && F.revision ? '<p class="nota" style="margin-top:16px;color:var(--tinta-suave)">' + esc(F.revision) + '</p>' : '') +
       '<p class="nota" style="margin-top:8px;color:var(--tinta-suave)">¿Encontró un error? Escríbanos a <b>' + esc(CFG.correo || '') + '</b> indicando el boletín. Las correcciones se publican con fecha.</p>' +
+      (CFG.donacionUrl ? '<p class="nota" style="margin-top:8px;color:var(--tinta-suave)">¿Te sirvió esta ficha? <a href="' + esc(CFG.donacionUrl) + '" target="_blank" rel="noopener">Invítanos a un café</a> con un aporte voluntario de $5.000.</p>' : '') +
       '</div></article>';
 
     indice.push('<li><a href="#fuentes">Fuentes</a></li>');

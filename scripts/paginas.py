@@ -44,6 +44,11 @@ def ruta(*p):
     return os.path.join(RAIZ, *p)
 
 
+# Enlace de pago de «Invítanos a un café»: se configura en assets/config.js.
+with open(ruta('assets', 'config.js'), encoding='utf-8') as _f:
+    APORTE = re.search(r"donacionUrl: '(https://[^']+)'", _f.read()).group(1)
+
+
 def leer_json(r, defecto=None):
     try:
         with open(r, encoding='utf-8') as f:
@@ -140,7 +145,7 @@ def layout(cuerpo, *, base, titulo, descripcion, pagina, nav='', ruta_url='', og
   <div class="envoltura">
     <div class="firma-pie">{SIMBOLO}<div><p><b style="color:var(--t-base)">Urgencias Kast</b> es una producción pública de Lo Común: Laboratorio de Relato y Producción Narrativa.</p><p>No recibe financiamiento de actores políticos. Se sostiene con aportes voluntarios.</p><p>Contenido bajo licencia <a style="display:inline" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p></div></div>
     <nav aria-label="El sitio"><strong>El sitio</strong><a href="{base}agenda.html">Agenda de dos semanas</a><a href="{base or './'}#urgencias">Proyectos con urgencia</a><a href="{base}como-leer.html">Cómo leer Urgencias Kast</a><a href="{base}glosario.html">Glosario</a></nav>
-    <nav aria-label="Lo Común"><strong>Lo Común</strong><a href="{base}asesoria.html">Asesoría</a><a href="{base}analisis.html">Prueba pública</a><a href="{base}aportar.html">Aportar</a><a href="{LOCOMUN}" rel="noopener">Sitio de Lo Común</a></nav>
+    <nav aria-label="Lo Común"><strong>Lo Común</strong><a href="{base}asesoria.html">Asesoría</a><a href="{base}analisis.html">Prueba pública</a><a href="{base}aportar.html">Aportar</a><a href="{APORTE}" target="_blank" rel="noopener">Invítanos a un café</a><a href="{LOCOMUN}" rel="noopener">Sitio de Lo Común</a></nav>
     <div><strong>Datos y contacto</strong><a href="{base}data/urgencias.json">Urgencias (JSON)</a><a href="{base}data/agenda.json">Agenda (JSON)</a><a href="{base}privacidad.html">Privacidad y datos personales</a><p style="margin-top:8px">Correcciones y contacto: <b data-correo style="color:var(--crema)"></b></p></div>
   </div>
 </footer>
@@ -518,7 +523,7 @@ def construir_sitio(v):
         for k, val in reemplazos.items():
             cuerpo = cuerpo.replace(k, val)
         base = '/' if rel == '404.html' else '../' * rel.count('/')
-        cuerpo = cuerpo.replace('{{BASE}}', base)
+        cuerpo = cuerpo.replace('{{BASE}}', base).replace('{{APORTE}}', APORTE)
         url = '' if rel == 'index.html' else rel
         extra = ''
         if rel == 'index.html':

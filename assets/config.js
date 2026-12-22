@@ -6,9 +6,9 @@ window.UK_CONFIG = {
   // Correo para asesorías, posiciones de organizaciones y correcciones.
   correo: 'contacto@locomun.cl',
 
-  // Enlace de la plataforma de aportes (Mercado Pago, PayPal u otra). Mientras esté vacío,
-  // la página Aportar indica escribir al correo.
-  donacionUrl: '',
+  // Enlace de pago del botón "Invítanos a un café" (Mercado Pago, $5.000). Lo leen assets/app.js y
+  // scripts/paginas.py, así que se cambia solo aquí.
+  donacionUrl: 'https://mpago.la/2s9FksH',
 
   // Dirección que recibe los pedidos de análisis ampliado hechos desde las fichas (panel de Lo Común).
   // Si queda vacía, las fichas no muestran la oferta del análisis ampliado.
