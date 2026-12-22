@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T07:14-03:00",
+ "actualizado": "2026-12-22T16:21-03:00",
  "desde": "2026-12-22",
  "hasta": "2027-01-04",
  "fuentes": {
@@ -18,8 +18,8 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-22T07:13",
-   "sesiones": 7,
+   "consultado": "2026-12-22T16:20",
+   "sesiones": 8,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -32,12 +32,12 @@
    "estado": "asistida",
    "tablas": 0,
    "creadas": 13,
-   "sin_tabla": 3
+   "sin_tabla": 4
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-22T07:14",
-   "grupos": 7
+   "consultado": "2026-12-22T16:21",
+   "grupos": 8
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -52,8 +52,8 @@
  "sesiones": [
   {
    "fecha": "2026-12-22",
-   "hora": "10:00",
-   "horario": "10:00 a 13:00",
+   "hora": "10:02",
+   "horario": "10:02 a 13:25",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "lugar": "",
@@ -66,6 +66,25 @@
    "clase": "Ordinaria",
    "tabla": "por_confirmar",
    "id_camara": "4868",
+   "celebrada": true,
+   "actividad": "Sala"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "16:30",
+   "horario": "16:30 a 17:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 109,
+   "clase": "Especial",
+   "tabla": "por_confirmar",
+   "id_camara": "4871",
    "celebrada": false,
    "actividad": "Sala"
   },
@@ -81,7 +100,7 @@
    "estado": "citada",
    "fuente": "Cámara, datos abiertos (sesiones de Sala)",
    "tipo": "sala",
-   "numero": 109,
+   "numero": 110,
    "clase": "Especial",
    "tabla": "por_confirmar",
    "id_camara": "4870",
@@ -100,7 +119,7 @@
    "estado": "citada",
    "fuente": "Cámara, datos abiertos (sesiones de Sala)",
    "tipo": "sala",
-   "numero": 110,
+   "numero": 111,
    "clase": "Ordinaria",
    "tabla": "por_confirmar",
    "id_camara": "4869",
