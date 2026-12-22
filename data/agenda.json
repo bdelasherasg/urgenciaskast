@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:21-03:00",
+ "actualizado": "2026-12-21T21:36-03:00",
  "desde": "2026-12-21",
  "hasta": "2027-01-03",
  "fuentes": {
@@ -18,8 +18,8 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-21T12:21",
-   "sesiones": 7,
+   "consultado": "2026-12-21T21:36",
+   "sesiones": 8,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -32,12 +32,12 @@
    "estado": "asistida",
    "tablas": 0,
    "creadas": 13,
-   "sin_tabla": 3
+   "sin_tabla": 4
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-21T12:21",
-   "grupos": 6
+   "consultado": "2026-12-21T21:36",
+   "grupos": 7
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -53,7 +53,7 @@
   {
    "fecha": "2026-12-21",
    "hora": "17:00",
-   "horario": "17:00 a 19:00",
+   "horario": "17:00 a 20:02",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "lugar": "",
@@ -66,7 +66,7 @@
    "clase": "Ordinaria",
    "tabla": "por_confirmar",
    "id_camara": "4867",
-   "celebrada": false,
+   "celebrada": true,
    "actividad": "Sala"
   },
   {
@@ -89,6 +89,25 @@
    "actividad": "Sala"
   },
   {
+   "fecha": "2026-12-22",
+   "hora": "19:00",
+   "horario": "19:00 a 21:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 109,
+   "clase": "Especial",
+   "tabla": "por_confirmar",
+   "id_camara": "4870",
+   "celebrada": false,
+   "actividad": "Sala"
+  },
+  {
    "fecha": "2026-12-23",
    "hora": "10:00",
    "horario": "10:00 a 12:30",
@@ -100,7 +119,7 @@
    "estado": "citada",
    "fuente": "Cámara, datos abiertos (sesiones de Sala)",
    "tipo": "sala",
-   "numero": 109,
+   "numero": 110,
    "clase": "Ordinaria",
    "tabla": "por_confirmar",
    "id_camara": "4869",
