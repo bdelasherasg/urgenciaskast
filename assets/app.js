@@ -149,10 +149,45 @@
     window.addEventListener('resize', cerrar);
   }
 
+  function conPlazo(ps) {
+    return (ps || []).filter(function (p) { var v = p.urgencia_vigente, n = dias(v && v.vence); return v && v.estado === 'vigente' && n !== null && n >= 0; });
+  }
+
+  /* ---------- las próximas dos semanas ----------
+     Una línea con las sesiones citadas de cada día, como el símbolo del sitio; en dorado, los días en que vence una
+     urgencia. Cada día con actividad lleva a ese día en la agenda. */
+  function dosSemanas(A, vigentes) {
+    var caja = $('#dos-semanas');
+    if (!caja || !A) return;
+    var h = hoy(), citas = {}, plazos = {}, lista = [];
+    (A.sesiones || []).forEach(function (s) { if (s.estado !== 'sin efecto') citas[s.fecha] = (citas[s.fecha] || 0) + 1; });
+    vigentes.forEach(function (p) { var f = p.urgencia_vigente.vence; plazos[f] = (plazos[f] || 0) + 1; });
+    for (var i = 0; i < 14; i++) {
+      var d = new Date(h.getFullYear(), h.getMonth(), h.getDate() + i), f = isoDe(d);
+      lista.push({ d: d, f: f, n: citas[f] || 0, v: plazos[f] || 0 });
+    }
+    var max = Math.max.apply(null, lista.map(function (x) { return x.n; }).concat(1));
+    lista.forEach(function (x) { x.y = 6 + 64 * x.n / max; });
+    var trazo = '<span class="ds-trazo" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="' +
+      lista.map(function (x, k) { return ((k + .5) / 14 * 100).toFixed(2) + ',' + (100 - x.y).toFixed(1); }).join(' ') + '"/></svg></span>';
+    caja.innerHTML = '<div class="ds-cabeza"><h2>Las próximas dos semanas</h2><p class="ds-clave"><span><i></i>Sesiones citadas</span><span class="ds-clave-plazo"><i></i>Vence una urgencia</span></p></div>' +
+      '<ol class="ds">' +
+      lista.map(function (x, k) {
+        var fin = x.d.getDay() === 0 || x.d.getDay() === 6;
+        var dice = DIAS_L[x.d.getDay()] + ' ' + x.d.getDate() + ' de ' + MESES_L[x.d.getMonth()] + ': ' + (x.n ? plural(x.n, 'sesión citada', 'sesiones citadas') : 'sin sesiones citadas') +
+          (x.v ? ' y ' + plural(x.v, 'urgencia que vence', 'urgencias que vencen') : '');
+        var dentro = (k ? '' : trazo) + '<span class="solo-lector">' + dice + '</span><span class="ds-col" aria-hidden="true"><i class="ds-punto" style="bottom:' + x.y.toFixed(1) + '%"></i>' +
+          (x.n ? '<span class="ds-n" style="bottom:' + x.y.toFixed(1) + '%">' + x.n + '</span>' : '') + '</span>' +
+          '<span class="ds-sem" aria-hidden="true">' + DIAS_L[x.d.getDay()].charAt(0) + '<span class="resto">' + DIAS_L[x.d.getDay()].slice(1, 3) + '</span></span><span class="ds-num" aria-hidden="true">' + x.d.getDate() + '</span>';
+        return '<li class="ds-dia' + (k ? '' : ' es-hoy') + (fin ? ' finde' : '') + (x.n ? ' con-sesiones' : '') + (x.v ? ' con-plazo' : '') + '">' +
+          (x.n || x.v ? '<a href="' + BASE + 'agenda.html#d' + x.f + '">' + dentro + '</a>' : '<div>' + dentro + '</div>') + '</li>';
+      }).join('') + '</ol>';
+  }
+
   /* ---------- portada ---------- */
   function portada(U, A, IDX) {
     var ps = U.proyectos || [];
-    var vigentes = ps.filter(function (p) { var n = dias(p.urgencia_vigente && p.urgencia_vigente.vence); return p.urgencia_vigente && p.urgencia_vigente.estado === 'vigente' && n !== null && n >= 0; });
+    var vigentes = conPlazo(ps);
     var di = vigentes.filter(function (p) { return p.urgencia_vigente.tipo === 'Discusión inmediata'; });
     var semana = vigentes.filter(function (p) { return dias(p.urgencia_vigente.vence) <= 7; });
     var limite = isoDe(new Date(hoy().getTime() + 6 * DIA));
@@ -163,19 +198,25 @@
       $('#actualizado').innerHTML = '<span class="vivo" aria-hidden="true"></span>Datos oficiales actualizados el ' + d.getDate() + ' de ' + MESES_L[d.getMonth()] + ' a las ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
     }
     var cifras = [
-      [vigentes.length, 'Proyectos con ' + t('urgencia') + ' vigente', 'Los que el gobierno apura hoy: una cámara debe despacharlos dentro de un plazo.'],
+      [vigentes.length, 'Proyectos con ' + t('urgencia', 'urgencia') + ' vigente', 'Los que el gobierno apura hoy: una cámara debe despacharlos dentro de un plazo.'],
       [di.length, 'Con ' + t('discusion', 'discusión inmediata'), 'El plazo más corto, seis días. Es la máxima prioridad del gobierno.'],
       [semana.length, 'Plazos que vencen en 7 días', 'Proyectos que esta semana deberían votarse o recibir una nueva urgencia.'],
       (A && Object.keys(A.fuentes || {}).some(function (k) { return A.fuentes[k].estado === 'ok'; })) ? [citas.length, 'Sesiones de Sala y comisión en 7 días', 'Citadas por el Senado y la Cámara, con proyectos de ley, audiencias y comisiones investigadoras.']
         : [ps.filter(function (p) { return p.urgencia_vigente && p.urgencia_vigente.estado === 'en_espera'; }).length, 'Proyectos en espera en la otra cámara', 'Pasaron de cámara y esperan que allí se dé cuenta de una urgencia.']
     ];
     $('#cifras').innerHTML = cifras.map(function (c) {
-      return '<div class="cifra vidrio"><strong>' + c[0] + '</strong><span class="que">' + c[1] + '</span><span class="por">' + c[2] + '</span></div>';
+      return '<div class="cifra"><strong>' + c[0] + '</strong><span class="que">' + c[1] + '</span><span class="por">' + c[2] + '</span></div>';
     }).join('');
 
     // Reloj del próximo plazo. Si varios proyectos vencen el mismo día, se muestran todos.
     var proximo = vigentes.slice().sort(function (a, b) { return a.urgencia_vigente.vence < b.urgencia_vigente.vence ? -1 : 1; })[0];
     var caja = $('#reloj');
+    dosSemanas(A, vigentes);
+    if (!proximo && caja) {
+      caja.classList.add('sin-plazos');
+      $('#reloj-titulo').textContent = 'Hoy no hay urgencias con el plazo corriendo';
+      $('#reloj-meta').outerHTML = '<p>Cuando el gobierno ponga o renueve una urgencia, aquí aparecerán su vencimiento y el tiempo que falta.</p>';
+    }
     if (proximo && caja) {
       var mismoDia = vigentes.filter(function (p) { return p.urgencia_vigente.vence === proximo.urgencia_vigente.vence; });
       var item = function (p) {
@@ -217,9 +258,9 @@
             return '<article class="rc-lamina" aria-roledescription="lámina" aria-label="' + (i + 1) + ' de ' + N + '"><span class="reloj-vence">' + venceTxt(p) + '</span>' +
               '<a class="rc-titulo" href="' + urlFicha(p.boletin) + '">' + tituloDe(p) + '</a>' + item(p) + '</article>';
           }).join('') + '</div>' +
-          '<div class="rc-nav"><button type="button" class="rc-flecha" data-d="-1" aria-label="Anteriores">‹</button>' +
+          '<div class="rc-nav"><button type="button" class="rc-flecha" data-d="-1" aria-label="Plazos anteriores"><span class="ico ico-izq" aria-hidden="true"></span></button>' +
           '<span class="rc-puntos" aria-hidden="true"></span><span class="rc-pos" aria-live="polite"></span>' +
-          '<button type="button" class="rc-flecha" data-d="1" aria-label="Siguientes">›</button></div></div>');
+          '<button type="button" class="rc-flecha" data-d="1" aria-label="Plazos siguientes"><span class="ico" aria-hidden="true"></span></button></div></div>');
         caja.classList.add('con-carrusel');
         var pista = caja.querySelector('.rc-pista'), laminas = pista.children, nav = caja.querySelector('.rc-nav');
         var movil = window.matchMedia('(max-width: 760px)'), estado = '';
@@ -315,7 +356,7 @@
     if (!f.b || !f.conPagina) return '';
     var rev = f.i && f.i.revision === 'pendiente' ? '<span class="en-revision">en revisión</span>' : '';
     var et = f.i && f.i.nivel === 'completa' ? '<span class="et-ficha et-completa">Análisis</span>' : (f.i ? '<span class="et-ficha">Resumen</span>' : '<span class="et-ficha et-datos">Datos</span>');
-    return et + rev + '<span class="flecha" aria-hidden="true">→</span>';
+    return et + rev + '<span class="flecha" aria-hidden="true"></span>';
   }
   // «Comisión de Hacienda» → «Hacienda»; «Comisión Especial Investigadora (CEI 12) …» → «Investigadora CEI 12».
   function organoCorto(s) {
@@ -426,6 +467,10 @@
       else if (F[k].tagName === 'SELECT' && !Array.prototype.some.call(F[k].options, function (o) { return o.value === v; })) return;
       else F[k].value = v;
     });
+    // En el celular, si la dirección trae un filtro de los plegados, se abren para que se vea.
+    if (['camara', 'donde', 'actividad', 'urgencia', 'ley'].some(function (k) { return params.get(k); })) {
+      $('.abre-filtros').setAttribute('aria-expanded', 'true'); $('#filtros-mas').classList.add('abierto');
+    }
     function guardarEnDireccion() {
       var p = new URLSearchParams();
       Object.keys(DEF).forEach(function (k) {
@@ -482,6 +527,7 @@
         '<td class="c-ficha" data-l="Ficha">' + fichaHTML(f) + '</td></tr>';
     }
 
+    var TOPE = 12, todas = false;
     function pintar() {
       var per = F.periodo.value, hoyIso = isoDe(hoy());
       var hasta = per === 'hoy' ? hoyIso : isoDe(new Date(hoy().getTime() + ((per === '14' ? 14 : 7) - 1) * DIA));
@@ -495,18 +541,32 @@
       $('#n-urgencias').textContent = plural(lista.length, 'actividad', 'actividades') + ' en ' + plural(Object.keys(sesiones).length, 'sesión', 'sesiones') +
         ' · ' + plural(Object.keys(proyectos).length, 'proyecto distinto', 'proyectos distintos') + (resto.length ? ' · ' + resto.length + ' con urgencia y sin sesión citada' : '');
 
-      var html = '', dia = null;
+      // Con muchos resultados se muestran los primeros; un botón abre el resto.
+      var html = '', dia = null, total = lista.length + resto.length, corta = !todas && total > TOPE + 4;
+      if (corta) { lista = lista.slice(0, TOPE); resto = resto.slice(0, TOPE - lista.length); }
       lista.forEach(function (f, k) { html += filaHTML(f, !porUrgencia && k > 0 && f.fecha !== dia); dia = f.fecha; });
       if (resto.length) {
         html += '<tr class="separador"><td colspan="6"><b>Con urgencia, sin sesión citada</b> Proyectos que el gobierno apura y que aún no aparecen en una citación ni en una tabla de Sala, ordenados por el vencimiento de su plazo.</td></tr>';
         resto.forEach(function (f) { html += filaHTML(f, false); });
       }
-      cuerpo.innerHTML = html || '<tr><td colspan="6" class="vacio">' + (per === 'pasados' ? 'No hay sesiones registradas en los últimos 7 días con esos filtros.' : 'No hay actividad con esos filtros.') + '</td></tr>';
+      if (corta) html += '<tr class="fila-mas"><td colspan="6"><button type="button" class="boton boton-vidrio" data-todas>Ver las ' + (total - TOPE) + ' filas restantes</button></td></tr>';
+      cuerpo.innerHTML = html || '<tr><td colspan="6" class="vacio">' + (per === 'pasados' ? 'No hay sesiones registradas en los últimos 7 días con esos filtros.' : 'No hay actividad con esos filtros.') + ' <button type="button" class="boton boton-vidrio" data-limpiar>Quitar los filtros</button></td></tr>';
       guardarEnDireccion();
     }
 
     cuerpo.addEventListener('click', function (e) {
       if (e.target.closest('a')) return;
+      if (e.target.closest('[data-todas]')) {
+        todas = true; pintar();
+        var sig = [].slice.call(cuerpo.rows, TOPE).filter(function (r) { return r.querySelector('a'); })[0];
+        if (sig) sig.querySelector('a').focus({ preventScroll: true });
+        return;
+      }
+      if (e.target.closest('[data-limpiar]')) {
+        F.q.value = ''; F.ley.checked = false; F.periodo.value = '14';
+        [F.camara, F.donde, F.actividad, F.urgencia].forEach(function (x) { x.value = ''; });
+        pintar(); F.q.focus(); return;
+      }
       var tr = e.target.closest('tr[data-href]');
       if (tr) location.href = tr.getAttribute('data-href');
     });
@@ -580,6 +640,7 @@
   function agenda(U, A, IDX) {
     var cont = $('#agenda');
     if (!A) { cont.innerHTML = '<p class="vacio">La agenda aún no está disponible. Vuelva en unos minutos.</p>'; return; }
+    dosSemanas(A, conPlazo(U.proyectos));
     var fC = $('#a-camara'), fU = $('#a-urgencia'), fT = $('#a-texto');
     var est = [];
     var FUENTES_AGENDA = ['senado', 'camara', 'sala_senado', 'sala_camara', 'tabla_sala'];
@@ -606,7 +667,7 @@
     var plazos = (A.plazos_indicaciones || []).filter(function (x) { return x.fecha >= isoDe(hoy()); })
       .sort(function (a, b) { return (a.fecha + a.hora).localeCompare(b.fecha + b.hora); });
     if (plazos.length && !$('#plazos-indicaciones')) {
-      cont.insertAdjacentHTML('beforebegin', '<section class="vidrio plazos-ind" id="plazos-indicaciones"><h2>Plazos de ' + t('indicaciones', 'indicaciones') + ' en el Senado</h2>' +
+      cont.insertAdjacentHTML('beforebegin', '<section class="plazos-ind" id="plazos-indicaciones"><h2>Plazos de ' + t('indicaciones', 'indicaciones') + ' en el Senado</h2>' +
         '<p>Hasta cuándo se pueden presentar cambios al texto de cada proyecto, según lo publica el Senado.</p><ul>' +
         plazos.map(function (x) {
           var n = nombreProyecto(x.boletin, U, A, IDX);
@@ -719,7 +780,7 @@
         '<div class="franja-grilla"><div><b>Por qué la usamos</b><p>' + por + '</p></div><div><b>Qué no puede decir</b><p>' + limite + '</p></div><div><b>Para qué sirve</b><p>' + para + '</p></div></div></details></div>';
     }
     function masCta(texto) {
-      return '<div class="mas-cta"><p>' + texto + '</p><a href="' + urlAsesoria('solicitar') + '">Solicitar asesoría</a></div>';
+      return '<div class="mas-cta"><p>' + texto + '</p><a href="' + urlAsesoria('solicitar') + '">Solicitar una asesoría</a></div>';
     }
     // En las fichas con análisis ampliado, el resumen avisa qué trae de más y enlaza a cada bloque.
     function avisoAmpliado() {
@@ -819,13 +880,13 @@
           var g = vp.partidas[x[0]];
           return '<tr><td>' + enlaceP(x) + '</td><td>' + esc(g.votaciones) + '<span class="usd">' + esc(g.aprobadas) + ' aprobadas · ' + esc(g.rechazadas) + ' rechazadas</span></td></tr>';
         }).join('') + '</tbody></table></div>' +
-        '<p class="nota" style="color:var(--tinta-suave)">Una votación rechazada no significa que la partida se rechazó: puede ser una indicación que no prosperó. ' +
+        '<p class="nota">Una votación rechazada no significa que la partida se rechazó: puede ser una indicación que no prosperó. ' +
         (vp.sin_partida ? esc(vp.sin_partida) + ' votaciones no corresponden a una partida (por ejemplo, la votación en general). ' : '') +
         'Fuente: <a href="' + esc(url(vp.fuente)) + '" rel="noopener">Cámara de Diputadas y Diputados, datos abiertos</a>.</p>' : '';
       var tablaLey = ley && ley.partidas ? '<h3>La Ley de Presupuestos ' + esc(ley.anno) + ', partida por partida</h3>' +
         '<p>Para comparar con el proyecto: lo que aprobó el Congreso para ' + esc(ley.anno) + ' (ley inicial) y lo que rige a ' + esc(ley.mes_corte) +
         ' de ' + esc(ley.anno) + ' (ley vigente), que suma los cambios del año, como decretos, leyes especiales y recortes.</p>' +
-        '<p class="nota" style="color:var(--tinta-suave)">En miles de millones de pesos de ' + esc(ley.anno) + ' (1.000 equivale a 1 billón). Algunas partidas tienen además gasto en dólares.</p>' +
+        '<p class="nota">En miles de millones de pesos de ' + esc(ley.anno) + ' (1.000 equivale a 1 billón). Algunas partidas tienen además gasto en dólares.</p>' +
         '<div class="tabla-caja"><table class="tabla-partidas"><thead><tr><th>Partida</th><th>Aprobada</th><th>Vigente a ' + esc(ley.mes_corte) + '</th></tr></thead><tbody>' +
         esp.partidas.map(function (x) {
           var m = ley.partidas[x[0]];
@@ -833,7 +894,7 @@
         }).join('') +
         (ley.total ? '<tr><td><b>Total del Gobierno Central</b></td><td><b>' + montoP(ley.total, 'inicial') + '</b></td><td><b>' + montoP(ley.total, 'vigente') + '</b></td></tr>' : '') +
         '</tbody></table></div>' +
-        '<p class="nota" style="color:var(--tinta-suave)">Montos en pesos y dólares de ' + esc(ley.anno) + ', sin ajustar por inflación: no se restan directamente de las cifras del proyecto. ' +
+        '<p class="nota">Montos en pesos y dólares de ' + esc(ley.anno) + ', sin ajustar por inflación: no se restan directamente de las cifras del proyecto. ' +
         'Cada monto suma los gastos de la partida tal como los publica la Dipres, sin consolidar: la partida Tesoro Público incluye los aportes que financian a las demás, y las transferencias entre servicios se cuentan en ambos. Por eso las partidas no suman el total, y las cifras de ' + esc(dt.sitio) + ', que sí consolidan, son menores. ' +
         'Fuente: <a href="' + esc(url(ley.fuente && ley.fuente.url)) + '" rel="noopener">' + esc(ley.fuente && ley.fuente.titulo) + '</a>' +
         (ley.fuente && ley.fuente.publicado ? ', publicado el ' + esc(fCorta(ley.fuente.publicado)) : '') + '.</p>' : '';
@@ -849,7 +910,7 @@
         (url(dt.votaciones) ? '<li><a href="' + esc(dt.votaciones) + '" rel="noopener">Votaciones</a>: qué se votó en cada partida y con qué resultado, hasta la última votación.</li>' : '') +
         (url(dt.indicaciones) ? '<li><a href="' + esc(dt.indicaciones) + '" rel="noopener">Indicaciones</a>: lo que el Ejecutivo y los parlamentarios proponen cambiar, y qué monto mueve cada cambio.</li>' : '') +
         '</ul>' +
-        '<p class="nota" style="color:var(--tinta-suave)">' + esc(dt.sitio) + ' es un proyecto independiente de Danilo Herrera. Urgencias Kast y Lo Común no tienen relación con él ni responden por sus cifras; lo recomendamos porque respetamos su trabajo. Si una cifra de aquí difiere de la de allá, vale la de las fuentes oficiales que cada sitio cita.</p>' +
+        '<p class="nota">' + esc(dt.sitio) + ' es un proyecto independiente de Danilo Herrera. Urgencias Kast y Lo Común no tienen relación con él ni responden por sus cifras; lo recomendamos porque respetamos su trabajo. Si una cifra de aquí difiere de la de allá, vale la de las fuentes oficiales que cada sitio cita.</p>' +
         '</div></article>');
     }
 
@@ -866,12 +927,12 @@
         '<div class="tarjeta-cuerpo"><p class="num-bloque">Bloque {{N}} · <span class="et et-hecho">' + t('hecho', 'Hecho') + '</span></p><h2 id="h-pos">Qué han dicho las organizaciones</h2>' +
         '<p>Posiciones de gremios y organizaciones de la sociedad civil, según lo que publicaron o declararon a la prensa.</p><div class="posiciones">' +
         F.posiciones.map(function (x) {
-          return '<div class="posicion"><div><h4>' + esc(x.organizacion) + '</h4><span class="tipo-org">' + esc([x.tipo, x.vocero ? 'vocería: ' + x.vocero : ''].filter(Boolean).join(' · ')) + '</span></div>' +
+          return '<div class="posicion"><div><h3>' + esc(x.organizacion) + '</h3><span class="tipo-org">' + esc([x.tipo, x.vocero ? 'vocería: ' + x.vocero : ''].filter(Boolean).join(' · ')) + '</span></div>' +
             '<span class="postura ' + (cls[x.postura] || 'p-reparos') + '">' + esc(x.postura) + '</span><p>' + esc(x.argumento) + '</p>' +
             '<span class="cita">' + esc(cap(x.fecha)) + refs(x.fuentes) + '</span></div>';
         }).join('') + '</div>' +
         (F.posiciones_sin_registro ? '<p class="sin-registro">' + esc(F.posiciones_sin_registro) + '</p>' : '') +
-        '<p class="nota" style="margin-top:14px">¿Su organización se pronunció sobre este proyecto y no aparece aquí? <a href="' + urlAsesoria('posiciones') + '">Envíenos el enlace a su declaración pública</a>.</p>' +
+        '<p class="nota">¿Su organización se pronunció sobre este proyecto y no aparece aquí? <a href="' + urlAsesoria('posiciones') + '">Envíenos el enlace a su declaración pública</a>.</p>' +
         masCta('Para saber qué piden los grupos que este proyecto toca, desde dónde interpretan la discusión y cómo hablarles, Lo Común elabora el mapa de identidades y demandas de un distrito, una región o un sector.') +
         '</div></article>');
     }
@@ -887,14 +948,14 @@
         '<div class="tarjeta-cuerpo"><p class="num-bloque">Bloque {{N}} · <span class="et et-interp">' + t('interpretacion', 'Interpretación') + '</span></p><h2 id="h-enc">Cómo se habla del proyecto</h2>' +
         (E.intro ? '<p>' + esc(E.intro) + '</p>' : '') + '<div class="encuadres">' +
         E.marcos.map(function (m) {
-          return '<div class="encuadre"><h4>' + esc(m.titulo) + '</h4><p class="quien">' + esc(m.quienes) + '</p><dl>' +
+          return '<div class="encuadre"><h3>' + esc(m.titulo) + '</h3><p class="quien">' + esc(m.quienes) + '</p><dl>' +
             '<dt>El problema</dt><dd>' + esc(m.problema) + refs(m.problema_fuentes) + '</dd>' +
             '<dt>La causa</dt><dd>' + esc(m.causa) + refs(m.causa_fuentes) + '</dd>' +
             '<dt>La solución</dt><dd>' + esc(m.solucion) + refs(m.solucion_fuentes) + '</dd>' +
             ((m.palabras || []).length ? '<dt>Palabras que usa</dt><dd><div class="palabras">' + m.palabras.map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</div></dd>' : '') +
             '</dl></div>';
         }).join('') + '</div>' +
-        (E.disputa && E.disputa.palabra ? '<div class="disputa"><h4>Palabra en disputa: «' + esc(E.disputa.palabra) + '»</h4><p>' + oraciones(E.disputa.oraciones) + '</p></div>' : '') +
+        (E.disputa && E.disputa.palabra ? '<div class="disputa"><h3>Palabra en disputa: «' + esc(E.disputa.palabra) + '»</h3><p>' + oraciones(E.disputa.oraciones) + '</p></div>' : '') +
         masCta('Para disputar este debate con palabras propias, Lo Común hace el análisis completo del campo discursivo, define la idea central con una ficha de significante y prepara respuestas a los ataques previsibles.') +
         '</div></article>');
     }
@@ -948,16 +1009,16 @@
     }
 
     // Invitación
-    var invitacion = '<aside class="vidrio invitacion" aria-labelledby="h-inv">' +
+    var invitacion = '<aside class="invitacion" aria-labelledby="h-inv">' +
       '<p class="eyebrow">Asesoría de Lo Común</p>' +
-      '<h2 id="h-inv">Para conducir la discusión de ' + esc((F && F.materia) || 'este proyecto') + '</h2>' +
+      '<h2 id="h-inv">Para conducir la discusión ' + ('de ' + esc((F && F.materia) || 'este proyecto')).replace(/^de el /, 'del ') + '</h2>' +
       '<p class="para">Para parlamentarios, bancadas y partidos</p>' +
       '<p>Esta ficha muestra qué dice el proyecto. La asesoría entrega lo necesario para intervenir con ventaja: las posturas que de verdad existen, lo que cuesta asumir cada una, el espacio que el tema tiene en los medios y las palabras con que se puede hacer propio. Lo hacemos con herramientas de las ciencias sociales modernas y posmodernas: teoría del discurso, estudios de identidad y estudios de circulación en redes.</p>' +
       '<ul><li><b>Las posturas que de verdad existen</b>Qué se discute en realidad, quién sostiene cada postura y con qué argumentos. Se sabe con quién se habla y qué van a responder.</li>' +
       '<li><b>El costo político de cada postura</b>Qué se gana y qué se arriesga con cada alternativa ante la bancada, la base y los grupos que el proyecto toca.</li>' +
       '<li><b>El potencial mediático del tema</b>Qué parte de la discusión puede volverse noticia o circular en redes, y en qué momento de la tramitación.</li>' +
       '<li><b>Las palabras para ganar el debate</b>La idea central con que se hace propio el tema y se aprovecha la contingencia, con frases y cuñas listas para usar.</li></ul>' +
-      '<div class="acciones"><a class="boton" href="' + urlAsesoria('solicitar') + '">Solicitar una asesoría</a><a class="boton boton-vidrio" href="' + urlAsesoria() + '">Cómo trabajamos</a></div>' +
+      '<div class="acciones"><a class="boton" href="' + urlAsesoria('solicitar') + '">Solicitar una asesoría</a><a class="boton boton-vidrio" href="' + urlAsesoria() + '">Ver cómo trabajamos</a></div>' +
       '<p class="letra-chica">Informes originales, con todas sus fuentes, financiables con la asignación de asesoría externa; el diseño de piezas, con gastos operacionales de comunicación. No incluye asesoría de imagen, encuestas ni contenido electoral. Esta ficha no recomienda posiciones a nadie.</p></aside>';
 
     var fuentesHTML = '<article class="tarjeta" id="fuentes" aria-labelledby="h-fuentes"><div class="tarjeta-cuerpo">' +
@@ -967,9 +1028,9 @@
         return '<li id="f' + (i + 1) + '"><span>' + (i + 1) + '</span><span>' + (url ? '<a href="' + esc(url) + '" rel="noopener">' + esc(f.titulo) + '</a>' : esc(f.titulo)) +
           '<small>' + esc([f.fecha, f.nota].filter(Boolean).join('. ')) + '</small></span></li>';
       }).join('') + '</ol>' +
-      (F && F.revision ? '<p class="nota" style="margin-top:16px;color:var(--tinta-suave)">' + esc(F.revision) + '</p>' : '') +
-      '<p class="nota" style="margin-top:8px;color:var(--tinta-suave)">¿Encontró un error? Escríbanos a <b>' + esc(CFG.correo || '') + '</b> indicando el boletín. Las correcciones se publican con fecha.</p>' +
-      (CFG.donacionUrl ? '<p class="nota" style="margin-top:8px;color:var(--tinta-suave)">¿Te sirvió esta ficha? <a href="' + esc(CFG.donacionUrl) + '" target="_blank" rel="noopener">Invítanos a un café</a> con un aporte voluntario de $5.000.</p>' : '') +
+      (F && F.revision ? '<p class="nota">' + esc(F.revision) + '</p>' : '') +
+      '<p class="nota">¿Encontró un error? Escríbanos a <b>' + esc(CFG.correo || '') + '</b> indicando el boletín. Las correcciones se publican con fecha.</p>' +
+      (CFG.donacionUrl ? '<p class="nota">¿Te sirvió esta ficha? <a href="' + esc(CFG.donacionUrl) + '" target="_blank" rel="noopener">Invítanos a un café</a> con un aporte voluntario de $5.000.</p>' : '') +
       '</div></article>';
 
     indice.push('<li><a href="#fuentes">Fuentes</a></li>');
@@ -995,7 +1056,7 @@
     if (proxima) chips += '<span class="chip">Citado el ' + esc(fCorta(proxima.fecha)) + '</span>';
 
     main.innerHTML =
-      '<section class="envoltura ficha-encabezado" aria-labelledby="titulo">' +
+      '<div class="cabeza cabeza-fundida"><section class="envoltura ficha-encabezado" aria-labelledby="titulo">' +
       '<nav class="migas" aria-label="Ruta"><a href="' + (BASE || './') + '">Urgencias</a><span aria-hidden="true">/</span><span>Boletín ' + esc(b) + '</span></nav>' +
       '<div class="chips">' + chips + '</div>' +
       ((F && F.sintesis && p) ? '<p class="titulo-oficial"><b>Título oficial</b>' + esc(p.titulo) + '</p>' : '<p class="titulo-oficial"><b>Título oficial del proyecto</b></p>') +
@@ -1005,19 +1066,19 @@
       // Errores del Congreso que el equipo decidió informar (por ejemplo, una citación con el número de otro boletín).
       ((F && Array.isArray(F.avisos_congreso) && F.avisos_congreso.length) ? '<div class="aviso-congreso" role="note"><p class="eyebrow">Error en un documento del Congreso</p>' +
         F.avisos_congreso.map(function (a) { return '<p>' + esc(a.texto) + (a.fecha ? ' <small>(' + esc(fCorta(a.fecha)) + ')</small>' : '') + '</p>'; }).join('') + '</div>' : '') +
-      (completa ? '<section class="vidrio csa" aria-labelledby="h-csa"><div><p class="eyebrow">Antes de leer</p><h2 id="h-csa">Esta ficha es un trabajo de ' + t('csa', 'ciencias sociales aplicadas') + '</h2>'
-        : '<details class="vidrio csa csa-breve"><summary><span class="eyebrow">Antes de leer</span><span class="csa-titulo">Cómo se hacen las fichas: ciencias sociales aplicadas</span><span class="abrir"></span></summary><div>') +
+      (completa ? '<section class="csa" aria-labelledby="h-csa"><div><p class="eyebrow">Antes de leer</p><h2 id="h-csa">Esta ficha es un trabajo de ' + t('csa', 'ciencias sociales aplicadas') + '</h2>'
+        : '<details class="csa csa-breve"><summary><span class="eyebrow">Antes de leer</span><span class="csa-titulo">Cómo se hacen las fichas: ciencias sociales aplicadas</span><span class="abrir"></span></summary><div>') +
       '<p>Las ciencias sociales estudian cómo actúan las personas, los grupos y las instituciones. Son <i>aplicadas</i> cuando usan esos conocimientos para responder una pregunta práctica con un método que cualquiera puede revisar. Aquí la pregunta es simple: qué propone este proyecto, quién se ha pronunciado sobre él y cómo se discute en público.</p>' +
       '<p>Cada parte de la ficha usa una herramienta distinta. Al abrir cada bloque verá cuál es, por qué la usamos, qué no puede decir y para qué sirve. Cada afirmación lleva una de estas tres etiquetas:</p></div>' +
       '<div class="tipos"><div class="tipo"><strong><span class="et et-hecho">Hecho</span></strong><p>Consta en un documento que se puede revisar: el proyecto, una votación, una declaración publicada. Siempre enlaza a su fuente.</p></div>' +
       '<div class="tipo"><strong><span class="et et-estim">Estimación</span></strong><p>Una inferencia a partir de hechos. Puede fallar, por eso declara su margen de error y se verifica después.</p></div>' +
       '<div class="tipo"><strong><span class="et et-interp">Interpretación</span></strong><p>Una lectura argumentada de los hechos. Muestra en qué se apoya para que el lector pueda discutirla.</p></div></div>' + (completa ? '</section>' : '</details>') +
-      '</section>' +
+      '</section></div>' +
       '<div class="envoltura ficha-cuerpo con-flotante">' +
-      '<aside class="ficha-lateral" aria-label="Resumen de la ficha"><section class="vidrio"><h2>En esta ficha</h2><ol class="indice">' + indice.join('') + '</ol></section>' +
-      '<section class="vidrio"><h2>Datos clave</h2>' + datos + '</section></aside>' +
-      bloques.join('') + ofertaAmpliado(false) + invitacion + fuentesHTML + '</div>' +
-      '<a class="boton flotante oculto" href="' + urlAsesoria('solicitar') + '">Solicitar asesoría</a>';
+      '<aside class="ficha-lateral" aria-label="Resumen de la ficha"><section><h2>En esta ficha</h2><ol class="indice">' + indice.join('') + '</ol></section>' +
+      '<section><h2>Datos clave</h2>' + datos + '</section></aside>' +
+      '<div class="ficha-bloques">' + bloques.join('') + ofertaAmpliado(false) + invitacion + fuentesHTML + '</div></div>' +
+      '<a class="boton flotante oculto" href="' + urlAsesoria('solicitar') + '">Solicitar una asesoría</a>';
     botonFlotante();
     if (ofrecerAmpliado) main.querySelectorAll('[data-ampliado]').forEach(function (x) { x.addEventListener('click', function () { abrirAmpliado(b, titulo); }); });
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
@@ -1113,8 +1174,8 @@
           return '<article class="tarjeta estudio"><div class="tarjeta-cuerpo"><p class="num-bloque">Monitor económico · Estudio ' + esc(m.numero) + '</p>' +
             '<h3>' + esc(m.titulo) + '</h3><p>' + esc(m.resumen) + '</p>' +
             ((m.cifras || []).length ? '<ul class="cifras-estudio">' + m.cifras.slice(0, 3).map(function (c) { return '<li><b>' + esc(c[0]) + '</b><span>' + esc(c[1]) + '</span></li>'; }).join('') + '</ul>' : '') +
-            '<p class="nota" style="color:var(--tinta-suave)">' + esc([m.autor, m.fecha_texto].filter(Boolean).join(' · ')) + '</p>' +
-            '<a class="boton boton-indigo" href="' + esc(url) + '" rel="noopener">Ver el estudio</a></div></article>';
+            '<p class="nota">' + esc([m.autor, m.fecha_texto].filter(Boolean).join(' · ')) + '</p>' +
+            '<a class="boton" href="' + esc(url) + '" rel="noopener">Ver el estudio</a></div></article>';
         }).join('');
       });
   }
@@ -1216,8 +1277,41 @@
   }
 
   /* ---------- arranque ---------- */
+  // Botones que muestran u ocultan un bloque (menú y filtros en el celular).
+  function desplegables() {
+    document.querySelectorAll('[data-abre]').forEach(function (b) {
+      var caja = document.getElementById(b.getAttribute('aria-controls'));
+      function abrir(si) { b.setAttribute('aria-expanded', String(si)); caja.classList.toggle('abierto', si); }
+      b.addEventListener('click', function () { abrir(b.getAttribute('aria-expanded') !== 'true'); });
+      if (caja.id !== 'menu') return;
+      caja.addEventListener('click', function (e) { if (e.target.closest('a')) abrir(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && caja.classList.contains('abierto')) { abrir(false); b.focus(); } });
+    });
+  }
+  // Índice de las páginas largas de texto, armado con sus títulos.
+  // Una tabla más ancha que la pantalla se recorre también con el teclado.
+  function tablasAnchas() {
+    document.querySelectorAll('.tabla-caja').forEach(function (c) {
+      if (c.scrollWidth <= c.clientWidth) { c.removeAttribute('tabindex'); c.removeAttribute('role'); return; }
+      c.tabIndex = 0; c.setAttribute('role', 'group'); c.setAttribute('aria-label', 'Tabla: deslice hacia el lado para ver todas las columnas');
+    });
+  }
+  function indicePagina() {
+    var cuerpo = $('.con-indice');
+    if (!cuerpo) return;
+    var hs = [].slice.call(cuerpo.querySelectorAll('article h2'));
+    cuerpo.insertAdjacentHTML('afterbegin', '<nav class="indice-pagina" aria-labelledby="h-indice"><h2 id="h-indice">En esta página</h2><ol class="indice">' + hs.map(function (h, i) {
+      var a = h.closest('article'); if (!a.id) a.id = 'seccion-' + (i + 1);
+      return '<li><a href="#' + a.id + '">' + esc(h.textContent) + '</a></li>';
+    }).join('') + '</ol></nav>');
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     iniciarGlosario();
+    desplegables();
+    indicePagina();
+    tablasAnchas(); window.addEventListener('resize', tablasAnchas); window.addEventListener('load', tablasAnchas);
+    if ($('#ficha')) new MutationObserver(tablasAnchas).observe($('#ficha'), { childList: true });
     document.querySelectorAll('[data-correo]').forEach(function (x) { x.textContent = CFG.correo || ''; });
     formulariosContacto();
     var pagina = document.body.getAttribute('data-pagina');
@@ -1241,7 +1335,7 @@
       else ficha(U, A, IDX);
     }).catch(function () {
       var m = $('main');
-      if (m) m.insertAdjacentHTML('afterbegin', '<div class="envoltura"><p class="aviso" style="margin-top:20px">No pudimos cargar los datos. Intente de nuevo en unos minutos.</p></div>');
+      if (m) m.insertAdjacentHTML('afterbegin', '<div class="envoltura"><p class="aviso">No pudimos cargar los datos del Congreso. Revise su conexión y vuelva a cargar la página; si el problema sigue, intente de nuevo en unos minutos.</p></div>');
     });
   });
 })();

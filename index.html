@@ -22,6 +22,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://urgenciaskast.cl/#sitio","url":"https://urgenciaskast.cl/","name":"Urgencias Kast","description":"Seguimiento diario de las urgencias del Ejecutivo y de la agenda del Congreso para las próximas dos semanas, con resúmenes verificables y lenguaje claro. Una producción de Lo Común.","inLanguage":"es-CL","image":"https://urgenciaskast.cl/assets/compartir.png","publisher":{"@id":"https://locomun.cl/#organizacion"}},{"@type":"Organization","@id":"https://locomun.cl/#organizacion","name":"Lo Común","url":"https://locomun.cl/","logo":{"@type":"ImageObject","url":"https://locomun.cl/img/marca/icono-512.png","width":512,"height":512},"email":"contacto@locomun.cl","areaServed":{"@type":"Country","name":"Chile"}},{"@type":"Dataset","@id":"https://urgenciaskast.cl/data/urgencias.json","name":"Urgencias de proyectos de ley","description":"Proyectos con urgencia del Ejecutivo en el Congreso Nacional de Chile, con etapas, trámites y renovaciones.","url":"https://urgenciaskast.cl/data/urgencias.json","inLanguage":"es-CL","license":"https://creativecommons.org/licenses/by-sa/4.0/","isAccessibleForFree":true,"creator":{"@id":"https://locomun.cl/#organizacion"},"spatialCoverage":{"@type":"Place","name":"Chile"},"isBasedOn":["Senado, servicio wspublico de tramitación","Cámara de Diputadas y Diputados, datos abiertos"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://urgenciaskast.cl/data/urgencias.json"}]},{"@type":"Dataset","@id":"https://urgenciaskast.cl/data/agenda.json","name":"Agenda legislativa de dos semanas","description":"Citaciones de comisiones del Senado y de la Cámara de Diputadas y Diputados para las próximas dos semanas.","url":"https://urgenciaskast.cl/data/agenda.json","inLanguage":"es-CL","license":"https://creativecommons.org/licenses/by-sa/4.0/","isAccessibleForFree":true,"creator":{"@id":"https://locomun.cl/#organizacion"},"spatialCoverage":{"@type":"Place","name":"Chile"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://urgenciaskast.cl/data/agenda.json"}]},{"@type":"Dataset","@id":"https://urgenciaskast.cl/data/feed.json","name":"Resumen diario de Urgencias Kast","description":"Cifras del día, próximos plazos de urgencias y fichas recientes.","url":"https://urgenciaskast.cl/data/feed.json","inLanguage":"es-CL","license":"https://creativecommons.org/licenses/by-sa/4.0/","isAccessibleForFree":true,"creator":{"@id":"https://locomun.cl/#organizacion"},"spatialCoverage":{"@type":"Place","name":"Chile"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://urgenciaskast.cl/data/feed.json"}]}]}</script>
 <meta name="theme-color" content="#e4def7">
+<script>document.documentElement.classList.add('con-js')</script>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/simbolo.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="96x96" href="assets/icono-96.png">
@@ -30,58 +31,70 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/estilo.css?v=9e796228">
-<script src="assets/config.js?v=9e796228"></script>
-<script src="assets/glosario.js?v=9e796228"></script>
-<script src="assets/app.js?v=9e796228" defer></script>
-<script src="assets/analitica.js?v=9e796228" defer></script>
+<link rel="stylesheet" href="assets/estilo.css?v=30c61b46">
+<script src="assets/config.js?v=30c61b46"></script>
+<script src="assets/glosario.js?v=30c61b46"></script>
+<script src="assets/app.js?v=30c61b46" defer></script>
+<script src="assets/analitica.js?v=30c61b46" defer></script>
 </head>
 <body data-pagina="portada">
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera">
   <div class="envoltura">
-    <div class="marca"><a class="marca-logo" href="./" aria-label="Urgencias Kast, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><polyline points="5,41 15,35 23,19 33,25 43,6" fill="none" stroke="#f6f0e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="41" r="3.6" fill="#f6f0e2"/><circle cx="15" cy="35" r="3.6" fill="#f6f0e2"/><circle cx="23" cy="19" r="3.6" fill="#f6f0e2"/><circle cx="33" cy="25" r="3.6" fill="#f6f0e2"/><circle cx="43" cy="6" r="4.6" fill="#f2b42a"/></svg></a><span class="marca-textos"><a class="marca-nombre" href="./">Urgencias Kast</a><a class="marca-firma" href="https://locomun.cl" target="_blank" rel="noopener" title="Ir a locomun.cl (se abre en otra pestaña)">Una producción de Lo Común · Laboratorio Político y Estratégico</a></span></div>
-    <nav class="menu" aria-label="Principal"><a href="agenda.html">Agenda</a><a href="./#urgencias">Urgencias</a><a href="analisis.html">Prueba pública</a><a href="como-leer.html">Cómo leer</a><a href="glosario.html">Glosario</a><a class="destacado" href="asesoria.html">Asesoría</a></nav>
+    <div class="marca"><a class="marca-logo" href="./" aria-label="Urgencias Kast, inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><polyline points="5,41 15,35 23,19 33,25 43,6" fill="none" stroke="#f6f0e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="41" r="3.6" fill="#f6f0e2"/><circle cx="15" cy="35" r="3.6" fill="#f6f0e2"/><circle cx="23" cy="19" r="3.6" fill="#f6f0e2"/><circle cx="33" cy="25" r="3.6" fill="#f6f0e2"/><circle cx="43" cy="6" r="4.6" fill="#f2b42a"/></svg></a><span class="marca-textos"><a class="marca-nombre" href="./">Urgencias Kast</a><a class="marca-firma" href="https://locomun.cl" target="_blank" rel="noopener" title="Ir a locomun.cl (se abre en otra pestaña)">Una producción de Lo Común<span class="firma-larga"> · Laboratorio Político y Estratégico</span></a></span></div>
+    <button type="button" class="abre-menu" aria-expanded="false" aria-controls="menu" data-abre>Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal"><a href="agenda.html">Agenda</a><a href="./#urgencias">Urgencias</a><a href="analisis.html">Prueba pública</a><a href="como-leer.html">Cómo leer</a><a href="glosario.html">Glosario</a><a class="destacado" href="asesoria.html">Asesoría</a></nav>
   </div>
 </header>
 <main id="contenido">
+<div class="cabeza cabeza-con-ilu">
 <section class="envoltura heroe" aria-labelledby="h-portada">
   <p class="actualizado" id="actualizado"><span class="vivo" aria-hidden="true"></span>Datos oficiales actualizados cada tres horas</p>
   <h1 id="h-portada">Lo que el gobierno apura y lo que el Congreso discute, <em>explicado</em>.</h1>
   <p class="bajada">Urgencias Kast sigue cada proyecto que el Ejecutivo prioriza y la agenda de ambas cámaras para las próximas dos semanas. Cada proyecto tiene un resumen verificable, las posiciones públicas de las organizaciones y la explicación de sus plazos, en lenguaje claro y con la fuente de cada dato.</p>
-  <nav class="publicos" aria-label="Para quién es Urgencias Kast">
-    <a href="#usos">Equipos parlamentarios y asesores</a><a href="#usos">Partidos y centros de estudio</a><a href="#usos">Empresas y gremios</a><a href="#usos">Sindicatos y organizaciones sociales</a><a href="#usos">Periodistas e investigadores</a>
-  </nav>
-  <div class="heroe-acciones"><a class="boton" href="#urgencias">Ver los proyectos en discusión</a><a class="boton boton-vidrio" href="agenda.html">Agenda día por día</a></div>
-  <div class="vidrio por-que">
-    <div><p class="eyebrow">Por qué seguimos las urgencias</p><h2>En Chile, el gobierno conduce la agenda del Congreso con las urgencias.</h2></div>
-    <p>En un régimen presidencial, el Ejecutivo decide qué proyectos se discuten primero poniéndoles una <button type="button" class="termino" data-t="urgencia">urgencia</button>: un plazo que obliga a una cámara a votarlos. Seguir las urgencias es seguir las prioridades del gobierno, y por eso cada una tiene aquí su plazo, sus renovaciones y su historia. Como el trabajo diario no se agota en ellas, sumamos todo lo que el Congreso discutirá en las próximas dos semanas.</p>
-  </div>
+  <div class="heroe-acciones"><a class="boton" href="#urgencias">Ver los proyectos en discusión</a><a class="boton boton-vidrio" href="agenda.html">Ver la agenda día por día</a></div>
 </section>
+<div class="ilu ilu-moneda" aria-hidden="true"></div>
+</div>
 
-<section class="envoltura seccion" aria-labelledby="h-cifras">
-  <h2 class="solo-lector" id="h-cifras">Cifras del día</h2>
-  <div class="cifras" id="cifras"><p class="vacio">Cargando…</p></div>
-  <div class="vidrio reloj-caja" id="reloj">
-    <div><p class="eyebrow">Próximo plazo que vence</p><h2 id="reloj-titulo">Cargando…</h2><div class="chips" id="reloj-meta"></div></div>
-    <div class="reloj" role="timer" aria-live="off" aria-label="Tiempo que falta para el vencimiento">
+<div class="zona-tablero">
+<div class="envoltura">
+  <section class="tablero" aria-labelledby="h-cifras">
+    <h2 class="solo-lector" id="h-cifras">Cifras del día</h2>
+    <div class="tablero-alto">
+      <div id="dos-semanas"></div>
+      <div class="cifras" id="cifras"><p class="vacio">Cargando las cifras del día…</p></div>
+    </div>
+    <div class="reloj-caja" id="reloj">
+      <div><p class="eyebrow">Próximo plazo que vence</p><h2 id="reloj-titulo">Cargando los plazos…</h2><div class="chips" id="reloj-meta"></div></div>
+      <div class="reloj" role="timer" aria-live="off" aria-label="Tiempo que falta para el vencimiento">
       <div><strong id="r-d">0</strong><span>días</span></div><div><strong id="r-h">00</strong><span>horas</span></div><div><strong id="r-m">00</strong><span>min</span></div><div><strong id="r-s">00</strong><span>seg</span></div>
     </div>
-  </div>
-</section>
+    </div>
+  </section>
+  <nav class="publicos" aria-label="Para quién es Urgencias Kast">
+    <a href="#uso-parlamentarios">Equipos parlamentarios y asesores</a><a href="#uso-partidos">Partidos y centros de estudio</a><a href="#uso-empresas">Empresas y gremios</a><a href="#uso-sindicatos">Sindicatos y organizaciones sociales</a><a href="#uso-prensa">Periodistas e investigadores</a>
+  </nav>
+</div>
+</div>
 
 <section class="envoltura envoltura-ancha seccion" id="urgencias" aria-labelledby="h-urg">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Actividad del Congreso · día a día</p>
-  <h2 class="titulo-seccion" id="h-urg">Lo que el Congreso hace cada día</h2>
+  <h2 id="h-urg">Lo que el Congreso hace cada día</h2>
   <p class="bajada-seccion">Todo lo que se trata en la Sala y en las comisiones del Senado y la Cámara, en el orden en que ocurre: proyectos de ley, el Presupuesto, audiencias, exposiciones de ministros y comisiones investigadoras. Al final, los proyectos con <button type="button" class="termino" data-t="urgencia">urgencia</button> vigente que aún no tienen sesión citada. Toque una fila para abrir la ficha del proyecto.</p>
-  <form class="vidrio filtros" onsubmit="return false" aria-label="Filtrar la actividad">
+  </div>
+  <form class="filtros" onsubmit="return false" aria-label="Filtrar la actividad">
     <label for="f-texto">Buscar<input id="f-texto" type="search" placeholder="Tema, comisión o boletín" autocomplete="off"></label>
     <label for="f-periodo">Periodo<select id="f-periodo"><option value="hoy">Hoy</option><option value="7" selected>Próximos 7 días</option><option value="14">Dos semanas</option><option value="pasados">Últimos 7 días, con resultados</option></select></label>
-    <label for="f-camara">Cámara<select id="f-camara"><option value="">Ambas</option><option value="Cámara de Diputados">Cámara</option><option value="Senado">Senado</option></select></label>
-    <label for="f-donde">Dónde<select id="f-donde"><option value="">Sala y comisiones</option><option value="sala">Solo Sala</option><option value="comisiones">Solo comisiones</option></select></label>
-    <label for="f-actividad">Actividad<select id="f-actividad"><option value="">Todas</option><option>Discusión</option><option>Votación</option><option>Audiencia</option><option>Investigadora</option><option>Sala</option><option>Otra</option></select></label>
-    <label for="f-urgencia">Urgencia<select id="f-urgencia"><option value="">Todas</option><option>Discusión inmediata</option><option>Suma</option><option>Simple</option><option value="sin">Sin urgencia vigente</option></select></label>
-    <label class="check" for="f-ley"><input id="f-ley" type="checkbox"> Solo proyectos de ley</label>
+    <button type="button" class="boton abre-filtros" aria-expanded="false" aria-controls="filtros-mas" data-abre>Más filtros</button>
+    <div class="filtros-mas" id="filtros-mas">
+      <label for="f-camara">Cámara<select id="f-camara"><option value="">Ambas</option><option value="Cámara de Diputados">Cámara</option><option value="Senado">Senado</option></select></label>
+      <label for="f-donde">Dónde<select id="f-donde"><option value="">Sala y comisiones</option><option value="sala">Solo Sala</option><option value="comisiones">Solo comisiones</option></select></label>
+      <label for="f-actividad">Actividad<select id="f-actividad"><option value="">Todas</option><option>Discusión</option><option>Votación</option><option>Audiencia</option><option>Investigadora</option><option>Sala</option><option>Otra</option></select></label>
+      <label for="f-urgencia">Urgencia<select id="f-urgencia"><option value="">Todas</option><option>Discusión inmediata</option><option>Suma</option><option>Simple</option><option value="sin">Sin urgencia vigente</option></select></label>
+      <label class="check" for="f-ley"><input id="f-ley" type="checkbox"> Solo proyectos de ley</label>
+    </div>
   </form>
   <p class="nota" id="n-urgencias" aria-live="polite"></p>
   <div class="tabla-marco">
@@ -98,47 +111,67 @@
       <tbody id="tabla-cuerpo"><tr><td>Martes 22 de diciembre · 10:00</td><td>Sala, Cámara</td><td>Sesión 108.ª, ordinaria · Tabla por confirmar</td><td>Sala</td><td></td><td></td></tr><tr><td>Martes 22 de diciembre · 19:00</td><td>Sala, Cámara</td><td>Sesión 109.ª, especial · Tabla por confirmar</td><td>Sala</td><td></td><td></td></tr><tr><td>Miércoles 23 de diciembre · 10:00</td><td>Sala, Cámara</td><td>Sesión 110.ª, ordinaria · Tabla por confirmar</td><td>Sala</td><td></td><td></td></tr></tbody>
     </table>
   </div>
-  <p class="nota leyenda"><span class="et-ficha et-completa">Análisis</span> resumen con fuente por oración, posiciones de organizaciones y encuadre. <span class="et-ficha">Resumen</span> solo el resumen. <span class="et-ficha et-datos">Datos</span> datos oficiales y tramitación, con el análisis en preparación. <b>En revisión</b>: ficha del piloto de prueba, redactada de forma automática y aún sin revisión del equipo. <b>Tabla por confirmar</b>: la sesión de Sala está citada y su tabla todavía no se publica. En los últimos 7 días, la columna muestra el resultado: lo que informa la Cámara de cada sesión de comisión y las votaciones de su Sala.</p>
+  <p class="nota leyenda"><span><span class="et-ficha et-completa">Análisis</span> resumen con fuente por oración, posiciones de organizaciones y encuadre.</span> <span><span class="et-ficha">Resumen</span> solo el resumen.</span> <span><span class="et-ficha et-datos">Datos</span> datos oficiales y tramitación, con el análisis en preparación.</span> <span><b>En revisión</b>: ficha del piloto de prueba, redactada de forma automática y aún sin revisión del equipo.</span> <span><b>Tabla por confirmar</b>: la sesión de Sala está citada y su tabla todavía no se publica.</span> <span>En los últimos 7 días, la columna muestra el resultado: lo que informa la Cámara de cada sesión de comisión y las votaciones de su Sala.</span></p>
   <p class="nota">Fuentes: citaciones de comisiones y tablas de Sala del Senado y de la Cámara (las de la Cámara y las tablas del Senado las copia el equipo desde camara.cl y senado.cl), servicio de tramitación del Senado y datos abiertos de la Cámara de Diputadas y Diputados. Plazos según la Ley 18.918. <a href="agenda.html">Ver la agenda día por día</a> · <a href="como-leer.html">Cómo leer estos datos</a> · <a href="data/urgencias.json">Descargar los datos</a></p>
 </section>
 
-<section class="envoltura seccion" id="fuentes-datos" aria-labelledby="h-fuentes-datos">
-  <p class="eyebrow">De dónde sale cada dato</p>
-  <h2 class="titulo-seccion" id="h-fuentes-datos">Todo viene de fuentes oficiales, y cada dato se puede revisar</h2>
-  <p class="bajada-seccion">Detrás de cada fila de la tabla y de cada ficha hay un trabajo diario de lectura, cruce y revisión de documentos públicos. Esto es lo que usamos en cada sección y cómo lo confirmamos.</p>
-  <div class="origenes">
-    <article class="vidrio origen">
-      <p class="origen-num">Urgencias y plazos</p>
-      <p>Usamos el servicio público de tramitación del Senado, que registra el historial de urgencias de cada boletín, y los datos abiertos de la Cámara de Diputadas y Diputados, que listan los mensajes presidenciales ingresados. Los consultamos cada tres horas. Los plazos los calculamos según la ley orgánica del Congreso (Ley 18.918, artículos 27, 28 y 70).</p>
-      <p class="origen-fuente">tramitacion.senado.cl · opendata.camara.cl</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Agenda y citaciones</p>
-      <p>Las citaciones del Senado salen de las que publica cada una de sus comisiones. Las de la Cámara las copiamos cada semana desde camara.cl: en la agenda aparecen como «Cargada por el equipo», con el enlace para confirmarlas allí. Cuando una urgencia vence sin citación publicada, el proyecto aparece como «Probable».</p>
-      <p class="origen-fuente">senado.cl · camara.cl</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Qué pasó en las comisiones</p>
-      <p>El resultado de cada sesión de las comisiones de la Cámara (si el proyecto se aprobó, se despachó o quedó pendiente) lo copiamos desde las páginas de resultados semanales que publica la Cámara, y lo mostramos en la ficha de cada proyecto.</p>
-      <p class="origen-fuente">camara.cl · resultados de comisiones</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Resumen de cada proyecto</p>
-      <p>Partimos del texto del mensaje presidencial o de la moción, y sumamos los informes de comisión y los oficios, tal como los publican el Senado y la Cámara. Leemos esos documentos varias veces al día para recoger los nuevos. Cada oración del resumen enlaza al documento del que sale.</p>
-      <p class="origen-fuente">Expediente oficial de cada boletín</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Costo fiscal</p>
-      <p>Sale del informe financiero de la Dirección de Presupuestos que acompaña al proyecto, con sus cifras exactas. Si el proyecto es una moción parlamentaria, que no trae informe financiero, lo explicamos. Si el informe no está disponible, lo decimos.</p>
-      <p class="origen-fuente">Dirección de Presupuestos, informes financieros</p>
-    </article>
-    <article class="vidrio origen">
-      <p class="origen-num">Posiciones y debate público</p>
-      <p>Leemos a diario las notas de una lista fija de once medios nacionales: La Tercera, Emol, Diario Financiero, T13, BioBioChile, CIPER, The Clinic, Ex-Ante, El Ciudadano, La Nación e Interferencia. Solo registramos lo que una organización declaró en público, con su fecha y el enlace a la nota.</p>
-      <p class="origen-fuente">Lista fija de 11 medios</p>
-    </article>
+<section class="por-que" aria-labelledby="h-porque">
+  <div class="envoltura">
+    <div><p class="eyebrow">Por qué seguimos las urgencias</p><h2 id="h-porque">En Chile, el gobierno conduce la agenda del Congreso con las urgencias.</h2></div>
+    <p>En un régimen presidencial, el Ejecutivo decide qué proyectos se discuten primero poniéndoles una <button type="button" class="termino" data-t="urgencia">urgencia</button>: un plazo que obliga a una cámara a votarlos. Seguir las urgencias es seguir las prioridades del gobierno, y por eso cada una tiene aquí su plazo, sus renovaciones y su historia. Como el trabajo diario no se agota en ellas, sumamos todo lo que el Congreso discutirá en las próximas dos semanas.</p>
   </div>
-  <div class="vidrio confirmaciones">
+</section>
+
+<section class="envoltura seccion" id="usos" aria-labelledby="h-usos">
+  <div class="cabeza-seccion">
+  <p class="eyebrow">Para su trabajo</p>
+  <h2 id="h-usos">Una herramienta diaria para quien trabaja con el Congreso</h2>
+  <p class="bajada-seccion">Urgencias Kast es gratuito y sus datos son abiertos. Así lo usan las organizaciones que siguen la tramitación de un proyecto.</p>
+  </div>
+  <div class="usos">
+    <div class="uso" id="uso-parlamentarios"><h3>Equipos parlamentarios y asesores</h3><p>Preparar la semana: qué comisión verá cada proyecto, qué plazo vence y qué dice el proyecto en un minuto, con la fuente de cada dato para citarla en un informe.</p><a class="enlace-accion" href="agenda.html">Ver la agenda <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-partidos"><h3>Partidos y centros de estudio</h3><p>Seguir las prioridades del gobierno: qué proyectos apura, cuántas veces renovó cada urgencia y qué posiciones públicas tomaron las organizaciones de cada sector.</p><a class="enlace-accion" href="#urgencias">Ver los proyectos con urgencia <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-empresas"><h3>Empresas y gremios</h3><p>Anticipar cuándo se discute un proyecto que toca a su sector, leer qué cambia en la ley vigente y sumar la posición pública de su organización al registro de la ficha.</p><a class="enlace-accion" href="asesoria.html#posiciones">Enviar una posición <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-sindicatos"><h3>Sindicatos y organizaciones sociales</h3><p>Saber dónde y cuándo se discute lo que afecta a sus representados, para pedir audiencia en la comisión a tiempo y llevar la posición de su organización.</p><a class="enlace-accion" href="agenda.html">Ver qué se discute <span class="ico" aria-hidden="true"></span></a></div>
+    <div class="uso" id="uso-prensa"><h3>Periodistas e investigadores</h3><p>Descargar el historial de cada urgencia, sus renovaciones y sus plazos, con la fuente oficial de cada dato, actualizado cada tres horas y bajo licencia CC BY-SA 4.0.</p><a class="enlace-accion" href="como-leer.html">Ver cómo leer los datos <span class="ico" aria-hidden="true"></span></a></div>
+  </div>
+</section>
+
+<div class="franja-clara">
+<section class="envoltura seccion" id="fuentes-datos" aria-labelledby="h-fuentes-datos">
+  <div class="cabeza-seccion">
+  <p class="eyebrow">De dónde sale cada dato</p>
+  <h2 id="h-fuentes-datos">Todo viene de fuentes oficiales, y cada dato se puede revisar</h2>
+  <p class="bajada-seccion">Detrás de cada fila de la tabla y de cada ficha hay un trabajo diario de lectura, cruce y revisión de documentos públicos. Esto es lo que usamos en cada sección y cómo lo confirmamos.</p>
+  </div>
+  <div class="verificacion">
+  <div class="origenes">
+    <details class="origen" name="origen" open>
+        <summary><h3 class="origen-num">Urgencias y plazos</h3><span class="origen-fuente">tramitacion.senado.cl · opendata.camara.cl</span></summary>
+        <p>Usamos el servicio público de tramitación del Senado, que registra el historial de urgencias de cada boletín, y los datos abiertos de la Cámara de Diputadas y Diputados, que listan los mensajes presidenciales ingresados. Los consultamos cada tres horas. Los plazos los calculamos según la ley orgánica del Congreso (Ley 18.918, artículos 27, 28 y 70).</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Agenda y citaciones</h3><span class="origen-fuente">senado.cl · camara.cl</span></summary>
+        <p>Las citaciones del Senado salen de las que publica cada una de sus comisiones. Las de la Cámara las copiamos cada semana desde camara.cl: en la agenda aparecen como «Cargada por el equipo», con el enlace para confirmarlas allí. Cuando una urgencia vence sin citación publicada, el proyecto aparece como «Probable».</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Qué pasó en las comisiones</h3><span class="origen-fuente">camara.cl · resultados de comisiones</span></summary>
+        <p>El resultado de cada sesión de las comisiones de la Cámara (si el proyecto se aprobó, se despachó o quedó pendiente) lo copiamos desde las páginas de resultados semanales que publica la Cámara, y lo mostramos en la ficha de cada proyecto.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Resumen de cada proyecto</h3><span class="origen-fuente">Expediente oficial de cada boletín</span></summary>
+        <p>Partimos del texto del mensaje presidencial o de la moción, y sumamos los informes de comisión y los oficios, tal como los publican el Senado y la Cámara. Leemos esos documentos varias veces al día para recoger los nuevos. Cada oración del resumen enlaza al documento del que sale.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Costo fiscal</h3><span class="origen-fuente">Dirección de Presupuestos, informes financieros</span></summary>
+        <p>Sale del informe financiero de la Dirección de Presupuestos que acompaña al proyecto, con sus cifras exactas. Si el proyecto es una moción parlamentaria, que no trae informe financiero, lo explicamos. Si el informe no está disponible, lo decimos.</p>
+      </details>
+    <details class="origen" name="origen">
+        <summary><h3 class="origen-num">Posiciones y debate público</h3><span class="origen-fuente">Lista fija de 11 medios</span></summary>
+        <p>Leemos a diario las notas de una lista fija de once medios nacionales: La Tercera, Emol, Diario Financiero, T13, BioBioChile, CIPER, The Clinic, Ex-Ante, El Ciudadano, La Nación e Interferencia. Solo registramos lo que una organización declaró en público, con su fecha y el enlace a la nota.</p>
+      </details>
+  </div>
+  <div class="confirmaciones">
     <h3>Cómo cruzamos y confirmamos los datos</h3>
     <ol class="pasos">
       <li>Cruzamos el registro de urgencias del Senado con los proyectos ingresados en la Cámara. Quitamos las urgencias repetidas y distinguimos una renovación de un cambio de tipo de urgencia.</li>
@@ -151,68 +184,64 @@
     </ol>
     <p class="nota">¿Encontró un error? Escríbanos a <b data-correo></b> indicando el boletín: las correcciones se publican con fecha. Todos los datos se pueden <a href="data/urgencias.json">descargar</a> bajo licencia CC BY-SA 4.0. <a href="como-leer.html">Cómo leer estos datos</a>.</p>
   </div>
-</section>
-
-<section class="envoltura seccion" id="usos" aria-labelledby="h-usos">
-  <p class="eyebrow">Para su trabajo</p>
-  <h2 class="titulo-seccion" id="h-usos">Una herramienta diaria para quien trabaja con el Congreso</h2>
-  <p class="bajada-seccion">Urgencias Kast es gratuito y sus datos son abiertos. Así lo usan las organizaciones que siguen la tramitación de un proyecto.</p>
-  <div class="usos">
-    <div class="vidrio uso"><h3>Equipos parlamentarios y asesores</h3><p>Preparar la semana: qué comisión verá cada proyecto, qué plazo vence y qué dice el proyecto en un minuto, con la fuente de cada dato para citarla en un informe.</p><a href="agenda.html">Ver la agenda</a></div>
-    <div class="vidrio uso"><h3>Partidos y centros de estudio</h3><p>Seguir las prioridades del gobierno: qué proyectos apura, cuántas veces renovó cada urgencia y qué posiciones públicas tomaron las organizaciones de cada sector.</p><a href="#urgencias">Ver las urgencias</a></div>
-    <div class="vidrio uso"><h3>Empresas y gremios</h3><p>Anticipar cuándo se discute un proyecto que toca a su sector, leer qué cambia en la ley vigente y sumar la posición pública de su organización al registro de la ficha.</p><a href="asesoria.html#posiciones">Enviar una posición</a></div>
-    <div class="vidrio uso"><h3>Sindicatos y organizaciones sociales</h3><p>Saber dónde y cuándo se discute lo que afecta a sus representados, para pedir audiencia en la comisión a tiempo y llevar la posición de su organización.</p><a href="agenda.html">Ver qué se discute</a></div>
-    <div class="vidrio uso"><h3>Periodistas e investigadores</h3><p>Descargar el historial de cada urgencia, sus renovaciones y sus plazos, con la fuente oficial de cada dato, actualizado cada tres horas y bajo licencia CC BY-SA 4.0.</p><a href="como-leer.html">Cómo leer los datos</a></div>
   </div>
 </section>
+</div>
 
-<section class="envoltura seccion" aria-labelledby="h-analisis">
+<section class="envoltura seccion" id="prueba-publica" aria-labelledby="h-analisis">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Prueba pública</p>
-  <h2 class="titulo-seccion" id="h-analisis">Análisis de fondo, con el hecho que los refutaría</h2>
+  <h2 id="h-analisis">Análisis de fondo, con el hecho que los refutaría</h2>
   <p class="bajada-seccion">Cada dos semanas, Lo Común toma afirmaciones del debate público, declara qué hecho las refutaría y busca ese hecho.</p>
-  <article class="tarjeta destacado-analisis"><div class="lado"><p class="num-bloque">Análisis</p><h3><a href="https://locomun.cl/analisis/zoopolitica-aplicada-y-la-politica-en-chile.html" rel="noopener">Zoopolítica Aplicada y los límites de la organización política en Chile</a></h3><p class="nota" style="color:var(--tinta-suave)">Juan Carlos Oróstica López · 8 de diciembre de 2026 · Lectura de 23 minutos · en locomun.cl</p></div><div class="lado"><p>Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.</p><a class="boton boton-indigo" href="https://locomun.cl/analisis/zoopolitica-aplicada-y-la-politica-en-chile.html" rel="noopener">Leer el análisis</a></div></article><p class="nota" style="margin-top:14px">Entregas anteriores: <a href="https://locomun.cl/analisis/prueba-publica-7.html" rel="noopener">N.° 7, Del relato al hemiciclo: auditoría final sobre el cruce…</a> · <a href="https://locomun.cl/analisis/prueba-publica-6.html" rel="noopener">N.° 6, ¿Obstrucción política o cuello de botella legislativo? Auditoría de…</a> · <a href="https://locomun.cl/analisis/prueba-publica-5-2.html" rel="noopener">N.° 5, La frontera agotada. Una prueba pública al gobierno: gabinete, Chile…</a> · <a href="analisis.html">Ver la serie</a></p>
+  </div>
+  <article class="tarjeta destacado-analisis"><div class="lado"><p class="num-bloque">Análisis</p><h3><a href="https://locomun.cl/analisis/zoopolitica-aplicada-y-la-politica-en-chile.html" rel="noopener">Zoopolítica Aplicada y los límites de la organización política en Chile</a></h3><p class="nota">Juan Carlos Oróstica López · 8 de diciembre de 2026 · Lectura de 23 minutos · en locomun.cl</p></div><div class="lado"><p>Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.</p><a class="boton" href="https://locomun.cl/analisis/zoopolitica-aplicada-y-la-politica-en-chile.html" rel="noopener">Leer el análisis</a></div></article><p class="nota">Entregas anteriores: <a href="https://locomun.cl/analisis/prueba-publica-7.html" rel="noopener">N.° 7, Del relato al hemiciclo: auditoría final sobre el cruce…</a> · <a href="https://locomun.cl/analisis/prueba-publica-6.html" rel="noopener">N.° 6, ¿Obstrucción política o cuello de botella legislativo? Auditoría de…</a> · <a href="https://locomun.cl/analisis/prueba-publica-5-2.html" rel="noopener">N.° 5, La frontera agotada. Una prueba pública al gobierno: gabinete, Chile…</a> · <a href="analisis.html">Ver la serie</a></p>
 </section>
 
 <section class="envoltura seccion" id="locomun" aria-labelledby="h-locomun">
+  <div class="cabeza-seccion">
   <p class="eyebrow">Monitor económico de Lo Común</p>
-  <h2 class="titulo-seccion" id="h-locomun">Cuánto está en juego, y para quién</h2>
+  <h2 id="h-locomun">Cuánto está en juego, y para quién</h2>
   <p class="bajada-seccion">Estudios de mercado y de empleo sobre materias que discute el Congreso, elaborados por Lo Común con datos públicos y sin encargo de terceros. Sirven a equipos parlamentarios, gremios, empresas y organizaciones que necesitan dimensionar un proyecto.</p>
-  <div class="estudios"><p class="vacio">Cargando…</p></div>
-  <p class="nota" style="margin-top:16px">Más producción pública en <a href="https://locomun.cl" rel="noopener">locomun.cl</a>.</p>
+  </div>
+  <div class="estudios"><p class="vacio">Cargando los estudios…</p></div>
+  <p class="nota">Más producción pública en <a href="https://locomun.cl" rel="noopener">locomun.cl</a>.</p>
 </section>
 
-<section class="envoltura seccion">
-  <div class="vidrio banda">
+<section class="envoltura seccion" aria-label="Organizaciones y aportes">
+  <div class="dos-bandas">
+    <div class="banda">
+      <div><p class="eyebrow">Para organizaciones</p><h2>¿Su organización se pronunció sobre un proyecto?</h2>
+      <p>Gremios, empresas, sindicatos y organizaciones sociales pueden enviarnos el enlace a su declaración pública. La revisamos y la sumamos al registro de posiciones del proyecto, con las mismas reglas para todos.</p></div>
+      <div class="acciones"><a class="boton boton-vidrio" href="asesoria.html#posiciones">Enviar una posición</a></div>
+    </div>
+    <div class="banda">
+      <div><p class="eyebrow">Aportes</p><h2>Gratuito, independiente y sostenido por quienes lo usan</h2>
+      <p>Urgencias Kast no recibe financiamiento de actores políticos. Con aportes voluntarios sumaremos las urgencias simples, las indicaciones del Ejecutivo y avisos por correo.</p></div>
+      <div class="acciones"><a class="boton boton-vidrio" href="https://mpago.la/2s9FksH" target="_blank" rel="noopener">Invítanos a un café · $5.000</a><a class="boton boton-vidrio" href="aportar.html">Ver cómo aportar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cierre-asesoria cabeza cabeza-con-ilu" aria-label="Asesoría de Lo Común">
+  <div class="envoltura">
+  <div class="banda">
     <div>
       <p class="eyebrow">Asesoría de Lo Común · para parlamentarios, bancadas y partidos</p>
       <h2>Del dato a la posición, y de la posición a la noticia</h2>
       <p>Urgencias Kast muestra qué dice cada proyecto. La asesoría de Lo Común entrega lo que se necesita para conducir su discusión: las posturas que de verdad existen, el costo político de cada una, el potencial mediático del tema y las palabras para ganar el debate. Lo hacemos con herramientas de las ciencias sociales modernas y posmodernas, y cada recomendación lleva su fundamento.</p>
     </div>
-    <div class="acciones"><a class="boton" href="asesoria.html#solicitar">Solicitar una asesoría</a><a class="boton boton-vidrio" href="asesoria.html">Cómo trabajamos</a></div>
+    <div class="acciones"><a class="boton" href="asesoria.html#solicitar">Solicitar una asesoría</a><a class="boton boton-vidrio" href="asesoria.html">Ver cómo trabajamos</a></div>
   </div>
-</section>
-
-<section class="envoltura seccion" style="padding-bottom:64px">
-  <div class="dos-bandas">
-    <div class="vidrio banda">
-      <div><p class="eyebrow">Para organizaciones</p><h2>¿Su organización se pronunció sobre un proyecto?</h2>
-      <p>Gremios, empresas, sindicatos y organizaciones sociales pueden enviarnos el enlace a su declaración pública. La revisamos y la sumamos al registro de posiciones del proyecto, con las mismas reglas para todos.</p></div>
-      <div class="acciones"><a class="boton boton-vidrio" href="asesoria.html#posiciones">Enviar una posición</a></div>
-    </div>
-    <div class="vidrio banda">
-      <div><p class="eyebrow">Aportes</p><h2>Gratuito, independiente y sostenido por quienes lo usan</h2>
-      <p>Urgencias Kast no recibe financiamiento de actores políticos. Con aportes voluntarios sumaremos las urgencias simples, las indicaciones del Ejecutivo y avisos por correo.</p></div>
-      <div class="acciones"><a class="boton boton-vidrio" href="https://mpago.la/2s9FksH" target="_blank" rel="noopener">Invítanos a un café · $5.000</a><a class="boton boton-vidrio" href="aportar.html">Cómo aportar</a></div>
-    </div>
   </div>
+  <div class="ilu ilu-congreso" aria-hidden="true"></div>
 </section>
 </main>
 <footer class="pie">
   <div class="envoltura">
-    <div class="firma-pie"><svg viewBox="0 0 48 48" aria-hidden="true"><polyline points="5,41 15,35 23,19 33,25 43,6" fill="none" stroke="#f6f0e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="41" r="3.6" fill="#f6f0e2"/><circle cx="15" cy="35" r="3.6" fill="#f6f0e2"/><circle cx="23" cy="19" r="3.6" fill="#f6f0e2"/><circle cx="33" cy="25" r="3.6" fill="#f6f0e2"/><circle cx="43" cy="6" r="4.6" fill="#f2b42a"/></svg><div><p><b style="color:var(--t-base)">Urgencias Kast</b> es una producción pública de Lo Común: Laboratorio de Relato y Producción Narrativa.</p><p>No recibe financiamiento de actores políticos. Se sostiene con aportes voluntarios.</p><p>Contenido bajo licencia <a style="display:inline" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p></div></div>
+    <div class="firma-pie"><svg viewBox="0 0 48 48" aria-hidden="true"><polyline points="5,41 15,35 23,19 33,25 43,6" fill="none" stroke="#f6f0e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="41" r="3.6" fill="#f6f0e2"/><circle cx="15" cy="35" r="3.6" fill="#f6f0e2"/><circle cx="23" cy="19" r="3.6" fill="#f6f0e2"/><circle cx="33" cy="25" r="3.6" fill="#f6f0e2"/><circle cx="43" cy="6" r="4.6" fill="#f2b42a"/></svg><div><p><b>Urgencias Kast</b> es una producción pública de Lo Común: Laboratorio de Relato y Producción Narrativa.</p><p>No recibe financiamiento de actores políticos. Se sostiene con aportes voluntarios.</p><p>Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p></div></div>
     <nav aria-label="El sitio"><strong>El sitio</strong><a href="agenda.html">Agenda de dos semanas</a><a href="./#urgencias">Proyectos con urgencia</a><a href="como-leer.html">Cómo leer Urgencias Kast</a><a href="glosario.html">Glosario</a></nav>
     <nav aria-label="Lo Común"><strong>Lo Común</strong><a href="asesoria.html">Asesoría</a><a href="analisis.html">Prueba pública</a><a href="aportar.html">Aportar</a><a href="https://mpago.la/2s9FksH" target="_blank" rel="noopener">Invítanos a un café</a><a href="https://locomun.cl" rel="noopener">Sitio de Lo Común</a></nav>
-    <div><strong>Datos y contacto</strong><a href="data/urgencias.json">Urgencias (JSON)</a><a href="data/agenda.json">Agenda (JSON)</a><a href="privacidad.html">Privacidad y datos personales</a><p style="margin-top:8px">Correcciones y contacto: <b data-correo style="color:var(--crema)"></b></p></div>
+    <div><strong>Datos y contacto</strong><a href="data/urgencias.json">Urgencias (JSON)</a><a href="data/agenda.json">Agenda (JSON)</a><a href="privacidad.html">Privacidad y datos personales</a><p>Correcciones y contacto: <b data-correo></b></p></div>
   </div>
 </footer>
 </body>

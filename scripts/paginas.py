@@ -116,6 +116,7 @@ def layout(cuerpo, *, base, titulo, descripcion, pagina, nav='', ruta_url='', og
 <meta name="twitter:image" content="{SITIO}/assets/compartir.png">
 <meta name="robots" content="index, follow, max-image-preview:large">
 {extra_head}<meta name="theme-color" content="#e4def7">
+<script>document.documentElement.classList.add('con-js')</script>
 <link rel="icon" href="{base}favicon.ico" sizes="48x48">
 <link rel="icon" href="{base}assets/simbolo.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="96x96" href="{base}assets/icono-96.png">
@@ -134,8 +135,9 @@ def layout(cuerpo, *, base, titulo, descripcion, pagina, nav='', ruta_url='', og
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera">
   <div class="envoltura">
-    <div class="marca"><a class="marca-logo" href="{base or './'}" aria-label="Urgencias Kast, inicio">{SIMBOLO}</a><span class="marca-textos"><a class="marca-nombre" href="{base or './'}">Urgencias Kast</a><a class="marca-firma" href="{LOCOMUN}" target="_blank" rel="noopener" title="Ir a locomun.cl (se abre en otra pestaña)">Una producción de Lo Común · Laboratorio Político y Estratégico</a></span></div>
-    <nav class="menu" aria-label="Principal">{menu}</nav>
+    <div class="marca"><a class="marca-logo" href="{base or './'}" aria-label="Urgencias Kast, inicio">{SIMBOLO}</a><span class="marca-textos"><a class="marca-nombre" href="{base or './'}">Urgencias Kast</a><a class="marca-firma" href="{LOCOMUN}" target="_blank" rel="noopener" title="Ir a locomun.cl (se abre en otra pestaña)">Una producción de Lo Común<span class="firma-larga"> · Laboratorio Político y Estratégico</span></a></span></div>
+    <button type="button" class="abre-menu" aria-expanded="false" aria-controls="menu" data-abre>Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">{menu}</nav>
   </div>
 </header>
 <main id="contenido">
@@ -143,10 +145,10 @@ def layout(cuerpo, *, base, titulo, descripcion, pagina, nav='', ruta_url='', og
 </main>
 <footer class="pie">
   <div class="envoltura">
-    <div class="firma-pie">{SIMBOLO}<div><p><b style="color:var(--t-base)">Urgencias Kast</b> es una producción pública de Lo Común: Laboratorio de Relato y Producción Narrativa.</p><p>No recibe financiamiento de actores políticos. Se sostiene con aportes voluntarios.</p><p>Contenido bajo licencia <a style="display:inline" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p></div></div>
+    <div class="firma-pie">{SIMBOLO}<div><p><b>Urgencias Kast</b> es una producción pública de Lo Común: Laboratorio de Relato y Producción Narrativa.</p><p>No recibe financiamiento de actores políticos. Se sostiene con aportes voluntarios.</p><p>Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p></div></div>
     <nav aria-label="El sitio"><strong>El sitio</strong><a href="{base}agenda.html">Agenda de dos semanas</a><a href="{base or './'}#urgencias">Proyectos con urgencia</a><a href="{base}como-leer.html">Cómo leer Urgencias Kast</a><a href="{base}glosario.html">Glosario</a></nav>
     <nav aria-label="Lo Común"><strong>Lo Común</strong><a href="{base}asesoria.html">Asesoría</a><a href="{base}analisis.html">Prueba pública</a><a href="{base}aportar.html">Aportar</a><a href="{APORTE}" target="_blank" rel="noopener">Invítanos a un café</a><a href="{LOCOMUN}" rel="noopener">Sitio de Lo Común</a></nav>
-    <div><strong>Datos y contacto</strong><a href="{base}data/urgencias.json">Urgencias (JSON)</a><a href="{base}data/agenda.json">Agenda (JSON)</a><a href="{base}privacidad.html">Privacidad y datos personales</a><p style="margin-top:8px">Correcciones y contacto: <b data-correo style="color:var(--crema)"></b></p></div>
+    <div><strong>Datos y contacto</strong><a href="{base}data/urgencias.json">Urgencias (JSON)</a><a href="{base}data/agenda.json">Agenda (JSON)</a><a href="{base}privacidad.html">Privacidad y datos personales</a><p>Correcciones y contacto: <b data-correo></b></p></div>
   </div>
 </footer>
 </body>
@@ -395,8 +397,8 @@ def relacionados(b, urg, ag, idx, F, pub):
     fechas = [f'Ficha publicada el {fecha_larga(pub)}.' if pub else '',
               f'Fuentes consultadas el {fecha_larga((F or {}).get("consultado"))}.' if (F or {}).get('consultado') else '',
               f'Datos oficiales de urgencias y tramitación actualizados el {fecha_larga(urg.get("actualizado"))}.' if urg.get('actualizado') else '']
-    return ('<div class="envoltura seccion"><section class="tarjeta" aria-labelledby="h-rel"><div class="tarjeta-cuerpo">'
-            + (f'<h2 id="h-rel">{titulo}</h2><ul>{lista}</ul>' if lista else '')
+    return ('<div class="envoltura ficha-pie"><section aria-labelledby="h-rel"><div>'
+            + (f'<h2 id="h-rel">{titulo}</h2><ul class="relacionados">{lista}</ul>' if lista else '')
             + '<p class="nota">' + ' '.join(x for x in fechas if x) + f' Las correcciones se publican con fecha: escriba a <b>{CORREO}</b> indicando el boletín. '
             '<a href="../agenda.html">Ver la agenda de dos semanas</a>.</p></div></section></div>')
 
@@ -570,8 +572,8 @@ def tarjeta_entrega(a, nivel=3):
     rotulo = ' · '.join(x for x in [esc(a.get('serie') or ''), f'N.° {esc(a["numero"])}' if a.get('numero') else ''] if x) or 'Análisis'
     return (f'<article class="tarjeta destacado-analisis"><div class="lado"><p class="num-bloque">{rotulo}</p>'
             f'<h{nivel}><a href="{enlace_entrega(a)}"{rel}>{esc(a["titulo"])}</a></h{nivel}>'
-            f'<p class="nota" style="color:var(--tinta-suave)">{esc(meta)}</p></div>'
-            f'<div class="lado"><p>{esc(a["resumen"])}</p><a class="boton boton-indigo" href="{enlace_entrega(a)}"{rel}>Leer el análisis</a></div></article>')
+            f'<p class="nota">{esc(meta)}</p></div>'
+            f'<div class="lado"><p>{esc(a["resumen"])}</p><a class="boton" href="{enlace_entrega(a)}"{rel}>Leer el análisis</a></div></article>')
 
 
 def destacado(entregas):
@@ -583,7 +585,7 @@ def destacado(entregas):
         for a in entregas[1:4]:
             rel = '' if a.get('ruta') else ' rel="noopener"'
             enlaces.append(f'<a href="{enlace_entrega(a)}"{rel}>N.° {esc(a["numero"])}, {esc(recortar(a["titulo"], 70))}</a>')
-        anteriores = ('<p class="nota" style="margin-top:14px">Entregas anteriores: ' + ' · '.join(enlaces)
+        anteriores = ('<p class="nota">Entregas anteriores: ' + ' · '.join(enlaces)
                       + ' · <a href="{{BASE}}analisis.html">Ver la serie</a></p>')
     return tarjeta_entrega(entregas[0]) + anteriores
 
