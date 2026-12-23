@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:21-03:00",
+ "actualizado": "2026-12-22T22:25-03:00",
  "desde": "2026-12-22",
  "hasta": "2027-01-04",
  "fuentes": {
@@ -18,7 +18,7 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-22T16:20",
+   "consultado": "2026-12-22T22:25",
    "sesiones": 8,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
@@ -36,8 +36,8 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-22T16:21",
-   "grupos": 8
+   "consultado": "2026-12-22T22:25",
+   "grupos": 9
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -71,8 +71,8 @@
   },
   {
    "fecha": "2026-12-22",
-   "hora": "16:30",
-   "horario": "16:30 a 17:30",
+   "hora": "16:32",
+   "horario": "16:32 a 17:41",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "lugar": "",
@@ -85,13 +85,13 @@
    "clase": "Especial",
    "tabla": "por_confirmar",
    "id_camara": "4871",
-   "celebrada": false,
+   "celebrada": true,
    "actividad": "Sala"
   },
   {
    "fecha": "2026-12-22",
    "hora": "19:00",
-   "horario": "19:00 a 21:00",
+   "horario": "19:00 a 21:32",
    "camara": "Cámara de Diputados",
    "organo": "Sala de la Cámara",
    "lugar": "",
@@ -104,7 +104,7 @@
    "clase": "Especial",
    "tabla": "por_confirmar",
    "id_camara": "4870",
-   "celebrada": false,
+   "celebrada": true,
    "actividad": "Sala"
   },
   {
