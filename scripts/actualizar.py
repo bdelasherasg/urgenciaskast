@@ -377,9 +377,10 @@ def principal():
     conservados = 0
     try:
         with open(SALIDA, encoding='utf-8') as f:
-            anteriores = json.load(f).get('proyectos', [])
+            previo = json.load(f)
     except (OSError, ValueError):
-        anteriores = []
+        previo = {}
+    anteriores = previo.get('proyectos', [])
     nuevos = {p['boletin'] for p in proyectos}
     for p in anteriores:
         if p.get('boletin') in sin_respuesta and p['boletin'] not in nuevos:
@@ -395,8 +396,11 @@ def principal():
         sys.exit(1)
 
     proyectos.sort(key=orden)
+    ahora = ahora_chile().isoformat(timespec='minutes')
     salida = {
-        'actualizado': ahora_chile().isoformat(timespec='minutes'),
+        'actualizado': ahora,
+        # Última vez que el Senado respondió por todos los proyectos: si se atrasa, las páginas muestran un aviso.
+        'senado_al': previo.get('senado_al') if conservados else ahora,
         'muestra': False,
         'inicio_gobierno': INICIO.isoformat(),
         'niveles': NIVELES,

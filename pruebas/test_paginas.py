@@ -102,5 +102,14 @@ class CandidatosDeErrata(unittest.TestCase):
         self.assertIn('podría corresponder al proyecto <a', html)
 
 
+
+class AvisoSenado(unittest.TestCase):
+    def test_solo_aparece_si_la_lectura_esta_atrasada(self):
+        al_dia = {'senado_al': paginas.hoy_chile().isoformat() + 'T05:35-03:00'}
+        self.assertEqual(paginas.aviso_senado(al_dia), '')
+        self.assertEqual(paginas.aviso_senado({}), '')
+        self.assertIn('30 de noviembre de 2026', paginas.aviso_senado({'senado_al': '2026-11-30T05:35-03:00'}))
+
+
 if __name__ == '__main__':
     unittest.main()

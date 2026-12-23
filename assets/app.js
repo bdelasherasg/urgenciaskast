@@ -194,7 +194,8 @@
     var citas = A ? (A.sesiones || []).filter(function (s) { return s.estado !== 'sin efecto' && s.fecha >= isoDe(hoy()) && s.fecha <= limite; }) : [];
 
     if (U.actualizado) {
-      var d = new Date(U.actualizado);
+      var d = new Date(U.actualizado), al = U.senado_al && new Date(U.senado_al);
+      if (al && new Date() - al > 2 * DIA) d = al;  // el Senado no responde: vale la última lectura completa (ver aviso_senado en paginas.py)
       $('#actualizado').innerHTML = '<span class="vivo" aria-hidden="true"></span>Datos oficiales actualizados el ' + d.getDate() + ' de ' + MESES_L[d.getMonth()] + ' a las ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
     }
     var cifras = [

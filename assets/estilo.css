@@ -186,6 +186,7 @@ main:focus { outline: none; }
 .aviso { margin: 0; font-size: 16px; }
 .aviso-congreso { border-radius: var(--r-medio); padding: var(--e-4) 20px; background: var(--rojo-bruma); color: var(--tinta); }
 .aviso-piloto, .aviso-congreso { max-width: 900px; margin-top: var(--e-5); font-size: 16px; line-height: 1.55; }
+.aviso-senado { margin-bottom: var(--e-5); }
 .aviso-piloto p, .aviso-congreso p { margin: 0 0 6px; }
 .aviso-piloto p:last-child, .aviso-congreso p:last-child { margin: 0; }
 .aviso-piloto .eyebrow { color: var(--dorado-tinta); font-weight: 700; }
