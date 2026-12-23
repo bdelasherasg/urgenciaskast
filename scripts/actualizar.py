@@ -183,6 +183,7 @@ def detalle(boletin):
         return None
     proy = raiz.find('.//proyecto')
     if proy is None:
+        fallidos.add(boletin)   # una respuesta sin proyecto no confirma nada
         return None
     d = proy.find('descripcion')
     iniciativa = txt(d, 'iniciativa')
@@ -354,7 +355,14 @@ def recalcular():
 
 
 def principal():
-    lista = candidatos()
+    try:
+        with open(SALIDA, encoding='utf-8') as f:
+            anteriores = json.load(f).get('proyectos', [])
+    except (OSError, ValueError):
+        anteriores = []
+    # Los ya publicados se consultan siempre: las mociones solo llegan por la lista del Senado y, si este no responde,
+    # no estarían entre los candidatos y desaparecerían del sitio.
+    lista = sorted(set(candidatos()) | {p['boletin'] for p in anteriores})
     print(f'Boletines candidatos: {len(lista)}', flush=True)
     detalles = en_paralelo(detalle, lista, etiqueta='detalle de proyectos')
     proyectos = []
@@ -375,11 +383,6 @@ def principal():
     # respondió a tiempo): se conservan con sus datos anteriores, en vez de desaparecer del sitio.
     sin_respuesta = {b for b in lista if b not in detalles} | fallidos
     conservados = 0
-    try:
-        with open(SALIDA, encoding='utf-8') as f:
-            anteriores = json.load(f).get('proyectos', [])
-    except (OSError, ValueError):
-        anteriores = []
     nuevos = {p['boletin'] for p in proyectos}
     for p in anteriores:
         if p.get('boletin') in sin_respuesta and p['boletin'] not in nuevos:

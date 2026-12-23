@@ -69,8 +69,10 @@
     var c = 'chip ' + (claro ? 'chip-claro ' : '') + (tipo === 'Discusión inmediata' ? 'chip-di' : (tipo === 'Suma' ? 'chip-suma' : 'chip-simple'));
     return '<span class="' + c + '"><span class="punto"></span>' + (conTermino ? t(claveTipo(tipo), tipo) : esc(tipo)) + '</span>';
   }
+  function sinConfirmar(p) { return p && p.sin_confirmar_desde ? 'Sin confirmar desde el ' + fLarga(p.sin_confirmar_desde).replace(/ de \d{4}$/, '') : ''; }
   function estadoUrg(p) {
     var v = (p && p.urgencia_vigente) || {};
+    if (sinConfirmar(p)) return { txt: sinConfirmar(p), corto: sinConfirmar(p) };
     var n = dias(v.vence);
     if (v.estado === 'vigente' && n !== null && n >= 0) {
       if (n === 0) return { txt: 'Vence hoy', corto: 'Vence hoy', pronto: true };
@@ -622,7 +624,7 @@
     }
     var meta = '<div class="meta">' + (s.camara ? '<span class="chip' + (probable ? '' : ' chip-claro') + '">' + esc(camaraCorta(s.camara)) + '</span>' : '') +
       (s.estado === 'sin efecto' ? '<span class="chip chip-claro">Sin efecto</span>' : '') +
-      (s.asistida ? '<span class="chip chip-claro" title="La Cámara no entrega sus citaciones al sistema automático. El equipo de Lo Común las copió desde camara.cl. Confirme la fecha en camara.cl.">Cargada por el equipo</span>' : '') +
+      (s.asistida ? '<span class="chip chip-claro" title="Citación leída en camara.cl. Confirme la fecha en camara.cl.">Leída en camara.cl</span>' : '') +
       (probable ? '<span class="chip">' + t('probable', 'Probable') + '</span>' : '') + '</div>';
     return '<article class="sesion' + (s.estado === 'sin efecto' ? ' sin-efecto' : '') + (probable ? ' probable' : '') + '">' +
       '<span class="hora">' + esc(s.hora || (probable ? 'Plazo' : '')) + '</span>' +
@@ -651,7 +653,7 @@
       if (k === 'senado' || k === 'camara') {
         var nombre = k === 'senado' ? 'Comisiones del Senado' : 'Comisiones de la Cámara';
         txt = nombre + ': ' + (f.estado === 'ok' ? plural(f.citaciones || 0, 'citación', 'citaciones') + ', consultadas el ' + esc(fCorta(f.consultado))
-          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + ' por el equipo desde camara.cl el ' + esc(fCorta(f.consultado)) + ' (el sitio de la Cámara no entrega los datos al sistema; confirme en camara.cl)'
+          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + ' desde camara.cl el ' + esc(fCorta(f.consultado)) + ' (confirme en camara.cl)'
           : (f.conservadas ? 'sin actualizar; se muestran las últimas citaciones obtenidas' : 'citaciones no disponibles por ahora; se muestran los plazos de urgencia'));
       } else if (k === 'sala_senado' || k === 'sala_camara') {
         var sala = k === 'sala_senado' ? 'Sala del Senado' : 'Sala de la Cámara';
@@ -975,6 +977,7 @@
       }).reverse();
       var estadoTxt = '';
       if (esPres && pe) { var np = dias(pe.plazo); estadoTxt = '<b>' + (np === 0 ? 'Vence hoy' : (np === 1 ? 'Vence mañana' : 'Vence en ' + np + ' días')) + ': el ' + esc(fLarga(pe.plazo)) + '.</b> ' + esc(pe.plazo_fuente ? 'Fuente: ' + pe.plazo_fuente : ''); }
+      else if (sinConfirmar(p)) estadoTxt = '<b>' + esc(sinConfirmar(p)) + '.</b> El Senado no ha respondido nuestras consultas desde esa fecha. Se muestran los últimos datos obtenidos; la urgencia y la etapa pueden haber cambiado.';
       else if (v.estado === 'vigente' && dias(v.vence) >= 0) estadoTxt = '<b>' + esc(e.txt) + '.</b> La ' + esc((v.tipo || '').toLowerCase()) + ' corre en ' + (v.camara === 'Senado' ? 'el Senado' : 'la Cámara') + ' desde el ' + esc(fLarga(v.desde)) + (v.mixta ? ', con el ' + t('mixta_plazo', 'plazo de comisión mixta') : '') + '.';
       else if (v.estado === 'en_espera') estadoTxt = '<b>' + t('en_espera', 'Urgencia en espera') + '.</b> El proyecto pasó a ' + (p.camara_actual === 'Senado' ? 'el Senado' : 'la Cámara') + ' después de la última urgencia, del ' + esc(fLarga(v.desde)) + '. El plazo se cuenta desde que esa cámara da cuenta de una urgencia; la ficha se actualizará cuando ocurra.';
       else if (v.estado === 'finalizado') estadoTxt = '<b>El Congreso terminó de votar este proyecto.</b> Está en el ' + t('finalizacion') + ', por lo que la urgencia ya no fija plazos.';
@@ -1181,7 +1184,7 @@
   }
 
   /* ---------- resultados de comisiones ---------- */
-  // Cámara: los carga el equipo desde la página de resultados de camara.cl (data/resultados_camara.json).
+  // Cámara: salen de la página de resultados de camara.cl (data/resultados_camara.json), con scripts/camara_scraper.py o el panel.
   // Senado: se leen solos desde las últimas sesiones de comisiones de tramitacion.senado.cl (data/resultados_senado.json).
   var RESULTADOS = [];
   function resultadosCamara(boletin) {
@@ -1196,7 +1199,7 @@
         }).join('') + '</tbody></table></div>';
     }
     return tabla(propios.filter(function (x) { return x.camara !== 'Senado'; }), 'Qué pasó en las comisiones de la Cámara',
-        'Resultado de cada sesión en que se trató este proyecto, según lo informa la Cámara de Diputadas y Diputados. Lo copia el equipo de Lo Común desde camara.cl.') +
+        'Resultado de cada sesión en que se trató este proyecto, según lo informa la Cámara de Diputadas y Diputados en camara.cl.') +
       tabla(propios.filter(function (x) { return x.camara === 'Senado'; }), 'Qué pasó en las comisiones del Senado',
         'Lo tratado y lo acordado en cada sesión en que se vio este proyecto, tal como lo publica el Senado en su registro de sesiones de comisiones.');
   }

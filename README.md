@@ -58,6 +58,20 @@ correo en su almacenamiento privado de Cloudflare; el sitio no guarda datos pers
 
 Contenido y datos: Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
 
+## Citaciones y resultados de la Cámara: lectura con navegador
+
+`scripts/camara_scraper.py` lee cuatro páginas públicas de camara.cl con un navegador y actualiza `data/citaciones_camara.json` y `data/resultados_camara.json`. Los días leídos se reemplazan completos y los demás se conservan (21 y 150 días). Si una lectura viene vacía o rara, conserva el archivo anterior y termina con error. Scrapling se instala fuera del repositorio:
+
+```bash
+python3 -m venv ~/venvs/scrapling && ~/venvs/scrapling/bin/pip install "scrapling[ai]==0.5.4"
+```
+
+```bash
+SCRAPLING_EXECUTABLE_PATH=/opt/pw-browsers/chromium ~/venvs/scrapling/bin/python scripts/camara_scraper.py
+```
+
+La carga manual en el panel, descrita a continuación, queda como respaldo.
+
 ## Citaciones de la Cámara: carga semanal en el panel
 
 El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas automáticas desde GitHub Actions. Mientras eso ocurra, `scripts/agenda.py` usa el archivo `data/citaciones_camara.json`, que escribe el panel de revisión (sección «Citaciones Cámara») cuando una persona pega allí la página semanal de citaciones de camara.cl. Formato:
@@ -68,6 +82,6 @@ El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas auto
                "boletines": ["18788-07"], "materias": ["..."]}]}
 ```
 
-Reglas: el archivo solo se usa si `leido` tiene menos de 8 días y la lectura directa de la Cámara falló. Cada citación necesita fecha ISO dentro de las próximas dos semanas y boletines con formato válido. Las sesiones se marcan "Cargada por el equipo" y el chip de la agenda pide confirmar en camara.cl. Si la lectura directa vuelve a funcionar, el archivo se ignora.
+Reglas: el archivo solo se usa si `leido` tiene menos de 21 días y la lectura directa de la Cámara falló. Cada citación necesita fecha ISO dentro de las próximas dos semanas y boletines con formato válido. Las sesiones se marcan "Leída en camara.cl" y el chip de la agenda pide confirmar en camara.cl. Si la lectura directa vuelve a funcionar, el archivo se ignora.
 
 Las fechas («hoy», la ventana de dos semanas, lo que ya pasó) se calculan con la hora de Chile y no con la del servidor de GitHub, que trabaja en UTC. Pruebas: `python3 -m unittest discover -s pruebas`.
