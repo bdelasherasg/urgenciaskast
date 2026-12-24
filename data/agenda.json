@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-23T22:30-03:00",
- "desde": "2026-12-23",
- "hasta": "2027-01-05",
+ "actualizado": "2026-12-24T07:25-03:00",
+ "desde": "2026-12-24",
+ "hasta": "2027-01-06",
  "fuentes": {
   "senado": {
    "estado": "sin_actualizar",
@@ -17,9 +17,9 @@
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52"
   },
   "sala_camara": {
-   "estado": "ok",
-   "consultado": "2026-12-23T22:29",
-   "sesiones": 7,
+   "estado": "sin_actualizar",
+   "detalle": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374: HTTP Error 403: Forbidden",
+   "conservadas": 6,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -35,9 +35,8 @@
    "sin_tabla": 1
   },
   "votaciones_camara": {
-   "estado": "ok",
-   "consultado": "2026-12-23T22:30",
-   "grupos": 10
+   "estado": "sin_actualizar",
+   "detalle": "Sin votaciones reconocibles; se conserva el archivo anterior."
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
@@ -50,77 +49,6 @@
   }
  },
  "sesiones": [
-  {
-   "fecha": "2026-12-23",
-   "hora": "10:02",
-   "horario": "10:02 a 12:37",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [
-    "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
-    "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
-    "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-    "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01."
-   ],
-   "boletines": [
-    "18594-25",
-    "18656-01"
-   ],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 111,
-   "clase": "Ordinaria",
-   "tabla": "cargada",
-   "id_camara": "4869",
-   "celebrada": true,
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
-     "boletines": [],
-     "detalle": ":00 a 12:30 · Incidentes)"
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del Día",
-     "texto": "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
-     "boletines": [],
-     "detalle": "Artículo 10 de la ley N°21.455, Ley Marco de Cambio Climático · 30 minutos"
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-     "boletines": [
-      "18594-25"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · SIMPLE (15.01.2027) · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2027-01-15"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del Día",
-     "texto": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01.",
-     "boletines": [
-      "18656-01"
-     ],
-     "detalle": "Moción · 1er. Trámite constitucional · LOC · SIMPLE (23.12.2026) · Informante: Sra. Nuyado (Agricultura) · En tabla: 30.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-23"
-     }
-    }
-   ],
-   "tabla_leida": "2026-12-23T15:07",
-   "asistida": true,
-   "actividad": "Discusión"
-  },
   {
    "fecha": "2027-01-04",
    "hora": "17:00",
@@ -142,25 +70,6 @@
   }
  ],
  "pasadas": [
-  {
-   "fecha": "2026-12-16",
-   "hora": "10:01",
-   "horario": "10:01 a 13:50",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 106,
-   "clase": "Ordinaria",
-   "tabla": "por_confirmar",
-   "id_camara": "4866",
-   "celebrada": true,
-   "actividad": "Sala"
-  },
   {
    "fecha": "2026-12-21",
    "hora": "17:00",
@@ -363,6 +272,77 @@
      "urgencia": {
       "tipo": "Suma",
       "vence": "2026-12-31"
+     }
+    }
+   ],
+   "tabla_leida": "2026-12-23T15:07",
+   "asistida": true,
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "10:02",
+   "horario": "10:02 a 12:37",
+   "camara": "Cámara de Diputados",
+   "organo": "Sala de la Cámara",
+   "lugar": "",
+   "materias": [
+    "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
+    "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
+    "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
+    "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01."
+   ],
+   "boletines": [
+    "18594-25",
+    "18656-01"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 111,
+   "clase": "Ordinaria",
+   "tabla": "cargada",
+   "id_camara": "4869",
+   "celebrada": true,
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del Día",
+     "texto": "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
+     "boletines": [],
+     "detalle": ":00 a 12:30 · Incidentes)"
+    },
+    {
+     "orden": 2,
+     "seccion": "Orden del Día",
+     "texto": "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
+     "boletines": [],
+     "detalle": "Artículo 10 de la ley N°21.455, Ley Marco de Cambio Climático · 30 minutos"
+    },
+    {
+     "orden": 3,
+     "seccion": "Orden del Día",
+     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
+     "boletines": [
+      "18594-25"
+     ],
+     "detalle": "Moción · 1er. trámite constitucional · SIMPLE (15.01.2027) · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026",
+     "urgencia": {
+      "tipo": "Simple",
+      "vence": "2027-01-15"
+     }
+    },
+    {
+     "orden": 4,
+     "seccion": "Orden del Día",
+     "texto": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01.",
+     "boletines": [
+      "18656-01"
+     ],
+     "detalle": "Moción · 1er. Trámite constitucional · LOC · SIMPLE (23.12.2026) · Informante: Sra. Nuyado (Agricultura) · En tabla: 30.11.2026",
+     "urgencia": {
+      "tipo": "Simple",
+      "vence": "2026-12-23"
      }
     }
    ],
