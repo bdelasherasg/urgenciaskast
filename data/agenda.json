@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T07:25-03:00",
+ "actualizado": "2026-12-24T15:46-03:00",
  "desde": "2026-12-24",
  "hasta": "2027-01-06",
  "fuentes": {
@@ -17,9 +17,9 @@
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52"
   },
   "sala_camara": {
-   "estado": "sin_actualizar",
-   "detalle": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374: HTTP Error 403: Forbidden",
-   "conservadas": 6,
+   "estado": "ok",
+   "consultado": "2026-12-24T15:45",
+   "sesiones": 6,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -35,8 +35,9 @@
    "sin_tabla": 1
   },
   "votaciones_camara": {
-   "estado": "sin_actualizar",
-   "detalle": "Sin votaciones reconocibles; se conserva el archivo anterior."
+   "estado": "ok",
+   "consultado": "2026-12-24T15:46",
+   "grupos": 10
   },
   "resultados_senado": {
    "estado": "sin_actualizar",
