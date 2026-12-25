@@ -110,6 +110,12 @@ class AvisoSenado(unittest.TestCase):
         self.assertEqual(paginas.aviso_senado({}), '')
         self.assertIn('30 de noviembre de 2026', paginas.aviso_senado({'senado_al': '2026-11-30T05:35-03:00'}))
 
+    def test_un_proyecto_copiado_a_mano_muestra_su_propia_fecha(self):
+        urg = {'senado_al': '2026-11-30T05:35-03:00', 'cargados_a_mano': 1, 'proyectos': [{'boletin': '1-1', 'leido_a_mano': '2026-12-25T17:00'}]}
+        self.assertIn('25 de diciembre de 2026', paginas.aviso_senado(urg, paginas.leido_a_mano('1-1', urg, {})))
+        self.assertEqual(paginas.leido_a_mano('2-2', urg, {}), '')
+        self.assertIn('1 hasta ahora', paginas.aviso_senado(urg))
+
 
 if __name__ == '__main__':
     unittest.main()
