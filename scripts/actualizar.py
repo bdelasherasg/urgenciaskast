@@ -6,6 +6,8 @@ Fuentes:
   - Senado: proyectos con movimiento por fecha y detalle de cada boletín, con su
     historial de urgencias (servicio público wspublico).
   - data/boletines_extra.txt: boletines que se quieran seguir aunque no aparezcan arriba.
+  - data/senado_a_mano/: la misma información del Senado, copiada por el equipo en el panel. Solo se usa si el
+    Senado no responde a la consulta automática.
 
 Incluye mensajes y mociones: la urgencia la pone el Ejecutivo en ambos casos.
 Usa solo la biblioteca estándar de Python. Si no logra obtener ningún proyecto,
@@ -25,6 +27,7 @@ from zoneinfo import ZoneInfo
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(RAIZ, 'data', 'urgencias.json')
 EXTRA = os.path.join(RAIZ, 'data', 'boletines_extra.txt')
+A_MANO = os.path.join(RAIZ, 'data', 'senado_a_mano')   # un archivo por boletín, escrito por el panel de revisión
 
 # Niveles de urgencia que se publican. Para sumar las simples, agregar 'Simple'
 # aquí y en assets/config.js.
@@ -176,11 +179,40 @@ def detalle(boletin):
         fallidos.add(boletin)
         return None
     try:
-        raiz = ET.fromstring(datos)
+        return leer_proyecto(datos, boletin)
     except ET.ParseError as e:
         errores.append(f'{boletin}: XML inválido ({e})')
         fallidos.add(boletin)
         return None
+
+
+def detalle_a_mano(boletin, senado_al=''):
+    """Detalle copiado por el equipo desde la página del Senado, si es posterior a la última lectura automática completa."""
+    try:
+        with open(os.path.join(A_MANO, f'{boletin}.json'), encoding='utf-8') as f:
+            d = json.load(f)
+        if d['leido'][:16] <= (senado_al or '')[:16]:
+            return None
+        p = leer_proyecto(d['xml'], boletin)
+    except FileNotFoundError:
+        return None
+    except (OSError, ValueError, KeyError, TypeError, ET.ParseError) as e:
+        errores.append(f'{boletin}: carga manual ilegible ({e})')
+        return None
+    if p:
+        p['leido_a_mano'] = d['leido']
+    return p
+
+
+def cargados_a_mano():
+    try:
+        return {f[:-5] for f in os.listdir(A_MANO) if f.endswith('.json')}
+    except FileNotFoundError:
+        return set()
+
+
+def leer_proyecto(datos, boletin):
+    raiz = ET.fromstring(datos)
     proy = raiz.find('.//proyecto')
     if proy is None:
         return None
@@ -354,9 +386,23 @@ def recalcular():
 
 
 def principal():
-    lista = candidatos()
+    try:
+        with open(SALIDA, encoding='utf-8') as f:
+            previo = json.load(f)
+    except (OSError, ValueError):
+        previo = {}
+    anteriores = previo.get('proyectos', [])
+    # Los ya publicados se consultan siempre: si fallan las búsquedas, no deben desaparecer del sitio.
+    lista = sorted(set(candidatos()) | {p['boletin'] for p in anteriores} | cargados_a_mano())
     print(f'Boletines candidatos: {len(lista)}', flush=True)
     detalles = en_paralelo(detalle, lista, etiqueta='detalle de proyectos')
+    a_mano = {}
+    for b in lista:
+        if b in fallidos or b not in detalles:
+            p = detalle_a_mano(b, previo.get('senado_al'))
+            if p:
+                a_mano[b] = p
+    detalles.update(a_mano)
     proyectos = []
     for b in lista:
         p = detalles.get(b)
@@ -373,20 +419,14 @@ def principal():
 
     # Proyectos que ya estaban publicados y que esta vez no se pudieron consultar (el Senado no
     # respondió a tiempo): se conservan con sus datos anteriores, en vez de desaparecer del sitio.
-    sin_respuesta = {b for b in lista if b not in detalles} | fallidos
+    sin_respuesta = {b for b in lista if b not in detalles} | (fallidos - set(a_mano))
     conservados = 0
-    try:
-        with open(SALIDA, encoding='utf-8') as f:
-            previo = json.load(f)
-    except (OSError, ValueError):
-        previo = {}
-    anteriores = previo.get('proyectos', [])
     nuevos = {p['boletin'] for p in proyectos}
     for p in anteriores:
         if p.get('boletin') in sin_respuesta and p['boletin'] not in nuevos:
             proyectos.append(completar(p))
             conservados += 1
-    print(f'Con urgencia: {len(proyectos)} (conservados de la consulta anterior: {conservados}; '
+    print(f'Con urgencia: {len(proyectos)} (conservados de la consulta anterior: {conservados}; cargados a mano: {len(a_mano)}; '
           f'sin respuesta del Senado: {len(sin_respuesta)})', flush=True)
 
     if not proyectos:
@@ -400,7 +440,7 @@ def principal():
     salida = {
         'actualizado': ahora,
         # Última vez que el Senado respondió por todos los proyectos: si se atrasa, las páginas muestran un aviso.
-        'senado_al': previo.get('senado_al') if conservados else ahora,
+        'senado_al': previo.get('senado_al') if conservados or a_mano else ahora,
         'muestra': False,
         'inicio_gobierno': INICIO.isoformat(),
         'niveles': NIVELES,
@@ -409,6 +449,7 @@ def principal():
         'proyectos': proyectos,
         'errores_de_consulta': len(errores),
         'conservados_sin_respuesta': conservados,
+        'cargados_a_mano': len(a_mano),
     }
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     with open(SALIDA, 'w', encoding='utf-8') as f:

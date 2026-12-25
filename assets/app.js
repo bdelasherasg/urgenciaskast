@@ -605,6 +605,7 @@
     });
     Object.keys(grupos).forEach(function (k) { if (grupos[k].boletines.length === 1) grupos[k].organo = 'Vence la urgencia, aún sin citación publicada'; });
   }
+  function sitioDe(camara) { return camara === 'Senado' ? 'senado.cl' : 'camara.cl'; }
   function sesionHTML(s, U, A, IDX, probable) {
     var materias = '';
     if (s.boletines && s.boletines.length) {
@@ -623,7 +624,7 @@
     }
     var meta = '<div class="meta">' + (s.camara ? '<span class="chip' + (probable ? '' : ' chip-claro') + '">' + esc(camaraCorta(s.camara)) + '</span>' : '') +
       (s.estado === 'sin efecto' ? '<span class="chip chip-claro">Sin efecto</span>' : '') +
-      (s.asistida ? '<span class="chip chip-claro" title="La Cámara no entrega sus citaciones al sistema automático. El equipo de Lo Común las copió desde camara.cl. Confirme la fecha en camara.cl.">Cargada por el equipo</span>' : '') +
+      (s.asistida ? '<span class="chip chip-claro" title="' + (s.camara === 'Senado' ? 'El Senado' : 'La Cámara') + ' no entrega estos datos al sistema automático. El equipo de Lo Común los copió desde ' + sitioDe(s.camara) + '. Confirme la fecha en ' + sitioDe(s.camara) + '.">Cargada por el equipo</span>' : '') +
       (probable ? '<span class="chip">' + t('probable', 'Probable') + '</span>' : '') + '</div>';
     return '<article class="sesion' + (s.estado === 'sin efecto' ? ' sin-efecto' : '') + (probable ? ' probable' : '') + '">' +
       '<span class="hora">' + esc(s.hora || (probable ? 'Plazo' : '')) + '</span>' +
@@ -650,9 +651,9 @@
       if (!f) return;
       var txt;
       if (k === 'senado' || k === 'camara') {
-        var nombre = k === 'senado' ? 'Comisiones del Senado' : 'Comisiones de la Cámara';
+        var nombre = k === 'senado' ? 'Comisiones del Senado' : 'Comisiones de la Cámara', sitio = k === 'senado' ? 'senado.cl' : 'camara.cl';
         txt = nombre + ': ' + (f.estado === 'ok' ? plural(f.citaciones || 0, 'citación', 'citaciones') + ', consultadas el ' + esc(fCorta(f.consultado))
-          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + ' por el equipo desde camara.cl el ' + esc(fCorta(f.consultado)) + ' (el sitio de la Cámara no entrega los datos al sistema; confirme en camara.cl)'
+          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + ' por el equipo desde ' + sitio + ' el ' + esc(fCorta(f.consultado)) + ' (el sitio no entrega los datos al sistema; confirme en ' + sitio + ')'
           : (f.conservadas ? 'sin actualizar; se muestran las últimas citaciones obtenidas' : 'citaciones no disponibles por ahora; se muestran los plazos de urgencia'));
       } else if (k === 'sala_senado' || k === 'sala_camara') {
         var sala = k === 'sala_senado' ? 'Sala del Senado' : 'Sala de la Cámara';

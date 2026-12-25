@@ -396,7 +396,7 @@ def relacionados(b, urg, ag, idx, F, pub):
     lista = ''.join(f'<li><a href="{esc(o)}.html">{esc(recortar(nombre_proyecto(o, urg, ag, idx), 150))}</a> <small>Boletín {esc(o)}</small></li>' for o in otros[:5])
     fechas = [f'Ficha publicada el {fecha_larga(pub)}.' if pub else '',
               f'Fuentes consultadas el {fecha_larga((F or {}).get("consultado"))}.' if (F or {}).get('consultado') else '',
-              f'Datos oficiales de urgencias y tramitación actualizados el {fecha_larga(senado_atrasado(urg) or urg.get("actualizado"))}.' if urg.get('actualizado') else '']
+              f'Datos oficiales de urgencias y tramitación actualizados el {fecha_larga(leido_a_mano(b, urg, ag) or senado_atrasado(urg) or urg.get("actualizado"))}.' if urg.get('actualizado') else '']
     return ('<div class="envoltura ficha-pie"><section aria-labelledby="h-rel"><div>'
             + (f'<h2 id="h-rel">{titulo}</h2><ul class="relacionados">{lista}</ul>' if lista else '')
             + '<p class="nota">' + ' '.join(x for x in fechas if x) + f' Las correcciones se publican con fecha: escriba a <b>{CORREO}</b> indicando el boletín. '
@@ -422,15 +422,27 @@ def senado_atrasado(urg):
     return al if al and (hoy_chile() - dt.date.fromisoformat(al)).days > 1 else ''
 
 
-def aviso_senado(urg):
+def leido_a_mano(b, urg, ag):
+    """Fecha en que el equipo copió los datos de este proyecto desde la página del Senado; vacío si no es el caso."""
+    p = next((x for x in urg.get('proyectos', []) if x['boletin'] == b), None) or (ag.get('proyectos') or {}).get(b) or {}
+    return p.get('leido_a_mano', '')[:10]
+
+
+def aviso_senado(urg, copiado=''):
     al = senado_atrasado(urg)
     if not al:
         return ''
+    if copiado:
+        return ('<div class="envoltura"><div class="aviso-piloto aviso-senado" role="note"><p class="eyebrow">Datos del Senado copiados a mano</p>'
+                f'<p>El equipo de Lo Común copió los datos de este proyecto desde la página del Senado el {fecha_larga(copiado)}, porque su servidor no '
+                'entrega la información a las consultas automáticas de este sitio. Lo ocurrido después de esa fecha puede faltar.</p></div></div>')
     return ('<div class="envoltura"><div class="aviso-piloto aviso-senado" role="note"><p class="eyebrow">Datos del Senado sin actualizar</p>'
             f'<p>La última lectura completa de los datos del Senado es del {fecha_larga(al)}. Desde entonces, su servidor no entrega la información a las '
             'consultas automáticas de este sitio. Las urgencias, los plazos, la tramitación y las citaciones que aquí aparecen pueden estar '
             'desactualizados, y pueden faltar proyectos con urgencia vigente. Por eso, las cifras de urgencias pueden aparecer en cero aunque haya urgencias en curso.</p>'
-            '<p>Antes de usar un dato, confírmelo en la <a href="https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php" rel="noopener">'
+            + (f'<p>Mientras tanto, el equipo de Lo Común copia a mano los datos de algunos proyectos desde la página del Senado ({urg["cargados_a_mano"]} hasta ahora). '
+               'La página de cada proyecto indica la fecha de sus datos.</p>' if urg.get('cargados_a_mano') else '')
+            + '<p>Antes de usar un dato, confírmelo en la <a href="https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php" rel="noopener">'
             'página de tramitación del Senado</a>. Este aviso se retirará cuando se restablezca la lectura.</p></div></div>')
 
 
@@ -685,7 +697,7 @@ def construir_fichas(v):
         F = leer_json(ruta('data', 'fichas', f'{b}.json')) if f else None
         pub = f.get('publicado') or ''
         # El contenido lo dibuja assets/app.js; scripts/prerender.mjs lo escribe además entre los marcadores, idéntico.
-        cuerpo = (aviso_senado(urg) + '<div id="ficha"><!--pre--><div class="envoltura"><p class="vacio">Cargando la ficha…</p></div><!--/pre--></div>'
+        cuerpo = (aviso_senado(urg, leido_a_mano(b, urg, ag)) + '<div id="ficha"><!--pre--><div class="envoltura"><p class="vacio">Cargando la ficha…</p></div><!--/pre--></div>'
                   + relacionados(b, urg, ag, idx, F, pub))
         # Sin ficha, la página es solo una reseña de datos oficiales (o un aviso de que el proyecto salió del seguimiento):
         # no se pide indexarla. Apenas el proyecto tiene ficha, la marca desaparece sola en la siguiente generación.

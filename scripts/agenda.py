@@ -31,6 +31,7 @@ URGENCIAS = A.SALIDA
 DIAS_VENTANA = 14
 MAX_CONSULTAS = 150
 CITACIONES_ASISTIDAS = os.path.join(RAIZ, 'data', 'citaciones_camara.json')
+CITACIONES_SENADO = os.path.join(RAIZ, 'data', 'citaciones_senado.json')
 DIAS_VIGENCIA_ASISTIDA = 21
 TABLA_SALA = os.path.join(RAIZ, 'data', 'tabla_sala.json')
 VOTACIONES_SALA = os.path.join(RAIZ, 'data', 'votaciones_sala.json')
@@ -120,12 +121,14 @@ def nombre_organo(valor):
     return 'Comisión ' + v
 
 
-def citaciones_asistidas(desde, hasta, hoy):
-    """Citaciones de la Cámara cargadas por el equipo en el panel (sección Citaciones) cuando el sitio de la Cámara
+def citaciones_asistidas(desde, hasta, hoy, camara='Cámara de Diputados'):
+    """Citaciones de la Cámara o del Senado cargadas por el equipo en el panel (sección Citaciones) cuando su sitio
     rechaza la lectura automática. Se aceptan si el archivo se cargó hace menos de 21 días y la citación tiene fecha
     ISO dentro de la ventana. Las sesiones sin proyecto de ley (audiencias, exposiciones) también se muestran."""
+    ruta, sitio = (CITACIONES_SENADO, 'Senado, citaciones copiadas de senado.cl por el equipo (confirme en senado.cl)') if camara == 'Senado' \
+        else (CITACIONES_ASISTIDAS, 'Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)')
     try:
-        with open(CITACIONES_ASISTIDAS, encoding='utf-8') as f:
+        with open(ruta, encoding='utf-8') as f:
             datos = json.load(f)
         leido = dt.datetime.fromisoformat(str(datos.get('leido', ''))[:19])
     except (OSError, ValueError, TypeError):
@@ -142,7 +145,7 @@ def citaciones_asistidas(desde, hasta, hoy):
         bols = [b for b in c.get('boletines', []) if isinstance(b, str) and re.fullmatch(r'\d{4,6}-\d{2}', b)]
         if not (desde <= fecha <= hasta):
             continue
-        s = nueva_sesion(fecha, 'Cámara de Diputados', 'Cámara, citaciones copiadas de camara.cl por el equipo (confirme en camara.cl)')
+        s = nueva_sesion(fecha, camara, sitio)
         s['organo'] = str(c.get('organo', ''))[:200]
         s['lugar'] = str(c.get('lugar', ''))[:200]
         s['horario'] = str(c.get('horario', ''))[:60]
@@ -379,10 +382,16 @@ def principal():
         fuentes['senado'] = {'estado': 'ok', 'consultado': A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes'), 'citaciones': len(nuevas), 'url': URL_SENADO_CITACIONES}
         sesiones += nuevas
     else:
-        prev = [s for s in anterior.get('sesiones', []) if s.get('camara') == 'Senado' and s.get('tipo') != 'sala' and en_ventana(s, desde, hasta)]
-        sesiones += prev
-        fuentes['senado'] = {'estado': 'sin_actualizar', 'detalle': '; '.join(A.errores[n_err:])[:300] or 'Sin citaciones reconocibles en la página.',
-                             'conservadas': len(prev), 'url': URL_SENADO_CITACIONES}
+        detalle = '; '.join(A.errores[n_err:])[:300] or 'Sin citaciones reconocibles en la página.'
+        asistidas, leido = citaciones_asistidas(desde, hasta, hoy, 'Senado')
+        if asistidas:
+            sesiones += asistidas
+            fuentes['senado'] = {'estado': 'asistida', 'consultado': str(leido)[:16], 'citaciones': len(asistidas),
+                                 'detalle': detalle, 'url': URL_SENADO_CITACIONES}
+        else:
+            prev = [s for s in anterior.get('sesiones', []) if s.get('camara') == 'Senado' and s.get('tipo') != 'sala' and en_ventana(s, desde, hasta)]
+            sesiones += prev
+            fuentes['senado'] = {'estado': 'sin_actualizar', 'detalle': detalle, 'conservadas': len(prev), 'url': URL_SENADO_CITACIONES}
 
     # Cámara: semana en curso y siguiente
     nuevas_c, urls, control = [], [], []
@@ -453,7 +462,7 @@ def principal():
     for b in citados:
         if b in por_boletin:
             continue
-        p = obtenidos.get(b)
+        p = obtenidos.get(b) or A.detalle_a_mano(b, urg.get('senado_al'))
         if p:
             p = A.completar(p, hoy)
             p['tramites'] = p['tramites'][-20:]
