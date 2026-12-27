@@ -14,6 +14,7 @@ on:
       - 'data/citaciones_camara.json'
       - 'data/citaciones_senado.json'
       - 'data/senado_a_mano/**'
+      - 'data/lecturas/**'
       - 'data/tabla_sala.json'
       - 'data/analisis.json'
       - 'data/glosario.json'
@@ -61,6 +62,10 @@ jobs:
         continue-on-error: true
         run: python -u scripts/presupuesto.py
 
+      - name: Citaciones y resultados de la Cámara (copias de data/lecturas)
+        continue-on-error: true
+        run: python -u scripts/camara_scraper.py --copias || echo "::warning::Sin copias recientes de camara.cl; se conservan los archivos anteriores."
+
       - name: Agenda de dos semanas
         timeout-minutes: 12
         continue-on-error: true
@@ -90,6 +95,11 @@ jobs:
         run: |
           git config user.name "urgencias-bot"
           git config user.email "urgencias-bot@users.noreply.github.com"
+          # Si el panel cargó citaciones o resultados de la Cámara durante esta ejecución, valen los del panel.
+          git fetch origin main
+          for f in data/citaciones_camara.json data/resultados_camara.json; do
+            git diff --quiet HEAD FETCH_HEAD -- $f || git checkout FETCH_HEAD -- $f
+          done
           git add data p sitemap.xml llms.txt llms-full.txt robots.txt assets/glosario.js ./*.html analisis
           if git diff --cached --quiet; then
             echo "Sin cambios."

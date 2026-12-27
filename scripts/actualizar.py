@@ -6,8 +6,10 @@ Fuentes:
   - Senado: proyectos con movimiento por fecha y detalle de cada boletín, con su
     historial de urgencias (servicio público wspublico).
   - data/boletines_extra.txt: boletines que se quieran seguir aunque no aparezcan arriba.
+  - data/lecturas/: copias de las páginas que rechazan esta consulta, leídas por scripts/lector_chrome.mjs. bajar() las
+    usa si la consulta directa falla y tienen menos de DIAS_COPIA días.
   - data/senado_a_mano/: la misma información del Senado, copiada por el equipo en el panel. Solo se usa si el
-    Senado no responde a la consulta automática.
+    Senado no responde a la consulta automática y es más reciente que la copia de data/lecturas/.
 
 Incluye mensajes y mociones: la urgencia la pone el Ejecutivo en ambos casos.
 Usa solo la biblioteca estándar de Python. Si no logra obtener ningún proyecto,
@@ -27,6 +29,8 @@ from zoneinfo import ZoneInfo
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(RAIZ, 'data', 'urgencias.json')
 EXTRA = os.path.join(RAIZ, 'data', 'boletines_extra.txt')
+LECTURAS = os.path.join(RAIZ, 'data', 'lecturas')     # indice.json: {dirección: {archivo, leido}}
+DIAS_COPIA = 4                          # cubre un fin de semana largo sin lecturas
 A_MANO = os.path.join(RAIZ, 'data', 'senado_a_mano')   # un archivo por boletín, escrito por el panel de revisión
 
 # Niveles de urgencia que se publican. Para sumar las simples, agregar 'Simple'
@@ -42,6 +46,7 @@ DIAS_MOVIMIENTO = 21                    # días hacia atrás para buscar proyect
 URL_CAMARA_MENSAJES = 'https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarMensajesXAnno?prmAnno={anno}'
 URL_SENADO_FECHA = 'https://tramitacion.senado.cl/wspublico/tramitacion.php?fecha={fecha}'
 URL_SENADO_BOLETIN = 'https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={num}'
+URL_PORTAL_URGENCIAS = 'https://portallegislativo.senado.cl/urgencias'
 URL_FICHA_SENADO = 'https://portallegislativo.senado.cl/proyectos-ley?boletin={boletin}'
 URL_FICHA_CAMARA = 'https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN={boletin}'
 
@@ -70,7 +75,29 @@ def hoy_chile():
     return ahora_chile().date()
 
 
+leidas = {}   # dirección → hora real de lectura, cuando lo último que entregó bajar() fue una copia
+
+
+def copia(url):
+    """(contenido, hora de lectura) de la copia de data/lecturas/, o (None, '') si no hay una reciente."""
+    try:
+        with open(os.path.join(LECTURAS, 'indice.json'), encoding='utf-8') as f:
+            x = json.load(f)[url]
+        if ahora_chile() - dt.datetime.fromisoformat(x['leido']) > dt.timedelta(days=DIAS_COPIA):
+            return None, ''
+        with open(os.path.join(LECTURAS, os.path.basename(x['archivo'])), 'rb') as f:
+            return f.read(), x['leido']
+    except (OSError, ValueError, KeyError, TypeError):
+        return None, ''
+
+
+def hora_lectura(url):
+    """Cuándo se leyó de verdad lo que entregó bajar(url): la hora de la copia o, si respondió la fuente, ahora."""
+    return leidas.get(url) or ahora_chile().isoformat(timespec='minutes')
+
+
 def bajar(url, intentos=2, timeout=25):
+    leidas.pop(url, None)
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, headers=CABECERAS)
@@ -78,6 +105,10 @@ def bajar(url, intentos=2, timeout=25):
                 return r.read()
         except Exception as e:  # red, tiempo de espera o error HTTP
             if i == intentos - 1:
+                datos, leido = copia(url)
+                if datos:
+                    leidas[url] = leido
+                    return datos
                 errores.append(f'{url}: {e}')
                 return None
             time.sleep(3 * (i + 1))
@@ -163,6 +194,11 @@ def candidatos():
         if datos:
             for num, suf in RE_BOLETIN.findall(datos.decode('latin-1', 'replace')):
                 boletines.add(f'{num}-{suf}')
+    try:
+        portal = json.loads(copia(URL_PORTAL_URGENCIAS)[0] or b'{}').get('data', [])
+        boletines |= {x['BOLETIN'] for x in portal if normalizar_urgencia(x['URGENCIA']) in NIVELES}
+    except (ValueError, KeyError, TypeError, AttributeError) as e:
+        errores.append(f'{URL_PORTAL_URGENCIAS}: copia ilegible ({e})')
     if os.path.exists(EXTRA):
         with open(EXTRA, encoding='utf-8') as f:
             for linea in f:
@@ -202,6 +238,18 @@ def detalle_a_mano(boletin, senado_al=''):
     if p:
         p['leido_a_mano'] = d['leido']
     return p
+
+
+def copia_leida(boletin):
+    """Hora de la copia de donde salió la ficha del proyecto; vacío si respondió el Senado."""
+    return leidas.get(URL_SENADO_BOLETIN.format(num=boletin.split('-')[0]), '')
+
+
+def mas_reciente(boletin, p, senado_al=''):
+    """Entre la ficha obtenida y la copiada a mano, la más reciente. Lo que respondió el Senado recién vale siempre."""
+    if p and not copia_leida(boletin):
+        return p
+    return detalle_a_mano(boletin, copia_leida(boletin) if p else senado_al) or p
 
 
 def cargados_a_mano():
@@ -397,12 +445,16 @@ def principal():
     lista = sorted(set(candidatos()) | {p['boletin'] for p in anteriores} | cargados_a_mano())
     print(f'Boletines candidatos: {len(lista)}', flush=True)
     detalles = en_paralelo(detalle, lista, etiqueta='detalle de proyectos')
+    previo_al = (previo.get('senado_al') or '')[:16]
+    publicados = {p['boletin'] for p in anteriores}
     a_mano = {}
     for b in lista:
-        if b in fallidos or b not in detalles:
-            p = detalle_a_mano(b, previo.get('senado_al'))
-            if p:
-                a_mano[b] = p
+        if b in publicados and copia_leida(b) and copia_leida(b)[:16] < previo_al:
+            fallidos.add(b)   # lo publicado es más nuevo que la copia
+            detalles[b] = None
+        p = mas_reciente(b, detalles.get(b), previo_al)
+        if p and p.get('leido_a_mano'):
+            a_mano[b] = p
     detalles.update(a_mano)
     proyectos = []
     for b in lista:
@@ -438,10 +490,12 @@ def principal():
 
     proyectos.sort(key=orden)
     ahora = ahora_chile().isoformat(timespec='minutes')
+    # Con copias, vale la hora en que se leyó la más antigua, no la de esta ejecución.
+    leido = min([copia_leida(p['boletin']) for p in proyectos if copia_leida(p['boletin'])] or [ahora], key=lambda t: t[:16])
     salida = {
         'actualizado': ahora,
         # Última vez que el Senado respondió por todos los proyectos: si se atrasa, las páginas muestran un aviso.
-        'senado_al': previo.get('senado_al') if conservados or a_mano else ahora,
+        'senado_al': previo.get('senado_al') if conservados or a_mano else leido,
         'muestra': False,
         'inicio_gobierno': INICIO.isoformat(),
         'niveles': NIVELES,

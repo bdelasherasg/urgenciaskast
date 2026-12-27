@@ -233,7 +233,6 @@ def sala_de_ambas_camaras(hoy, hasta, anterior, fuentes):
     Si una fuente falla, se conservan las sesiones de Sala de esa cámara que ya estaban en la agenda."""
     desde_pasadas = (hoy - dt.timedelta(days=S.DIAS_PASADOS)).isoformat()
     previas = anterior.get('sesiones', []) + anterior.get('pasadas', [])
-    ahora = A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes')
     sala = []
 
     annos = sorted({hoy.year, dt.date.fromisoformat(hasta).year, dt.date.fromisoformat(desde_pasadas).year})
@@ -247,7 +246,7 @@ def sala_de_ambas_camaras(hoy, hasta, anterior, fuentes):
                                         (S.SENADO, senado, 'sala_senado', S.URL_SENADO_SALA.format(numero=legislatura))):
         nuevas = [s for s in nuevas if desde_pasadas <= s['fecha'] <= hasta]
         if nuevas:
-            fuentes[clave] = {'estado': 'ok', 'consultado': ahora, 'sesiones': len(nuevas), 'url': url}
+            fuentes[clave] = {'estado': 'ok', 'consultado': A.hora_lectura(url)[:16], 'sesiones': len(nuevas), 'url': url}
         else:
             nuevas = [dict(s) for s in previas if s.get('tipo') == 'sala' and s.get('camara') == camara_ and desde_pasadas <= s.get('fecha', '') <= hasta
                       and not s.get('fuente', '').startswith('Tabla cargada')]
@@ -296,23 +295,22 @@ def votaciones_de_sala(hoy, fuentes):
 def comisiones_del_senado(hoy, fuentes):
     """Resultados de las sesiones de comisiones del Senado (data/resultados_senado.json, acumulados 150 días) y plazos
     de indicaciones vigentes. Si una página falla, se conserva lo anterior."""
-    ahora = A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes')
     previos = leer_json(RESULTADOS_SENADO, {}).get('resultados', [])
     nuevos = SC.parse_ultimas_sesiones(texto(A.bajar(SC.URL_ULTIMAS_SESIONES)))
     if nuevos:
-        fuentes['resultados_senado'] = {'estado': 'ok', 'consultado': ahora, 'sesiones': len(nuevos), 'url': SC.URL_ULTIMAS_SESIONES}
+        fuentes['resultados_senado'] = {'estado': 'ok', 'consultado': A.hora_lectura(SC.URL_ULTIMAS_SESIONES)[:16], 'sesiones': len(nuevos), 'url': SC.URL_ULTIMAS_SESIONES}
     else:
         fuentes['resultados_senado'] = {'estado': 'sin_actualizar', 'detalle': 'Sin sesiones reconocibles; se conserva lo anterior.',
                                         'url': SC.URL_ULTIMAS_SESIONES}
     resultados = SC.fusionar(nuevos, previos, hoy)
     if nuevos or not os.path.exists(RESULTADOS_SENADO):
         with open(RESULTADOS_SENADO, 'w', encoding='utf-8') as f:
-            json.dump({'actualizado': A.ahora_chile().isoformat(timespec='minutes'), 'fuente': 'Senado, últimas sesiones de comisiones (tramitacion.senado.cl)',
+            json.dump({'actualizado': A.hora_lectura(SC.URL_ULTIMAS_SESIONES), 'fuente': 'Senado, últimas sesiones de comisiones (tramitacion.senado.cl)',
                        'url': SC.URL_ULTIMAS_SESIONES, 'resultados': resultados}, f, ensure_ascii=False, indent=1)
     datos = A.bajar(SC.URL_PLAZOS_INDICACIONES)
     if datos:
         plazos = [p for p in SC.parse_plazos(texto(datos)) if p['fecha'] >= hoy.isoformat()]
-        fuentes['plazos_indicaciones'] = {'estado': 'ok', 'consultado': ahora, 'plazos': len(plazos), 'url': SC.URL_PLAZOS_INDICACIONES}
+        fuentes['plazos_indicaciones'] = {'estado': 'ok', 'consultado': A.hora_lectura(SC.URL_PLAZOS_INDICACIONES)[:16], 'plazos': len(plazos), 'url': SC.URL_PLAZOS_INDICACIONES}
         return plazos
     fuentes['plazos_indicaciones'] = {'estado': 'sin_actualizar', 'url': SC.URL_PLAZOS_INDICACIONES}
     return None
@@ -330,16 +328,18 @@ def principal():
     n_err = len(A.errores)
     datos = A.bajar(URL_SENADO_CITACIONES)
     nuevas = parse_senado(a_lineas(texto(datos))) if datos else []
+    asistidas, leido = citaciones_asistidas(desde, hasta, hoy, 'Senado')
+    if asistidas and str(leido)[:16] > A.leidas.get(URL_SENADO_CITACIONES, '9')[:16]:
+        nuevas = []   # lo cargado en el panel es más reciente que la copia
     if nuevas:
         # Subcomisiones de Presupuestos: página aparte, con el mismo formato; casi siempre vacía fuera de la temporada.
         sub = parse_senado(a_lineas(texto(A.bajar(SC.URL_SUBCOMISIONES_PRESUPUESTO))))
         vistas = {S.clave_sesion(s) for s in nuevas}
         nuevas += [s for s in sub if S.clave_sesion(s) not in vistas]
-        fuentes['senado'] = {'estado': 'ok', 'consultado': A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes'), 'citaciones': len(nuevas), 'url': URL_SENADO_CITACIONES}
+        fuentes['senado'] = {'estado': 'ok', 'consultado': A.hora_lectura(URL_SENADO_CITACIONES)[:16], 'citaciones': len(nuevas), 'url': URL_SENADO_CITACIONES}
         sesiones += nuevas
     else:
         detalle = '; '.join(A.errores[n_err:])[:300] or 'Sin citaciones reconocibles en la página.'
-        asistidas, leido = citaciones_asistidas(desde, hasta, hoy, 'Senado')
         if asistidas:
             sesiones += asistidas
             fuentes['senado'] = {'estado': 'asistida', 'consultado': str(leido)[:16], 'citaciones': len(asistidas),
@@ -399,7 +399,7 @@ def principal():
     for b in citados:
         if b in por_boletin:
             continue
-        p = obtenidos.get(b) or A.detalle_a_mano(b, urg.get('senado_al'))
+        p = A.mas_reciente(b, obtenidos.get(b), urg.get('senado_al'))
         if p:
             p = A.completar(p, hoy)
             p['tramites'] = p['tramites'][-20:]
