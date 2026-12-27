@@ -85,7 +85,7 @@ class SinSesionesRepetidas(unittest.TestCase):
     """Cuando camara.cl o el Senado rechazan la lectura, la agenda conserva las comisiones anteriores, pero nunca
     las sesiones de Sala: esas llegan siempre por su propia fuente. Antes se sumaba una copia en cada ejecución."""
 
-    def correr(self, veces, anterior):
+    def correr(self, veces, anterior, citaciones=None):
         import shutil
         sala_xml = ('<r><Sesion><Id>4860</Id><Numero>100</Numero><Tipo>Ordinaria</Tipo><FechaInicio>2026-11-30T12:00:00</FechaInicio>'
                     '<FechaTermino></FechaTermino><Estado>Citada</Estado></Sesion></r>')
@@ -93,13 +93,17 @@ class SinSesionesRepetidas(unittest.TestCase):
         rutas = {k: os.path.join(carpeta, k + '.json') for k in ('agenda', 'urgencias', 'citaciones', 'tabla', 'votaciones', 'especiales', 'resultados_senado')}
         with open(rutas['agenda'], 'w', encoding='utf-8') as f:
             json.dump(anterior, f)
+        if citaciones:
+            with open(rutas['citaciones'], 'w', encoding='utf-8') as f:
+                json.dump(citaciones, f)
         respaldo = {k: getattr(agenda, k) for k in ('SALIDA', 'URGENCIAS', 'CITACIONES_ASISTIDAS', 'TABLA_SALA', 'VOTACIONES_SALA', 'ESPECIALES', 'RESULTADOS_SENADO', 'CITACIONES_SENADO')}
         respaldo_a = (agenda.A.bajar, agenda.A.hoy_chile, agenda.A.en_paralelo)
         agenda.SALIDA, agenda.URGENCIAS, agenda.CITACIONES_ASISTIDAS = rutas['agenda'], rutas['urgencias'], rutas['citaciones']
         agenda.TABLA_SALA, agenda.VOTACIONES_SALA, agenda.ESPECIALES = rutas['tabla'], rutas['votaciones'], rutas['especiales']
         agenda.RESULTADOS_SENADO = rutas['resultados_senado']
         agenda.CITACIONES_SENADO = os.path.join(carpeta, 'citaciones_senado.json')
-        agenda.A.bajar = lambda url, *a, **k: sala_xml.encode() if 'retornarSesionesXAnno' in url else None
+        self.pedidas = []
+        agenda.A.bajar = lambda url, *a, **k: self.pedidas.append(url) or sala_xml.encode() if 'retornarSesionesXAnno' in url else None
         agenda.A.hoy_chile = lambda: dt.date(2026, 11, 26)
         agenda.A.en_paralelo = lambda *a, **k: {}
         try:
@@ -112,6 +116,14 @@ class SinSesionesRepetidas(unittest.TestCase):
                 setattr(agenda, k, v)
             agenda.A.bajar, agenda.A.hoy_chile, agenda.A.en_paralelo = respaldo_a
             shutil.rmtree(carpeta)
+
+    def test_no_consulta_camara_cl_y_usa_las_citaciones_cargadas(self):
+        citaciones = {'leido': '2026-11-25T10:00', 'sesiones': [{'fecha': '2026-11-30', 'horario': '15:00 a 17:00', 'organo': 'Comisión de Salud',
+                                                               'boletines': ['18788-07'], 'materias': ['x']}]}
+        salida = self.correr(1, {}, citaciones)
+        self.assertEqual([u for u in self.pedidas if 'www.camara.cl' in u], [])
+        self.assertEqual((salida['fuentes']['camara']['estado'], salida['fuentes']['camara']['citaciones']), ('asistida', 1))
+        self.assertIn('Comisión de Salud', [s['organo'] for s in salida['sesiones']])
 
     def test_la_sala_no_se_duplica_cuando_fallan_las_comisiones(self):
         sala = {'fecha': '2026-11-30', 'hora': '12:00', 'camara': 'Cámara de Diputados', 'organo': 'Sala de la Cámara', 'tipo': 'sala',

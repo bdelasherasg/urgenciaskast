@@ -74,7 +74,7 @@ La carga manual en el panel, descrita a continuación, queda como respaldo.
 
 ## Citaciones de la Cámara: carga semanal en el panel
 
-El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas automáticas desde GitHub Actions. Mientras eso ocurra, `scripts/agenda.py` usa el archivo `data/citaciones_camara.json`, que escribe el panel de revisión (sección «Citaciones Cámara») cuando una persona pega allí la página semanal de citaciones de camara.cl. Formato:
+El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas automáticas desde GitHub Actions, así que `scripts/agenda.py` no lo consulta: usa el archivo `data/citaciones_camara.json`, que escribe el panel de revisión (sección «Citaciones Cámara») cuando una persona pega allí la página semanal de citaciones de camara.cl. Formato:
 
 ```json
 {"leido": "2026-10-31T01:10", "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-44",
@@ -82,7 +82,7 @@ El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas auto
                "boletines": ["18788-07"], "materias": ["..."]}]}
 ```
 
-Reglas: el archivo solo se usa si `leido` tiene menos de 21 días y la lectura directa de la Cámara falló. Cada citación necesita fecha ISO dentro de las próximas dos semanas y boletines con formato válido. Las sesiones se marcan "Leída en camara.cl" y el chip de la agenda pide confirmar en camara.cl. Si la lectura directa vuelve a funcionar, el archivo se ignora.
+Reglas: el archivo solo se usa si `leido` tiene menos de 21 días. Cada citación necesita fecha ISO dentro de las próximas dos semanas y boletines con formato válido. Las sesiones se marcan "Leída en camara.cl" y el chip de la agenda pide confirmar en camara.cl.
 
 Las fechas («hoy», la ventana de dos semanas, lo que ya pasó) se calculan con la hora de Chile y no con la del servidor de GitHub, que trabaja en UTC. Pruebas: `python3 -m unittest discover -s pruebas`.
 

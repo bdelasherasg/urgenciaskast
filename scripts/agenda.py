@@ -18,7 +18,6 @@ import json
 import os
 import re
 import sys
-import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import actualizar as A  # noqa: E402
@@ -39,7 +38,7 @@ ESPECIALES = os.path.join(RAIZ, 'data', 'proyectos_especiales.json')
 RESULTADOS_SENADO = os.path.join(RAIZ, 'data', 'resultados_senado.json')
 
 URL_SENADO_CITACIONES = 'https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1'
-URL_CAMARA_CITACIONES = 'https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana={anno}-{semana:02d}'
+URL_CAMARA_CITACIONES = 'https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx'
 
 MESES = {'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4, 'mayo': 5, 'junio': 6, 'julio': 7, 'agosto': 8,
          'septiembre': 9, 'setiembre': 9, 'octubre': 10, 'noviembre': 11, 'diciembre': 12}
@@ -61,11 +60,9 @@ def texto(datos):
     return datos.decode('utf-8', 'replace')
 
 
-def a_lineas(html, abrir=False):
+def a_lineas(html):
     html = re.sub(r'(?s)<!--.*?(-->|$)', ' ', html)  # comentarios: el Senado deja plantillas comentadas
     html = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', html)
-    if abrir:  # también corta al abrir bloques (útil cuando la página no cierra sus etiquetas)
-        html = re.sub(r'(?i)<(p|div|tr|li|h\d|table|dt|dd|section|article|header)\b[^>]*>', '\n', html)
     html = re.sub(r'(?i)<br\s*/?>|</(p|div|tr|td|th|li|h\d|table|caption|dt|dd|section|article|header|span)>', '\n', html)
     html = re.sub(r'<[^>]+>', ' ', html)
     lineas = [re.sub(r'\s+', ' ', l).strip() for l in htmlmod.unescape(html).split('\n')]
@@ -219,47 +216,6 @@ def asignar(s, campo, valor):
         s[campo] = valor
 
 
-RE_ORGANO = re.compile(r'(?i)^(?:\d+\s*[.-]\s*)?(comisi[oó]n\b.{3,150})$')
-
-
-def parse_camara(lineas):
-    """Citaciones semanales de la Cámara. Recorre el texto en orden y asocia cada mención de un
-    boletín a la última fecha, comisión y hora leídas, sin depender de la estructura exacta de la
-    página. Conserva solo citaciones que mencionan un boletín, para no publicar texto que no se
-    pueda vincular a un proyecto oficial."""
-    sesiones, fecha, organo, horario = {}, None, '', ''
-    for l in lineas:
-        corto = len(l) < 140
-        f = fecha_de(l) if corto else None
-        if f:
-            fecha, horario = f, ''
-        m = RE_ORGANO.match(l) if corto and not RE_BOLETIN.search(l) else None
-        if m:
-            organo, horario = nombre_organo(m.group(1)), ''
-        if corto and RE_HORA.search(l) and not RE_BOLETIN.search(l):
-            horario = l
-        if fecha is None or not organo:
-            continue
-        if RE_BOLETIN.search(l) and not m:
-            clave = (fecha, organo, horario)
-            if clave not in sesiones:
-                sesiones[clave] = nueva_sesion(fecha, 'Cámara de Diputados', 'Cámara, citaciones de la semana')
-                sesiones[clave].update({'organo': organo, 'horario': horario})
-            s = sesiones[clave]
-            if len(s['materias']) < 10:
-                s['materias'].append(l)
-            if re.search(r'(?i)sin efecto|suspendid', l):
-                s['estado'] = 'sin efecto'
-    return [cerrar(s) for s in sesiones.values()]
-
-
-def diagnostico(lineas):
-    """Cifras de control de una página leída (no guarda su contenido)."""
-    return {'lineas': len(lineas), 'fechas': sum(1 for l in lineas if len(l) < 140 and fecha_de(l)),
-            'comisiones': sum(1 for l in lineas if len(l) < 140 and RE_ORGANO.match(l)),
-            'menciones_boletin': sum(1 for l in lineas if RE_BOLETIN.search(l))}
-
-
 def en_ventana(s, desde, hasta):
     return s.get('fecha') and desde <= s['fecha'] <= hasta
 
@@ -393,34 +349,15 @@ def principal():
             sesiones += prev
             fuentes['senado'] = {'estado': 'sin_actualizar', 'detalle': detalle, 'conservadas': len(prev), 'url': URL_SENADO_CITACIONES}
 
-    # Cámara: semana en curso y siguiente
-    nuevas_c, urls, control = [], [], []
-    n_err = len(A.errores)
-    for d in (hoy, hoy + dt.timedelta(days=7)):
-        anno, semana, _ = d.isocalendar()
-        url = URL_CAMARA_CITACIONES.format(anno=anno, semana=semana)
-        urls.append(url)
-        datos = A.bajar(url)
-        if datos:
-            lineas = a_lineas(texto(datos), abrir=True)
-            nuevas_c += [s for s in parse_camara(lineas) if s['boletines']]
-            control.append(diagnostico(lineas) | {'bytes': len(datos)})
-        time.sleep(0.5)
-    if nuevas_c:
-        fuentes['camara'] = {'estado': 'ok', 'consultado': A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes'), 'citaciones': len(nuevas_c), 'url': urls[0]}
-        sesiones += nuevas_c
+    # Cámara: www.camara.cl rechaza la lectura automática y aquí no se consulta; se usa el archivo de citaciones.
+    asistidas, leido = citaciones_asistidas(desde, hasta, hoy)
+    if asistidas:
+        sesiones += asistidas
+        fuentes['camara'] = {'estado': 'asistida', 'consultado': str(leido)[:16], 'citaciones': len(asistidas), 'url': URL_CAMARA_CITACIONES}
     else:
-        detalle = ('; '.join(A.errores[n_err:])[:300] or 'Sin citaciones con boletín reconocibles en la página.')
-        asistidas, leido = citaciones_asistidas(desde, hasta, hoy)
-        if asistidas:
-            sesiones += asistidas
-            fuentes['camara'] = {'estado': 'asistida', 'consultado': str(leido)[:16], 'citaciones': len(asistidas),
-                                 'detalle': detalle, 'control': control, 'url': urls[0]}
-        else:
-            prev = [s for s in anterior.get('sesiones', []) if s.get('camara') == 'Cámara de Diputados' and s.get('tipo') != 'sala' and en_ventana(s, desde, hasta)]
-            sesiones += prev
-            fuentes['camara'] = {'estado': 'sin_actualizar', 'detalle': detalle,
-                                 'control': control, 'conservadas': len(prev), 'url': urls[0]}
+        prev = [s for s in anterior.get('sesiones', []) if s.get('camara') == 'Cámara de Diputados' and s.get('tipo') != 'sala' and en_ventana(s, desde, hasta)]
+        sesiones += prev
+        fuentes['camara'] = {'estado': 'sin_actualizar', 'detalle': 'Sin citaciones cargadas para el periodo.', 'conservadas': len(prev), 'url': URL_CAMARA_CITACIONES}
 
     # Sala de ambas cámaras: el horario llega solo; qué se trata (la tabla) lo carga el equipo en el panel.
     sala, legislatura = sala_de_ambas_camaras(hoy, hasta, anterior, fuentes)
