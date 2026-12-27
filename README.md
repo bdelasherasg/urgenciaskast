@@ -60,7 +60,7 @@ Contenido y datos: Creative Commons Atribución-CompartirIgual 4.0 Internacional
 
 ## Citaciones y resultados de la Cámara: lectura con navegador
 
-`scripts/camara_scraper.py` lee cuatro páginas públicas de camara.cl con un navegador y actualiza `data/citaciones_camara.json` y `data/resultados_camara.json`. Los días leídos se reemplazan completos y los demás se conservan (21 y 150 días). Si una lectura viene vacía o rara, conserva el archivo anterior y termina con error. Scrapling se instala fuera del repositorio:
+`scripts/camara_scraper.py` lee cuatro páginas públicas de camara.cl con un navegador y actualiza `data/citaciones_camara.json` y `data/resultados_camara.json`. Los días leídos se reemplazan completos y los demás se conservan (21 y 150 días). Cada página rechazada se reintenta una sola vez, 30 segundos después. Si una lectura viene vacía o rara, conserva el archivo anterior y termina con error. Scrapling se instala fuera del repositorio:
 
 ```bash
 python3 -m venv ~/venvs/scrapling && ~/venvs/scrapling/bin/pip install "scrapling[ai]==0.5.4"
@@ -85,3 +85,12 @@ El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas auto
 Reglas: el archivo solo se usa si `leido` tiene menos de 21 días y la lectura directa de la Cámara falló. Cada citación necesita fecha ISO dentro de las próximas dos semanas y boletines con formato válido. Las sesiones se marcan "Leída en camara.cl" y el chip de la agenda pide confirmar en camara.cl. Si la lectura directa vuelve a funcionar, el archivo se ignora.
 
 Las fechas («hoy», la ventana de dos semanas, lo que ya pasó) se calculan con la hora de Chile y no con la del servidor de GitHub, que trabaja en UTC. Pruebas: `python3 -m unittest discover -s pruebas`.
+
+## Senado: carga manual en el panel
+
+Desde el 30 de noviembre de 2026 tramitacion.senado.cl responde 403 a las lecturas automáticas. Mientras eso ocurra:
+
+- `data/citaciones_senado.json`: citaciones de comisiones, con el mismo formato y las mismas reglas que las de la Cámara.
+- `data/senado_a_mano/<boletín>.json`: `{"leido", "cargado_por", "fuente", "xml"}`, con el XML oficial de un proyecto copiado por una persona. `scripts/actualizar.py` y `scripts/agenda.py` lo usan solo si la consulta automática de ese proyecto falla y la copia es posterior a `senado_al`.
+
+Los proyectos ya publicados se consultan en cada ejecución y, si no hay respuesta, se conservan. El aviso del sitio se mantiene hasta que el Senado vuelva a responder.

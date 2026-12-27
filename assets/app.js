@@ -196,7 +196,8 @@
     var citas = A ? (A.sesiones || []).filter(function (s) { return s.estado !== 'sin efecto' && s.fecha >= isoDe(hoy()) && s.fecha <= limite; }) : [];
 
     if (U.actualizado) {
-      var d = new Date(U.actualizado);
+      var d = new Date(U.actualizado), al = U.senado_al && new Date(U.senado_al);
+      if (al && new Date() - al > 2 * DIA) d = al;  // el Senado no responde: vale la última lectura completa (ver aviso_senado en paginas.py)
       $('#actualizado').innerHTML = '<span class="vivo" aria-hidden="true"></span>Datos oficiales actualizados el ' + d.getDate() + ' de ' + MESES_L[d.getMonth()] + ' a las ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
     }
     var cifras = [
@@ -624,7 +625,9 @@
     }
     var meta = '<div class="meta">' + (s.camara ? '<span class="chip' + (probable ? '' : ' chip-claro') + '">' + esc(camaraCorta(s.camara)) + '</span>' : '') +
       (s.estado === 'sin efecto' ? '<span class="chip chip-claro">Sin efecto</span>' : '') +
-      (s.asistida ? '<span class="chip chip-claro" title="Citación leída en camara.cl. Confirme la fecha en camara.cl.">Leída en camara.cl</span>' : '') +
+      (s.asistida ? (s.camara === 'Senado'
+        ? '<span class="chip chip-claro" title="El Senado no entrega estos datos al sistema automático. El equipo de Lo Común los copió desde senado.cl. Confirme la fecha en senado.cl.">Cargada por el equipo</span>'
+        : '<span class="chip chip-claro" title="Citación leída en camara.cl. Confirme la fecha en camara.cl.">Leída en camara.cl</span>') : '') +
       (probable ? '<span class="chip">' + t('probable', 'Probable') + '</span>' : '') + '</div>';
     return '<article class="sesion' + (s.estado === 'sin efecto' ? ' sin-efecto' : '') + (probable ? ' probable' : '') + '">' +
       '<span class="hora">' + esc(s.hora || (probable ? 'Plazo' : '')) + '</span>' +
@@ -651,9 +654,9 @@
       if (!f) return;
       var txt;
       if (k === 'senado' || k === 'camara') {
-        var nombre = k === 'senado' ? 'Comisiones del Senado' : 'Comisiones de la Cámara';
+        var nombre = k === 'senado' ? 'Comisiones del Senado' : 'Comisiones de la Cámara', sitio = k === 'senado' ? 'senado.cl' : 'camara.cl';
         txt = nombre + ': ' + (f.estado === 'ok' ? plural(f.citaciones || 0, 'citación', 'citaciones') + ', consultadas el ' + esc(fCorta(f.consultado))
-          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + ' desde camara.cl el ' + esc(fCorta(f.consultado)) + ' (confirme en camara.cl)'
+          : f.estado === 'asistida' ? plural(f.citaciones || 0, 'citación cargada', 'citaciones cargadas') + (k === 'senado' ? ' por el equipo' : '') + ' desde ' + sitio + ' el ' + esc(fCorta(f.consultado)) + ' (confirme en ' + sitio + ')'
           : (f.conservadas ? 'sin actualizar; se muestran las últimas citaciones obtenidas' : 'citaciones no disponibles por ahora; se muestran los plazos de urgencia'));
       } else if (k === 'sala_senado' || k === 'sala_camara') {
         var sala = k === 'sala_senado' ? 'Sala del Senado' : 'Sala de la Cámara';

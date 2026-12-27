@@ -1,443 +1,11 @@
 {
- "actualizado": "2026-12-01T11:28",
+ "actualizado": "2026-12-23T15:07",
  "fuente": "Tablas de Sala de camara.cl y senado.cl, cargadas por el equipo en el panel",
  "sesiones": [
   {
    "camara": "Cámara de Diputados",
    "numero": null,
-   "fecha": "2026-11-23",
-   "horario": "15:30 a 17:30",
-   "clase": "Ordinaria",
-   "fuente": "Tabla Semanal de la Cámara (PDF)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Ley de Presupuestos para el Sector Público correspondiente al año 2027. Boletín N° 18702-05.",
-     "boletines": [
-      "18702-05"
-     ],
-     "detalle": "*** Las solicitudes de votación separada deberán efectuarse dentro de los 30 minutos de iniciada la sesión."
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-25T16:13"
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "numero": null,
-   "fecha": "2026-11-24",
-   "horario": "10:00 a 14:00",
-   "clase": "Ordinaria",
-   "fuente": "Tabla Semanal de la Cámara (PDF)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados. Boletín N° 18286-03.",
-     "boletines": [
-      "18286-03"
-     ],
-     "detalle": "Para cuenta · Mensaje · 1er. trámite constitucional · D. INMEDIATA (24.11.2026) · Informantes: Sr. Cristoffanini (Economía) y Sr. Ugarte (Hacienda)",
-     "urgencia": {
-      "tipo": "Discusión inmediata",
-      "vence": "2026-11-24"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del Día",
-     "texto": "Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes os sociales. Boletines N 18224-18, 18246-18, 18318-19 y 18415-18, refundidos.",
-     "boletines": [
-      "18224-18",
-      "18246-18",
-      "18318-19",
-      "18415-18"
-     ],
-     "detalle": "Para cuenta · Mociones · 1er. Trámite constitucional · SUMA (03.12.2026) · Informante: Sr. Manouchehri (Futuro)",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-03"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la Ley sobre Rentas Municipales para ampliar el plazo de vigencia de las patentes municipales provisorias. Boletín Nº 18576-06.",
-     "boletines": [
-      "18576-06"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · SUMA (01.12.2026) · Informe de la C. de Gobierno · En tabla: 11.11.2026 · Discusión pendiente (17.11.2026",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-01"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-     "boletines": [
-      "18594-25"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · SIMPLE (18.11.2026) · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-11-18"
-     }
-    },
-    {
-     "orden": 5,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 19.712, del Deporte, con el objeto de precisar el alcance del concepto de discapacidad en el ámbito deportivo. Boletines Nos 17981-35 y 18176-35, refundidos.",
-     "boletines": [
-      "17981-35",
-      "18176-35"
-     ],
-     "detalle": "Mociones · 2° trámite constitucional · SIMPLE (25.11.2026) · Informante: Sra. Gazmuri (Personas Mayores y Discapacidad) · En tabla: 17.08.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-11-25"
-     }
-    },
-    {
-     "orden": 6,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 20.418, que fija normas sobre información, orientación y prestaciones en materia de regulación de la fertilidad, para promover la información y educación sobre la infertilidad. Boletín N° 16709-11(S).",
-     "boletines": [
-      "16709-11"
-     ],
-     "detalle": "Moción · 2° trámite constitucional · 2° trámite reglamentario · SIMPLE (25.11.2026) · Informante: Sr. Lilayu (Segundo informe de la C. de Salud) · En tabla: 12.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-11-25"
-     }
-    },
-    {
-     "orden": 7,
-     "seccion": "Orden del Día",
-     "texto": "Fortalece el ejercicio de la responsabilidad parental. Boletín N° 18378-18.",
-     "boletines": [
-      "18378-18"
-     ],
-     "detalle": "Mensaje · 1er. trámite constitucional · LOC · SIMPLE (27.11.2026) · Informante: Sr. Celedón (De la Familia) · En tabla: 26.10.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-11-27"
-     }
-    },
-    {
-     "orden": 8,
-     "seccion": "Orden del Día",
-     "texto": "Sanciona la ocupación de bienes nacionales de uso público mediante instalaciones precarias que sirven de base a la comisión os de delitos. Boletines N 18329-06 y 18349-06, refundidos.",
-     "boletines": [
-      "18329-06",
-      "18349-06"
-     ],
-     "detalle": "Mociones · 1er. trámite constitucional · SIMPLE (27.11.2026) · Informante: Sr. Olivares (Gobierno) · En tabla: 07.09.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-11-27"
-     }
-    },
-    {
-     "orden": 9,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 18.290, de Tránsito, para aumentar las sanciones por no usar sistemas de retención infantil y por trasladar menores de 12 años en asientos delanteros. Boletín N° 16397-15.",
-     "boletines": [
-      "16397-15"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · 2° trámite reglamentario · SIMPLE (02.12.2026) · Informante: Sr. Menchaca (Segundo informe de la C. de OO.PP., Transportes y Telecomunicaciones) · En tabla: 09.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-02"
-     }
-    },
-    {
-     "orden": 10,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Procesal Penal, para regular la continuidad del juicio oral y permitir la dictación de sentencia definitiva ante la incomparecencia injustificada del acusado. Boletín Nº 18208-25(S).",
-     "boletines": [
-      "18208-25"
-     ],
-     "detalle": "Mensaje · 2º trámite constitucional · SIMPLE (16.12.2026) · Informante: Sra. Naveillán (S. Ciudadana) · En tabla: 09.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-16"
-     }
-    },
-    {
-     "orden": 11,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 21.442, que aprueba nueva Ley de Copropiedad Inmobiliaria, a fin de facultar a los administradores de condominios para emitir certificados de residencia. Boletín N° 17737-14.",
-     "boletines": [
-      "17737-14"
-     ],
-     "detalle": "Moción · Modificaciones del Senado · En tabla: 28.10.2026"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-25T16:13"
-  },
-  {
-   "camara": "Senado",
-   "numero": 87,
-   "fecha": "2026-11-24",
-   "horario": "15:19 a 16:34",
-   "clase": "Especial",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 20.898, con el objeto de ampliar el régimen excepcional de regularización de viviendas y actualizar la fecha de su aplicación (Boletín N° 18189-14). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18189-14"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica el decreto ley N° 2.695, de 1979, estableciendo un nuevo procedimiento para la regularización de la posesión de la pequeña propiedad raíz y la constitución del dominio sobre ella, en situaciones de emergencia (Boletín N° 18464-14). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18464-14"
-     ],
-     "detalle": "",
-     "quorum": "L.O.C.",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-27T10:35"
-  },
-  {
-   "camara": "Senado",
-   "numero": 88,
-   "fecha": "2026-11-24",
-   "horario": "16:40 a 19:23",
-   "clase": "Ordinaria",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en tercer trámite constitucional, que equipara el derecho de sala cuna para las trabajadoras, los trabajadores y los independientes que indica, en las condiciones que establece, modifica el Código del Trabajo para tales efectos y crea un fondo solidario de sala cuna. (Boletín N° 14782-13). Con urgencia calificada de Discusión inmediata.",
-     "boletines": [
-      "14782-13"
-     ],
-     "detalle": "",
-     "quorum": "Q.C.",
-     "urgencia": {
-      "tipo": "Discusión inmediata"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la ley N°20.084, que establece un sistema de responsabilidad de los adolescentes por infracciones a la ley penal, para fortalecer la respuesta sancionatoria frente a conductas consideradas de especial gravedad (Boletín N° 15589-07). Con urgencia calificada de Simple.",
-     "boletines": [
-      "15589-07"
-     ],
-     "detalle": "",
-     "quorum": "L.O.C.",
-     "urgencia": {
-      "tipo": "Simple"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica diversos cuerpos legales para regular la comercialización de productos farmacéuticos y sancionar su venta ilegal (Boletín N° 15850-11). Con urgencia calificada de Suma.",
-     "boletines": [
-      "15850-11"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en tercer trámite constitucional, que modifica el Código Penal, en materia de internación al territorio nacional de enfermedades animales o plagas vegetales (Boletín N° 16777-07).",
-     "boletines": [
-      "16777-07"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
-    },
-    {
-     "orden": 1,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya la adopción de medidas para promover y apoyar las actividades tendientes a valorizar y difundir la reconocida obra del poeta Gonzalo Rojas Pizarro, con motivo de conmemorarse 110 años de su nacimiento. (Boletín N° S 2725-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2725-12"
-    },
-    {
-     "orden": 2,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya la adopción de las medidas que indican para ampliar la cobertura del examen preventivo gratuito de mamografía, con el objeto de fortalecer la detección temprana del cáncer de mama (Boletín N° S 2727-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2727-12"
-    },
-    {
-     "orden": 3,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, presente una iniciativa de ley que contemple un marco normativo integral para el desarrollo sostenible de la industria de data centers en Chile (Boletín N° S 2737-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2737-12"
-    },
-    {
-     "orden": 4,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Adopte las medidas que correspondan para fortalecer la capacidad submarina de la defensa nacional, mediante la implementación de un programa estratégico de reemplazo de los submarinos de mayor antigüedad al servicio de la Armada de Chile (Boletín N° S 2739-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2739-12"
-    },
-    {
-     "orden": 5,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse una agenda legislativa integral con el objeto de fortalecer el proceso de descentralización en el país (Boletín N° S 2743-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2743-12"
-    },
-    {
-     "orden": 6,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, presente las iniciativas legales que correspondan, y adopte las medidas administrativas y presupuestarias necesarias para fortalecer la protección de la salud del personal de las Fuerzas Armadas y de Orden y Seguridad Pública (Boletín N° S 2744-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2744-12"
-    },
-    {
-     "orden": 7,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse la actualización de la Política de Defensa Nacional y de la Política Militar, priorizando la recuperación y modernización de las capacidades disuasivas de las Fuerzas Armadas, el fortalecimiento de la ciberdefensa, la preparación frente a nuevas amenazas y una planificación estratégica de largo plazo que garantice la soberanía, la seguridad dentro de sus límites constitucionales y los intereses permanentes de Chile (Boletín N° S 2767-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2767-12"
-    },
-    {
-     "orden": 8,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya a los Ministerios de Hacienda y de Salud, para que realicen los estudios técnicos, epidemiológicos, económicos y presupuestarios pertinentes, y gestionen, en el marco de la elaboración del siguiente decreto de garantías explícitas en salud (2028-2031), la ampliación de la garantía GES N° 47, \"Salud oral integral de personas de 60 años\" (Boletín N° S 2769-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2769-12"
-    },
-    {
-     "orden": 9,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, mandate al Ministerio de Salud y al Ministerio del Medio Ambiente, y a la Corporación Nacional del Cobre de Chile, a adoptar medidas estructurales e intersectoriales ante los hallazgos de contaminación por metales pesados en los establecimientos educacionales de la comuna de Calama (Boletín N° S 2770-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2770-12"
-    },
-    {
-     "orden": 10,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de Acuerdo de los Honorables Senadores señoras Gatica, Astudillo, Balladares, Cariola, Cicardini, Flores, Kaiser, Núñez, Órdenes, Sepúlveda y Vodanovic y señores Araya, Bianchi, Calisto, Castro, Espinoza, Flores, Huenchumilla, Ibáñez, Keitel, Kusanovic, Longton, Mirosevic, Moreira, Saavedra, Van Rysselberghe, y Walker, con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse la adopción de medidas transitorias y focalizadas para mitigar el impacto del alza de los combustibles en las familias y en las micro, pequeñas y medianas empresas (Boletín N° S 2774-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2774-12"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-27T10:35"
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "numero": null,
-   "fecha": "2026-11-25",
-   "horario": "10:00 a 14:00",
-   "clase": "Ordinaria",
-   "fuente": "Tabla Semanal de la Cámara (PDF)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Ley de Presupuestos para el Sector Público correspondiente al año 2027. Boletín N° 18702-05.",
-     "boletines": [
-      "18702-05"
-     ],
-     "detalle": "*** Para el debate se aplicará el artículo 132, inciso séptimo: 3 minutos a cada bancada más 60 minutos distribuidos proporcionalmente entre ellas."
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-25T16:13"
-  },
-  {
-   "camara": "Senado",
-   "numero": 89,
-   "fecha": "2026-11-25",
-   "horario": "16:16 a 21:04",
-   "clase": "Ordinaria",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley de Presupuestos para el Sector Público correspondiente al año 2027 (Boletín N° 18702-05).",
-     "boletines": [
-      "18702-05"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en tercer trámite constitucional, que equipara el derecho de sala cuna para las trabajadoras, los trabajadores y los independientes que indica, en las condiciones que establece, modifica el Código del Trabajo para tales efectos y crea un fondo solidario de sala cuna. (Boletín N° 14782-13). Segunda discusión. Con urgencia calificada de Discusión inmediata.",
-     "boletines": [
-      "14782-13"
-     ],
-     "detalle": "",
-     "quorum": "Q.C.",
-     "urgencia": {
-      "tipo": "Discusión inmediata"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.968, que crea los Tribunales de Familia, con el objeto de garantizar el debido proceso en causas relativas a niños, niñas y adolescentes. (Boletín N° 14950-07).",
-     "boletines": [
-      "14950-07"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-11-27T10:35"
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "numero": null,
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-21",
    "horario": "",
    "clase": "",
    "fuente": "Tabla Semanal de la Cámara (PDF)",
@@ -445,291 +13,21 @@
     {
      "orden": 1,
      "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de Acusación constitucional deducida por diez diputadas y diputados en contra del Ministro de Justicia y Derechos Humanos, señor Fernando Rabat Celis, de conformidad con lo dispuesto en los artículos 52 N° 2 letra b) de la Constitución Política de la República, y 37 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso Nacional.",
+     "texto": "Sesión ordinaria de 17:00 a 19:00 horas",
      "boletines": [],
-     "detalle": "Artículos 42 y siguientes de la ley N° 18.918, orgánica constitucional del Congreso · Nacional, y 334 y siguientes del Reglamento de la Corporación"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:09"
-  },
-  {
-   "camara": "Senado",
-   "numero": 90,
-   "fecha": "2026-12-01",
-   "horario": "15:00 a 16:00",
-   "clase": "Especial",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado en su oportunidad, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día martes 1 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de recibir la cuenta pública del Ministerio del Medio Ambiente acerca del estado de avance del Programa de Regulación Ambiental 2024-2025, al 30 de junio de 2026, de conformidad con lo dispuesto en el artículo 7° quinquies de la ley N° 19.300, sobre Bases Generales del Medio Ambiente. A esta sesión se invitará a la señora Ministra del Medio Ambiente.",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:28"
-  },
-  {
-   "camara": "Senado",
-   "numero": 91,
-   "fecha": "2026-12-01",
-   "horario": "16:00 a 20:00",
-   "clase": "Ordinaria",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Fácil despacho",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que autoriza erigir un monumento, en la región de Arica y Parinacota, en homenaje a \"La Cantinera\", heroína de la Guerra del Pacífico (Boletín N° 18559-37).",
-     "boletines": [
-      "18559-37"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
+     "detalle": ""
     },
     {
      "orden": 2,
-     "seccion": "Fácil despacho",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.606, sobre composición nutricional de los alimentos y su publicidad, con el objeto de facilitar el acceso a alimentos libres de gluten en establecimientos de comercio y garantizar su inocuidad (Boletín N° 18302-11). Con urgencia calificada de Simple.",
+     "seccion": "Orden del Día",
+     "texto": "Otorga reajuste general de remuneraciones los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica y modifica diversos cuerpos legales. Boletín N° 18940-05.",
      "boletines": [
-      "18302-11"
+      "18940-05"
      ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Simple"
-     }
-    },
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la ley N°20.084, que establece un sistema de responsabilidad de los adolescentes por infracciones a la ley penal, para fortalecer la respuesta sancionatoria frente a conductas consideradas de especial gravedad (Boletín N° 15589-07). Con urgencia calificada de Simple.",
-     "boletines": [
-      "15589-07"
-     ],
-     "detalle": "",
-     "quorum": "L.O.C.",
-     "urgencia": {
-      "tipo": "Simple"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica el decreto ley N° 2.695, de 1979, estableciendo un nuevo procedimiento para la regularización de la posesión de la pequeña propiedad raíz y la constitución del dominio sobre ella, en situaciones de emergencia (Boletín N° 18464-14). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18464-14"
-     ],
-     "detalle": "",
-     "quorum": "L.O.C.",
-     "urgencia": {
-      "tipo": "Suma"
-     }
+     "detalle": "Pendiente en el Senado · Mensaje · Modificaciones del Senado · DISCUSIÓN INMEDIATA"
     },
     {
      "orden": 3,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la ley N°17.336, sobre Propiedad Intelectual, con el objeto de regular las medidas tecnológicas de protección (Boletín N° 14767-03). Con urgencia calificada de Suma.",
-     "boletines": [
-      "14767-03"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante restituyendo la denominación Gobernación Marítima de Chiloé (Boletín N° 18072-02). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18072-02"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 1,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya la adopción de medidas para promover y apoyar las actividades tendientes a valorizar y difundir la reconocida obra del poeta Gonzalo Rojas Pizarro, con motivo de conmemorarse 110 años de su nacimiento. (Boletín N° S 2725-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2725-12"
-    },
-    {
-     "orden": 2,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya la adopción de las medidas que indican para ampliar la cobertura del examen preventivo gratuito de mamografía, con el objeto de fortalecer la detección temprana del cáncer de mama (Boletín N° S 2727-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2727-12"
-    },
-    {
-     "orden": 3,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, presente una iniciativa de ley que contemple un marco normativo integral para el desarrollo sostenible de la industria de data centers en Chile (Boletín N° S 2737-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2737-12"
-    },
-    {
-     "orden": 4,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Adopte las medidas que correspondan para fortalecer la capacidad submarina de la defensa nacional, mediante la implementación de un programa estratégico de reemplazo de los submarinos de mayor antigüedad al servicio de la Armada de Chile (Boletín N° S 2739-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2739-12"
-    },
-    {
-     "orden": 5,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse una agenda legislativa integral con el objeto de fortalecer el proceso de descentralización en el país (Boletín N° S 2743-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2743-12"
-    },
-    {
-     "orden": 6,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, presente las iniciativas legales que correspondan, y adopte las medidas administrativas y presupuestarias necesarias para fortalecer la protección de la salud del personal de las Fuerzas Armadas y de Orden y Seguridad Pública (Boletín N° S 2744-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2744-12"
-    },
-    {
-     "orden": 7,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse la actualización de la Política de Defensa Nacional y de la Política Militar, priorizando la recuperación y modernización de las capacidades disuasivas de las Fuerzas Armadas, el fortalecimiento de la ciberdefensa, la preparación frente a nuevas amenazas y una planificación estratégica de largo plazo que garantice la soberanía, la seguridad dentro de sus límites constitucionales y los intereses permanentes de Chile (Boletín N° S 2767-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2767-12"
-    },
-    {
-     "orden": 8,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, instruya a los Ministerios de Hacienda y de Salud, para que realicen los estudios técnicos, epidemiológicos, económicos y presupuestarios pertinentes, y gestionen, en el marco de la elaboración del siguiente decreto de garantías explícitas en salud (2028-2031), la ampliación de la garantía GES N° 47, \"Salud oral integral de personas de 60 años\" (Boletín N° S 2769-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2769-12"
-    },
-    {
-     "orden": 9,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de acuerdo con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, mandate al Ministerio de Salud y al Ministerio del Medio Ambiente, y a la Corporación Nacional del Cobre de Chile, a adoptar medidas estructurales e intersectoriales ante los hallazgos de contaminación por metales pesados en los establecimientos educacionales de la comuna de Calama (Boletín N° S 2770-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2770-12"
-    },
-    {
-     "orden": 10,
-     "seccion": "Tiempo de votaciones",
-     "texto": "Proyecto de Acuerdo de los Honorables Senadores señoras Gatica, Astudillo, Balladares, Cariola, Cicardini, Flores, Kaiser, Núñez, Órdenes, Sepúlveda y Vodanovic y señores Araya, Bianchi, Calisto, Castro, Espinoza, Flores, Huenchumilla, Ibáñez, Keitel, Kusanovic, Longton, Mirosevic, Moreira, Saavedra, Van Rysselberghe, y Walker, con el que solicitan a Su Excelencia el Presidente de la República que, si lo tiene a bien, impulse la adopción de medidas transitorias y focalizadas para mitigar el impacto del alza de los combustibles en las familias y en las micro, pequeñas y medianas empresas (Boletín N° S 2774-12).",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2774-12"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:28"
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "numero": null,
-   "fecha": "2026-12-01",
-   "horario": "",
-   "clase": "",
-   "fuente": "Tabla Semanal de la Cámara (PDF)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 21.442, que aprueba nueva Ley de Copropiedad Inmobiliaria, a fin de facultar a los administradores de condominios para emitir certificados de residencia. Boletín N° 17737-14.",
-     "boletines": [
-      "17737-14"
-     ],
-     "detalle": "Moción · Modificaciones del Senado · SUMA (10.12.2026) · En tabla: 28.10.2026",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-10"
-     }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 20.898, con el objeto de ampliar el régimen excepcional de regularización de viviendas y actualizar la fecha de su aplicación. Boletín N° 18189-14.",
-     "boletines": [
-      "18189-14"
-     ],
-     "detalle": "Moción · Modificaciones del Senado · SUMA (10.12.2026) · En tabla: 25.11.2026",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-10"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Sanitario, para incorporar entre los servicios de los profesionales que señala, la adopción de acciones para prevenir la infertilidad. Boletín N° 16708-11(S).",
-     "boletines": [
-      "16708-11"
-     ],
-     "detalle": "Moción · 2° trámite constitucional · 2° trámite reglamentario · SIMPLE (25.12.2026) · Informante: Sr. Arroyo (Segundo informe de la C. de Salud) · En tabla: 27.10.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-25"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 20.418, que fija normas sobre información, orientación y prestaciones en materia de regulación de la fertilidad, para promover la información y educación sobre la infertilidad. Boletín N° 16709-11(S).",
-     "boletines": [
-      "16709-11"
-     ],
-     "detalle": "Moción · 2° trámite constitucional · 2° trámite reglamentario · SIMPLE (25.12.2026) · Informante: Sr. Lilayu (Segundo informe de la C. de Salud) · En tabla: 12.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-25"
-     }
-    },
-    {
-     "orden": 5,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 21.020, sobre tenencia responsable de mascotas y animales de compañía, para prohibir y sancionar las carreras de perros. Boletín N° 15387-12.",
-     "boletines": [
-      "15387-12"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · 2° trámite reglamentario · Informante: Sr. Crisóstomo (Segundo informe de la C. de Medio Ambiente) · En tabla: 21.09.2026"
-    },
-    {
-     "orden": 6,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley Nº 20.027, que establece normas para el financiamiento de estudios de educación superior, en materia de cobro de las deudas del Crédito con Aval del Estado. Boletín N° 18228-04.",
-     "boletines": [
-      "18228-04"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sra. Yeomans (Futuro) · En tabla: 22.06.2026 · Nota: la comisión rechaza la idea de legislar"
-    },
-    {
-     "orden": 7,
      "seccion": "Orden del Día",
      "texto": "Modifica la ley N° 20.730, que regula el lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios, para extender su aplicación a los casos que indica y aumentar las sanciones por os incumplimiento. Boletines N 16593-06, 16888-06 y 16988-06, refundidos.",
      "boletines": [
@@ -737,162 +35,34 @@
       "16888-06",
       "16988-06"
      ],
-     "detalle": "Mensaje y mociones · 1er. trámite constitucional · LOC · Informante: Sr. Bianchi (Hacienda) · Nota: rendido informe de la C. de Gobierno · En tabla: 04.05.2026"
-    },
-    {
-     "orden": 8,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la Carta Fundamental para limitar la facultad del Presidente de la República para conceder indultos particulares. Boletín N° 17999-07.",
-     "boletines": [
-      "17999-07"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · 4/7 · Informante: Sra. Fries (Constitución) · En tabla: 02.03.2026 · Nota: la comisión rechaza la idea de legislar"
-    },
-    {
-     "orden": 9,
-     "seccion": "Orden del Día",
-     "texto": "Modifica diversos cuerpos legales para prohibir y sancionar la maternidad subrogada. Boletín N° 17337-07.",
-     "boletines": [
-      "17337-07"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Irarrázaval (De la Familia) · En tabla: 03.08.2026"
-    },
-    {
-     "orden": 10,
-     "seccion": "Orden del Día",
-     "texto": "Introduce la obligación de las empresas productoras de conciertos y eventos musicales masivos en orden a garantizar la adecuada visibilidad del espectáculo a sus asistentes. os Boletines N 18166-24 y 18267-24, refundidos.",
-     "boletines": [
-      "18166-24",
-      "18267-24"
-     ],
-     "detalle": "Mociones · 1er. trámite constitucional · Informante: Sr. Bernales (Cultura) · En tabla: 12.08.2026"
-    },
-    {
-     "orden": 11,
-     "seccion": "Orden del Día",
-     "texto": "Ordena la realización anual y aleatoria de controles de consumo de drogas para el personal de las fuerzas armadas y de orden y seguridad pública. Boletín N° 17709-02.",
-     "boletines": [
-      "17709-02"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Brito (Defensa) · En tabla: 17.08.2026 · Nota: la comisión rechaza la idea de legislar"
-    },
-    {
-     "orden": 12,
-     "seccion": "Orden del Día",
-     "texto": "Modifica cuerpos legales que indica con el objeto de fortalecer la seguridad marítima y pesquera. Boletín N° 18198-15.",
-     "boletines": [
-      "18198-15"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · LOC · Informante: Sr. Guzmán (Pesca) · En tabla: 05.10.2026"
-    },
-    {
-     "orden": 13,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código del Trabajo para resguardar la inembargabilidad de las remuneraciones de los trabajadores ante acciones de cobranza. Boletín N° 18345-13.",
-     "boletines": [
-      "18345-13"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sra. Concha (Educación) · En tabla: 03.11.2026 · Nota: la Comisión rechaza la idea de legislar."
-    },
-    {
-     "orden": 14,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-     "boletines": [
-      "18594-25"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:09"
-  },
-  {
-   "camara": "Senado",
-   "numero": 92,
-   "fecha": "2026-12-02",
-   "horario": "15:00 a 16:00",
-   "clase": "Especial",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Por orden de la señora Presidenta del Senado, y en virtud del acuerdo de Comités adoptado con esta fecha, tengo el honor de citar a Usía a Sesión Especial de la Corporación para el día miércoles 2 de diciembre de 2026, de 15:00 a 16:00 horas, con la finalidad de pronunciarse acerca del oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para nombrar como Consejero del Consejo Directivo del Administrador del Fondo Autónomo de Protección Previsional, al señor Augusto Iglesias Palau, por el período que indica, con informe de la Comisión de Hacienda. (Boletín N° S 2.773-05). Con la urgencia establecida en el párrafo segundo del número 5) del artículo 53 de la Constitución Política de la República.",
-     "boletines": [],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "boletin_senado": "S 2773-05"
-    }
-   ],
-   "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:28"
-  },
-  {
-   "camara": "Senado",
-   "numero": 93,
-   "fecha": "2026-12-02",
-   "horario": "16:00 a 20:00",
-   "clase": "Ordinaria",
-   "fuente": "Senado, Tabla semanal (copiada)",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que establece un beneficio de compensación por la compra de pañales y de medicamentos (Boletín N° 18255-31). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18255-31"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
+     "detalle": "Mensaje y mociones · 1er. trámite constitucional · LOC · SUMA (30.12.2026) · Informante: Sr. Bianchi (Hacienda) · Nota: rendido informe de la C. de Gobierno · En tabla: 04.05.2026",
      "urgencia": {
-      "tipo": "Suma"
+      "tipo": "Suma",
+      "vence": "2026-12-30"
      }
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar (Boletín N° 18389-04). Con urgencia calificada de Suma.",
-     "boletines": [
-      "18389-04"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple",
-     "urgencia": {
-      "tipo": "Suma"
-     }
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.968, que crea los Tribunales de Familia, con el objeto de garantizar el debido proceso en causas relativas a niños, niñas y adolescentes. (Boletín N° 14950-07).",
-     "boletines": [
-      "14950-07"
-     ],
-     "detalle": "",
-     "quorum": "Mayoría Simple"
     },
     {
      "orden": 4,
-     "seccion": "Orden del día",
-     "texto": "Proyecto de ley, en segundo trámite constitucional, que modifica la Ley Orgánica de la Empresa de los Ferrocarriles del Estado, con el objeto de establecer una exención de derechos y tributos municipales por la ejecución de obras ferroviarias y declarar dichas obras como infraestructura ejecutada por el Estado (Boletín N° 18436-15). Con urgencia calificada de Suma.",
+     "seccion": "Orden del Día",
+     "texto": "Sanciona la ocupación de bienes nacionales de uso público mediante instalaciones precarias que sirven de base a la comisión de delitos. Boletines os N 18329-06 y 18349-06, refundidos.",
      "boletines": [
-      "18436-15"
+      "18329-06",
+      "18349-06"
      ],
-     "detalle": "",
-     "quorum": "L.O.C.",
+     "detalle": "Mociones · 1er. trámite constitucional · SIMPLE (01.01.2026) · Informe de la C. de Gobierno · En tabla: 07.09.2026 · Discusión pendiente: · 25.11.2026 y 02.12.2026",
      "urgencia": {
-      "tipo": "Suma"
+      "tipo": "Simple",
+      "vence": "2026-01-01"
      }
     }
    ],
    "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:28"
+   "leido": "2026-12-23T15:07"
   },
   {
    "camara": "Cámara de Diputados",
    "numero": null,
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-22",
    "horario": "",
    "clase": "",
    "fuente": "Tabla Semanal de la Cámara (PDF)",
@@ -900,28 +70,18 @@
     {
      "orden": 1,
      "seccion": "Orden del Día",
-     "texto": "Crea el registro de actos vandálicos e incivilidades. Boletín N° 18341-25.",
-     "boletines": [
-      "18341-25"
-     ],
-     "detalle": "Para cuenta · Mensaje · 1er. trámite constitucional · QC · SUMA (10.12.2026) · Informantes: Sr. Leiva (Seguridad Ciudadana) y Sra. · Weisse (Hacienda)",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-10"
-     }
+     "texto": "Sesión ordinaria de 10:00 a 1 (Sin Acuerdos, Resoluciones ni",
+     "boletines": [],
+     "detalle": "3:00 horas · Incidentes)"
     },
     {
      "orden": 2,
      "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 18.290, de Tránsito, para aumentar las sanciones por no usar sistemas de retención infantil y por trasladar menores de 12 años en asientos delanteros. Boletín N° 16397-15.",
+     "texto": "Reforma al mercado de capitales y financiamiento de la casa propia. Boletín N° 18643-05.",
      "boletines": [
-      "16397-15"
+      "18643-05"
      ],
-     "detalle": "Moción · 1er. trámite constitucional · 2° trámite reglamentario · SIMPLE (02.12.2026) · Informante: Sr. Menchaca (Segundo informe de la C. de OO.PP., Transportes y Telecomunicaciones) · En tabla: 09.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-02"
-     }
+     "detalle": "Pendiente en Sala del Senado · Mensaje · Modificaciones del Senado · SUMA · LOC/QC"
     },
     {
      "orden": 3,
@@ -930,129 +90,80 @@
      "boletines": [
       "18208-25"
      ],
-     "detalle": "Mensaje · 2º trámite constitucional · SIMPLE (16.12.2026) · Informante: Sra. Naveillán (S. Ciudadana) · En tabla: 09.11.2026",
+     "detalle": "Mensaje · 2º trámite constitucional · SUMA (31.12.2026) · Informante: Sra. Naveillán (S. Ciudadana) · En tabla: 09.11.2026",
      "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-16"
+      "tipo": "Suma",
+      "vence": "2026-12-31"
      }
     },
     {
      "orden": 4,
      "seccion": "Orden del Día",
-     "texto": "Fortalece el ejercicio de la responsabilidad parental. Boletín N° 18378-18.",
+     "texto": "Modifica diversos cuerpos legales, con el objeto de fortalecer la institucionalidad ambiental y mejorar su eficiencia. Boletín N° 16552-12.",
      "boletines": [
-      "18378-18"
+      "16552-12"
      ],
-     "detalle": "Mensaje · 1er. trámite constitucional · LOC · SIMPLE (23.12.2026) · Informante: Sr. Celedón (De la Familia) · En tabla: 26.10.2026",
+     "detalle": "Para cuenta · Mensaje · 2ª trámite constitucional · SUMA (31.12.2026) · LOC · Informantes: Sr. Kunstmann (Medio Ambiente) y Sra. · Castillo (Hacienda)",
+     "urgencia": {
+      "tipo": "Suma",
+      "vence": "2026-12-31"
+     }
+    }
+   ],
+   "cargado_por": "bernardo",
+   "leido": "2026-12-23T15:07"
+  },
+  {
+   "camara": "Cámara de Diputados",
+   "numero": null,
+   "fecha": "2026-12-23",
+   "horario": "",
+   "clase": "",
+   "fuente": "Tabla Semanal de la Cámara (PDF)",
+   "puntos": [
+    {
+     "orden": 1,
+     "seccion": "Orden del Día",
+     "texto": "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
+     "boletines": [],
+     "detalle": ":00 a 12:30 · Incidentes)"
+    },
+    {
+     "orden": 2,
+     "seccion": "Orden del Día",
+     "texto": "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
+     "boletines": [],
+     "detalle": "Artículo 10 de la ley N°21.455, Ley Marco de Cambio Climático · 30 minutos"
+    },
+    {
+     "orden": 3,
+     "seccion": "Orden del Día",
+     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
+     "boletines": [
+      "18594-25"
+     ],
+     "detalle": "Moción · 1er. trámite constitucional · SIMPLE (15.01.2027) · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026",
+     "urgencia": {
+      "tipo": "Simple",
+      "vence": "2027-01-15"
+     }
+    },
+    {
+     "orden": 4,
+     "seccion": "Orden del Día",
+     "texto": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01.",
+     "boletines": [
+      "18656-01"
+     ],
+     "detalle": "Moción · 1er. Trámite constitucional · LOC · SIMPLE (23.12.2026) · Informante: Sra. Nuyado (Agricultura) · En tabla: 30.11.2026",
      "urgencia": {
       "tipo": "Simple",
       "vence": "2026-12-23"
      }
-    },
-    {
-     "orden": 5,
-     "seccion": "Orden del Día",
-     "texto": "Sobre protección de los neuroderechos y la integridad mental, y el desarrollo de la investigación y las neurotecnologías. Boletín N° 13828-19(S).",
-     "boletines": [
-      "13828-19"
-     ],
-     "detalle": "Moción · 2° trámite constitucional · LOC · Informe de la C. de Futuro · En tabla: 11.05.2026 · Discusión pendiente (05.10.2026)"
-    },
-    {
-     "orden": 6,
-     "seccion": "Orden del Día",
-     "texto": "Dispone la obligación de publicar en los baños de los lugares de concurrencia de público, un aviso relativo a la prevención y denuncia de la violencia contra la mujer. Boletín N° 13529-34.",
-     "boletines": [
-      "13529-34"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informe de la C. de Mujeres · En tabla: 17.06.2026 · Discusión pendiente (09.09.2026)"
-    },
-    {
-     "orden": 7,
-     "seccion": "Orden del Día",
-     "texto": "Interpreta el artículo 10 del Estatuto Administrativo y el artículo 2° del Estatuto Administrativo para Funcionarios Municipales, en el sentido de que el principio de confianza legítima es aplicable a los empleos a contrata que indica. Boletín N° 17247-13.",
-     "boletines": [
-      "17247-13"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · LOC · Informante: Sr. Cuello (Trabajo) · En tabla: 15.06.2026"
-    },
-    {
-     "orden": 8,
-     "seccion": "Orden del Día",
-     "texto": "Establece medidas para fomentar la concientización y detección temprana del cáncer de tiroides. Boletín N° 17462-11.",
-     "boletines": [
-      "17462-11"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Lilayu (Salud) · En tabla: 03.08.2026"
-    },
-    {
-     "orden": 9,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código del Trabajo para extender la duración del permiso postnatal parental. Boletín N° 17049-13.",
-     "boletines": [
-      "17049-13"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · QC · Informes de las comisiones de Economía y de Trabajo, rendidos · Informante: Sra. Macías (Desarrollo Social) · En tabla: 10.08.2026"
-    },
-    {
-     "orden": 10,
-     "seccion": "Orden del Día",
-     "texto": "Modifica la ley N° 19.253, que establece normas sobre protección, fomento y desarrollo de los indígenas, y crea la Corporación Nacional de Desarrollo Indígena, para restringir las causales de reconocimiento de la calidad de indígena. Boletín N° 16172-17.",
-     "boletines": [
-      "16172-17"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sra. Naveillán (DD.HH. y Pueblos Originarios) · En tabla: 17.08.2026"
-    },
-    {
-     "orden": 11,
-     "seccion": "Orden del Día",
-     "texto": "Sanciona la ocupación de bienes nacionales de uso público mediante instalaciones precarias que sirven de base a la comisión os de delitos. Boletines N 18329-06 y 18349-06, refundidos.",
-     "boletines": [
-      "18329-06",
-      "18349-06"
-     ],
-     "detalle": "Mociones · 1er. trámite constitucional · Informe de la C. de Gobierno · En tabla: 07.09.2026 · Discusión pendiente: 25.11.2026"
-    },
-    {
-     "orden": 12,
-     "seccion": "Orden del Día",
-     "texto": "Modifica diversos cuerpos legales para eliminar la unidad de fomento como sistema de reajustabilidad os en casos que indica. Boletines N 15779-03 y 15787-03, refundidos.",
-     "boletines": [
-      "15779-03",
-      "15787-03"
-     ],
-     "detalle": "Mociones · 1er. trámite constitucional · Informe de la C. de Economía En tabla: 15.09.2025 · Discusión pendiente (20.01.2026)"
-    },
-    {
-     "orden": 13,
-     "seccion": "Orden del Día",
-     "texto": "Reconoce al fútbol amateur como actividad de interés público y establece normas sobre prevención de la violencia, seguridad, responsabilidad y transparencia en esa actividad. Boletín N° 18205-29.",
-     "boletines": [
-      "18205-29"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Carvajal (Deportes) · En tabla: 27.10.2026"
-    },
-    {
-     "orden": 14,
-     "seccion": "Orden del Día",
-     "texto": "Aprueba la \"Enmienda del Artículo VI del Estatuto del Organismo Internacional de Energía Atómica\", aprobada por la Conferencia General del Organismo, celebrada el 1 de octubre de 1999 en Viena, Austria. Boletín N° 18334-10(S).",
-     "boletines": [
-      "18334-10"
-     ],
-     "detalle": "2° trámite constitucional · Informante: Sr. Venegas (RR.EE.) · En tabla: 04.11.2026"
-    },
-    {
-     "orden": 15,
-     "seccion": "Orden del Día",
-     "texto": "Denomina al gimnasio fiscal de Ancud, Gimnasio Fiscal Luis Caco Suárez de Ancud. Boletín Nº 12760-29.",
-     "boletines": [
-      "12760-29"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · Informante: Sr. Briones (Deportes) · En tabla: 11.11.2026"
     }
    ],
    "cargado_por": "bernardo",
-   "leido": "2026-12-01T11:09"
+   "leido": "2026-12-23T15:07"
   }
  ]
 }

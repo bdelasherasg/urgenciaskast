@@ -84,6 +84,19 @@ class Guardado(unittest.TestCase):
             self.assertEqual(len(self.leer(self.cit, 'sesiones')), 1)
             self.assertEqual(len(self.leer(self.res, 'resultados')), 1)
 
+    def test_una_pagina_rechazada_se_reintenta_una_sola_vez(self):
+        for rechazos, salida in ((1, 0), (2, 1)):
+            pedidas = []
+
+            def abrir(url):
+                pedidas.append(url)
+                if pedidas.count(url) <= rechazos and '2026-49' in url:
+                    raise C.LecturaRara('la página respondió 403')
+                return (CITACIONES if 'citaciones' in url else RESULTADOS) if '2026-49' in url else VACIA if 'citaciones' in url else '<h4>Resultados </h4>'
+            with mock.patch.multiple(C, CITACIONES=self.cit, RESULTADOS=self.res), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(C.principal(abrir, dt.date(2026, 12, 2), 0), salida)
+            self.assertEqual(max(pedidas.count(u) for u in pedidas), 2)
+
 
 if __name__ == '__main__':
     unittest.main()

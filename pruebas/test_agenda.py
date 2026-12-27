@@ -93,11 +93,12 @@ class SinSesionesRepetidas(unittest.TestCase):
         rutas = {k: os.path.join(carpeta, k + '.json') for k in ('agenda', 'urgencias', 'citaciones', 'tabla', 'votaciones', 'especiales', 'resultados_senado')}
         with open(rutas['agenda'], 'w', encoding='utf-8') as f:
             json.dump(anterior, f)
-        respaldo = {k: getattr(agenda, k) for k in ('SALIDA', 'URGENCIAS', 'CITACIONES_ASISTIDAS', 'TABLA_SALA', 'VOTACIONES_SALA', 'ESPECIALES', 'RESULTADOS_SENADO')}
+        respaldo = {k: getattr(agenda, k) for k in ('SALIDA', 'URGENCIAS', 'CITACIONES_ASISTIDAS', 'TABLA_SALA', 'VOTACIONES_SALA', 'ESPECIALES', 'RESULTADOS_SENADO', 'CITACIONES_SENADO')}
         respaldo_a = (agenda.A.bajar, agenda.A.hoy_chile, agenda.A.en_paralelo)
         agenda.SALIDA, agenda.URGENCIAS, agenda.CITACIONES_ASISTIDAS = rutas['agenda'], rutas['urgencias'], rutas['citaciones']
         agenda.TABLA_SALA, agenda.VOTACIONES_SALA, agenda.ESPECIALES = rutas['tabla'], rutas['votaciones'], rutas['especiales']
         agenda.RESULTADOS_SENADO = rutas['resultados_senado']
+        agenda.CITACIONES_SENADO = os.path.join(carpeta, 'citaciones_senado.json')
         agenda.A.bajar = lambda url, *a, **k: sala_xml.encode() if 'retornarSesionesXAnno' in url else None
         agenda.A.hoy_chile = lambda: dt.date(2026, 11, 26)
         agenda.A.en_paralelo = lambda *a, **k: {}

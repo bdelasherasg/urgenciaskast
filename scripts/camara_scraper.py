@@ -152,7 +152,14 @@ def principal(abrir=abrir, hoy=None, pausa=PAUSA):
                 time.sleep(pausa)
             paginas += 1
             anno, semana, _ = (hoy + dt.timedelta(days=d)).isocalendar()
-            salida.append(parse(abrir(f'{BASE}{pagina}?prmSemana={anno}-{semana:02d}')))
+            url = f'{BASE}{pagina}?prmSemana={anno}-{semana:02d}'
+            try:
+                html = abrir(url)
+            except Exception as e:  # noqa: BLE001  camara.cl rechaza algunas lecturas y acepta la siguiente
+                print(f'{url}: {e}. Se reintenta una vez.', file=sys.stderr, flush=True)
+                time.sleep(pausa * 6)
+                html = abrir(url)
+            salida.append(parse(html))
         return salida
 
     def citaciones():
