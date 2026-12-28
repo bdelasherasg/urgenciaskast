@@ -212,7 +212,8 @@ export async function leerTodo({ chrome, copias, hoy, publicados = [], agenda = 
 
   async function desdePagina(url) {
     if (new URL(url).origin !== origen) {
-      await chrome.abrir(url);
+      // La lista de movimientos es demasiado pesada para abrirla en la ventana.
+      await chrome.abrir(url.includes('?fecha=') ? SENADO + 'appsenado/index.php?mo=comisiones&ac=ultimas_sesiones' : url);
       origen = new URL(url).origin;
       await esperar(pausa);
     }
@@ -243,8 +244,16 @@ export async function leerTodo({ chrome, copias, hoy, publicados = [], agenda = 
   let citas = await senado('senado-citaciones.html.txt', 'appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1', /Citaciones por Fecha\s*<\/h2>/);
   await senado('senado-ultimas-sesiones.html.txt', 'appsenado/index.php?mo=comisiones&ac=ultimas_sesiones', /<header class="shadow">/);
   await senado('senado-plazos.html.txt', 'appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones', /Plazos de Indicaciones\s*<\/h2>/);
-  const movidos = urlFecha(desdeCuando(copias, hoy));
-  if (await leer('senado-movimientos.xml', movidos, desdePagina, (t) => /<\/proyectos>\s*$/.test(t))) copias.olvidar((url) => url.includes('?fecha=') && url !== movidos);
+  // El Senado corta las listas que tarda más de 30 segundos en armar (unos 10 días): si no llega, se pide la mitad del período.
+  const desde = desdeCuando(copias, hoy);
+  for (let dias = (Date.parse(hoy) - Date.parse(desde)) / 864e5; ; dias = Math.floor(dias / 2)) {
+    const dia = sumarDias(hoy, -dias), url = urlFecha(dia);
+    const llego = await leer('senado-movimientos.xml', url, desdePagina, (t) => /<\/proyectos>\s*$/.test(t), false);
+    if (llego) copias.olvidar((u) => u.includes('?fecha=') && u !== url);
+    if (llego && dia !== desde) errores.push(`Movimientos del Senado: la lista desde el ${desde} no llegó; faltan los anteriores al ${dia}`);
+    if (!llego && !dias) errores.push('Movimientos del Senado: no llegó ninguna lista');
+    if (llego || !dias) break;
+  }
 
   // 3. Cámara: citaciones (semana actual y siguiente) y resultados (anterior y actual).
   for (const [pagina, titulo, dias] of [['citaciones', 'Citaciones', [0, 7]], ['resultados', 'Resultados', [-7, 0]]]) {

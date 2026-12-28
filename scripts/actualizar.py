@@ -459,8 +459,8 @@ def principal():
     proyectos = []
     for b in lista:
         p = detalles.get(b)
-        if not p:
-            continue
+        if not p or any(x['boletin'] == p['boletin'] for x in proyectos):
+            continue   # sin respuesta, o el mismo proyecto citado también con otra terminación (18314-26 por 18314-07)
         if p['urgencia_actual'] not in NIVELES:
             continue
         if not en_congreso(p):

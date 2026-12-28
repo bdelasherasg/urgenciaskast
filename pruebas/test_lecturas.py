@@ -108,6 +108,11 @@ class Urgencias(ConCopias):
         self.assertEqual(d['senado_al'], RECIENTE)      # la lectura más antigua, no la hora de esta ejecución
         self.assertEqual(d['conservados_sin_respuesta'], 0)
 
+    def test_un_boletin_citado_con_otra_terminacion_no_duplica_el_proyecto(self):
+        self.ficha('18003-07')
+        with mock.patch.object(A, 'candidatos', lambda: ['18003-07', '18003-26']):
+            self.assertEqual([p['boletin'] for p in self.correr()[0]['proyectos']], ['18003-07'])
+
     def test_proyecto_sin_respuesta_se_conserva_y_el_aviso_sigue(self):
         self.ficha('18001-07')
         self.ficha('18002-07', urgencia='', leido=VIEJA)   # una copia vieja no confirma nada

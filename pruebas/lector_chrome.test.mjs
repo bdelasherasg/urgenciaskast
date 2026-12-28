@@ -61,6 +61,15 @@ test('pide los movimientos desde la última lectura y guarda una sola lista', as
   assert.deepEqual(Object.keys(copias.indice).filter((u) => u.includes('fecha=')).map((u) => u.split('=')[1]), ['28/12/2026']);
 });
 
+test('si la lista de movimientos no llega, pide la mitad del período y avisa', async (t) => {
+  const copias = abrirCopias(carpeta(t));
+  const errores = await leer(chromeFalso({ 'fecha=08/12': 'error', 'fecha=18/12': `<proyectos>${ficha('18003-07')}</proyectos>` }), copias);
+  assert.match(errores.join(), /faltan los anteriores al 2026-12-18/);
+  assert.equal(errores.length, 1);
+  assert.ok(copias.indice[urlFicha('18003-07')]);
+  assert.match((await leer(chromeFalso({ 'fecha=': 'error' }), abrirCopias(carpeta(t)))).join(), /no llegó ninguna lista/);
+});
+
 test('una lectura vacía conserva la copia anterior y da error', async (t) => {
   const d = carpeta(t), copias = abrirCopias(d), url = urlFicha('18001-07'), leido = '2026-12-27T19:31-03:00';
   copias.guardar(url, 'ficha-18001.xml', Buffer.from('anterior'), leido);
