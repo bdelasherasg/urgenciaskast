@@ -8,6 +8,8 @@ sin iniciar sesión y con 5 segundos entre cada una. Si aparece una verificació
 
 Solo copia lo que dice la página. Si una lectura viene vacía o con una forma inesperada, conserva el archivo anterior y
 termina con error. Scrapling se instala fuera del repositorio (ver README); las funciones de lectura no lo necesitan.
+
+Con --copias no abre ningún navegador: usa las páginas que scripts/lector_chrome.mjs dejó en data/lecturas/.
 """
 import datetime as dt
 import json
@@ -139,10 +141,27 @@ def abrir(url):
     return r.html_content
 
 
-def principal(abrir=abrir, hoy=None, pausa=PAUSA):
+def principal(abrir=abrir, hoy=None, pausa=PAUSA, copias=False):
     hoy = hoy or A.hoy_chile()
     ahora = A.ahora_chile().replace(tzinfo=None).isoformat(timespec='minutes')
-    paginas = 0
+    paginas, horas = 0, []
+
+    def abrir_copia(url):
+        datos, leido = A.copia(url)
+        if not datos:
+            raise LecturaRara('no hay una copia reciente en data/lecturas/')
+        horas.append(leido[:16])
+        return G.texto(datos)
+
+    if copias:
+        abrir, pausa = abrir_copia, 0
+
+    def hora_nueva(anterior):
+        """Hora real de lectura, o None si el archivo ya tiene algo igual o más nuevo (por ejemplo, cargado en el panel)."""
+        if not copias:
+            return ahora
+        leido = min(horas[-2:])   # cada archivo sale de dos páginas
+        return leido if leido > str(anterior or '')[:16] else None
 
     def leer(pagina, dias, parse):
         nonlocal paginas
@@ -166,10 +185,14 @@ def principal(abrir=abrir, hoy=None, pausa=PAUSA):
         nuevas = [c for p in leer('citaciones_semana.aspx', (0, 7), parse_citaciones) for c in p]
         if not nuevas:
             raise LecturaRara('las dos semanas vienen vacías')
-        todas = agregar(nuevas, G.leer_json(CITACIONES, {}).get('sesiones', []), {c['fecha'] for c in nuevas},
+        previo = G.leer_json(CITACIONES, {})
+        leido = hora_nueva(previo.get('leido'))
+        if not leido:
+            return len(nuevas), len(previo['sesiones'])
+        todas = agregar(nuevas, previo.get('sesiones', []), {c['fecha'] for c in nuevas},
                         (hoy - dt.timedelta(days=DIAS_CITACIONES)).isoformat())
         todas.sort(key=lambda c: (c['fecha'], c['horario'], c['organo']))
-        guardar(CITACIONES, {'leido': ahora, 'fuente': BASE + 'citaciones_todas.aspx', 'cargado_por': 'scraper', 'sesiones': todas})
+        guardar(CITACIONES, {'leido': leido, 'fuente': BASE + 'citaciones_todas.aspx', 'cargado_por': 'scraper', 'sesiones': todas})
         return len(nuevas), len(todas)
 
     def resultados():
@@ -177,10 +200,17 @@ def principal(abrir=abrir, hoy=None, pausa=PAUSA):
         nuevos = [r for _, rs in leidas for r in rs]
         if not nuevos:
             raise LecturaRara('las dos semanas vienen sin resultados de proyectos')
-        todos = agregar(nuevos, G.leer_json(RESULTADOS, {}).get('resultados', []), {s['fecha'] for ss, _ in leidas for s in ss},
+        previo = G.leer_json(RESULTADOS, {})
+        previa = str(previo.get('actualizado') or '')[:16]
+        if previa and previo.get('cargado_por') != 'scraper':   # el panel anota esta hora en UTC
+            previa = dt.datetime.fromisoformat(previa + '+00:00').astimezone(A.ZONA_CHILE).isoformat()[:16]
+        leido = hora_nueva(previa)
+        if not leido:
+            return len(nuevos), len(previo['resultados'])
+        todos = agregar(nuevos, previo.get('resultados', []), {s['fecha'] for ss, _ in leidas for s in ss},
                         (hoy - dt.timedelta(days=DIAS_RESULTADOS)).isoformat())
         todos.sort(key=lambda r: (r['fecha'], r['hora']), reverse=True)
-        guardar(RESULTADOS, {'actualizado': ahora, 'fuente': 'Cámara de Diputadas y Diputados, resultados de comisiones (camara.cl)',
+        guardar(RESULTADOS, {'actualizado': leido, 'fuente': 'Cámara de Diputadas y Diputados, resultados de comisiones (camara.cl)',
                              'cargado_por': 'scraper', 'resultados': todos})
         return len(nuevos), len(todos)
 
@@ -195,4 +225,4 @@ def principal(abrir=abrir, hoy=None, pausa=PAUSA):
 
 
 if __name__ == '__main__':
-    sys.exit(principal())
+    sys.exit(principal(copias='--copias' in sys.argv))

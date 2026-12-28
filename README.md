@@ -72,6 +72,22 @@ SCRAPLING_EXECUTABLE_PATH=/opt/pw-browsers/chromium ~/venvs/scrapling/bin/python
 
 La carga manual en el panel, descrita a continuación, queda como respaldo.
 
+## Lector de Chrome: páginas que rechazan la lectura simple
+
+El Senado y la Cámara rechazan las consultas de GitHub. `scripts/lector_chrome.mjs` abre Chrome normal en un computador con Windows, con un perfil propio y sin iniciar sesión, lee las páginas públicas con 5 segundos entre cada una y guarda las respuestas originales en `data/lecturas/`. No las interpreta. Necesita Node 22 o posterior; no tiene dependencias.
+
+```bash
+node scripts/lector_chrome.mjs           # lee y guarda
+node scripts/lector_chrome.mjs --subir   # además actualiza el clon y sube a main solo data/lecturas/
+```
+
+- `data/lecturas/indice.json`: por cada dirección, `{"archivo", "leido"}`, con la hora real de lectura en Chile. Las copias de más de 22 días se borran.
+- Lee el portal de urgencias, las sesiones, citaciones, últimas sesiones, plazos y movimientos del Senado, las citaciones y resultados de la Cámara, y las fichas de los proyectos publicados, con urgencia, citados o con movimiento. La lista de movimientos del Senado trae todo lo ocurrido desde la fecha pedida, así que basta pedir la de la última lectura. Que un proyecto falte en el portal no significa que perdió la urgencia: lo decide su ficha.
+- Una página rechazada se reintenta una vez, 30 segundos después; tras tres seguidas se deja ese sitio. Si viene vacía o rara, queda la copia anterior y el programa termina con error. Nunca responde un captcha.
+- En la nube, `bajar()` (`scripts/actualizar.py`) usa la copia si la consulta directa falla y la copia tiene menos de 4 días. `scripts/camara_scraper.py --copias` hace lo mismo con la Cámara. `senado_al` y «consultado» muestran la hora de la copia. Entre una copia y lo cargado en el panel, vale lo más reciente.
+
+Pruebas: `node --test pruebas/lector_chrome.test.mjs`.
+
 ## Citaciones de la Cámara: carga semanal en el panel
 
 El sitio de la Cámara de Diputados responde 403 (Forbidden) a las lecturas automáticas desde GitHub Actions, así que `scripts/agenda.py` no lo consulta: usa el archivo `data/citaciones_camara.json`, que escribe el panel de revisión (sección «Citaciones Cámara») cuando una persona pega allí la página semanal de citaciones de camara.cl. Formato:

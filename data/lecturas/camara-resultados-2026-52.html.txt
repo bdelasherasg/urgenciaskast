@@ -1,0 +1,1427 @@
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-CL">
+
+<head>
+    <!-- inicio metatags-->
+    <title>Honorable Cámara de Diputadas y Diputados - Chile</title>
+    <meta name="robots" content="index, follow">
+    <meta charset="utf-8">
+    <meta name="description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="og:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <!-- utiles -->
+    <link rel="canonical" href="https://www.camara.cl">
+    <meta name="robots" content="noodp,noydir">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+    <!-- Meta tags Twitter-->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:site" content="https://www.camara.cl">
+    <meta property="twitter:title" content="Honorable Cámara de Diputadas y Diputados">
+    <meta property="twitter:description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="twitter:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <meta property="twitter:url" content="">
+    <!-- Fin Meta tags Twitter-->
+
+    <!-- Meta tags FB  -->
+    <meta property="og:title" content="Honorable Cámara de Diputadas y Diputados">
+    
+    <meta property="og:description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="og:type" content="Article">
+    <meta property="og:url" content="https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52">
+    <meta property="og:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <!-- Fin Meta tags FB  -->
+    <!-- fin metatags-->
+    <!-- inicio hojas de estilo-->
+
+    <link type="text/css" rel="stylesheet" href="/css/reset.css" />
+    <link type="text/css" rel="stylesheet" href="/css/global.css" />
+    <link type="text/css" rel="stylesheet" href="/css/menu.css" />
+    <link type="text/css" rel="stylesheet" href="/css/fontAwesome/css/all.css" />
+    <link type="text/css" rel="stylesheet" href="/css/font-awesome.css" />
+    
+
+    
+    <link type="text/css" rel="stylesheet" href="/css/articulo.css">
+    <link type="text/css" rel="stylesheet" href="/css/style.css">
+    <link type="text/css" rel="stylesheet" href="/css/responsive-tabs.css">
+
+
+    <!-- fin hojas de estilo-->
+
+    <!-- inicio javascripts-->
+    <link href="/js-local/jquery/plugins/colorbox/example1/colorbox.css" rel="stylesheet" type="text/css" />
+    <script src="/js-local/jquery/jquery.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/lib/jquery-ui.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/jquery-migrate-1.2.1.min.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/jquery.slimscroll/jquery.slimscroll.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/jquery.bxslider/jquery.bxslider.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/totop/jquery.ui.totop.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/totop/easing.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/menu_acordeon/menu.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/datepicker/js/i18n/ui.datepicker-es.js" type="text/javascript"></script>
+    <link href="/js-local/jquery/plugins/datepicker/css/ui-lightness/jquery-ui-1.8.16.custom.css" rel="stylesheet" type="text/css" />
+
+    <script src="/js-local/excel/table2excel.js"></script>
+
+    
+    
+        
+    
+
+    <!-- fin javascripts-->
+
+
+    <style type="text/css">
+        .menu li a.selected, .menu-top li a.selected {
+            background: #f04c56;
+            color: #fff;
+        }
+    </style>
+
+    <!--Fin Estilos para marcar botones en Header-->
+
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-34027487-5', 'auto');
+        ga('send', 'pageview');
+
+    </script>
+</head>
+
+
+
+
+
+<body class="bodysite">
+
+    <script>
+        function report() {
+            var frame_top = $('#miIframe').contents().find('body').scrollTop();
+            alert(frame_top);
+        }
+    </script>
+
+    <!-- inicio header-->
+    <script>
+        $(window).scroll(function () {
+            if ($(this).scrollTop() > 1) {
+                $('#header').addClass("sticky");
+            }
+            else {
+                $('#header').removeClass("sticky");
+            }
+        });
+    </script>
+
+
+
+
+    <header id="header" class="grid-12">
+        <div class="auxi">
+            
+            <h1 id="logo" class="aleft">
+                <a target="_top" href="/index.aspx">
+                    <img src="/img/logo_blanco2.png" width="73" height="73" alt="Volver a la Portada del sitio" /></a>
+                <span><span>CÁMARA DE</span>DIPUTADAS Y DIPUTADOS</span>
+            </h1>
+
+            <!--Inicio Botón Responsive-->
+            <div id="button" class="ui-state-default ui-corner-all responsiveBtn">
+                <div class="colBtn">
+                    <div id="button2" class="con">
+                        <div class="bar top"></div>
+                        <div class="bar middle"></div>
+                        <div class="bar bottom"></div>
+                    </div>
+                </div>
+            </div>
+			<script>
+                $(function () {
+                    $("#button").click(function () {
+                        $("#effect").toggleClass("show", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#button").click(function () {
+                        $("#button2").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonA").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button3").toggleClass("open", 1000);
+                        $("#buttonA").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonB").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button4").toggleClass("open", 1000);
+                        $("#buttonB").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonC").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button5").toggleClass("open", 1000);
+                        $("#buttonC").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonD").click(function () {
+                        $("#button6").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonE").click(function () {
+                        $("#button7").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonF").click(function () {
+                        $("#button8").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#btnFiscalizacion").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button9").toggleClass("open", 1000);
+                        $("#btnFiscalizacion").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#buttonCentroPrensa").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#buttonCentroPrensa").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#buttonTransparencia").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#buttonTransparencia").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $('.cbp-hrsub').mouseleave(function (e) {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+                    });
+                });
+            </script>
+
+            <!--Fin Botón Responsive-->
+
+            <div class="head aright">
+                <ul class="menu-top">
+                    <li><a href="/index.aspx" id="btnInicio" class="first transition"><i class="fa fa-home"></i>Inicio</a></li>
+                    <li><a href="/mapa_del_sitio.aspx" id="btnMapa" class="transition">Mapa del sitio</a></li>
+                    <li><a href="/formacion_ciudadana/glosario.aspx" id="btnGlosario" class="transition">Glosario</a></li>
+                    <li><a href="/formacion_ciudadana/faq.aspx" id="btnPreguntas" class="transition">Preguntas Frecuentes</a></li>
+                    <li><a href="/camara/formulario_contacto.aspx" id="btnContacto" class="transition">Contáctenos</a></li>
+                    <li><a href="/camara/visita.aspx" id="btnVisitas" class="transition">Visitas</a></li>
+                </ul>
+                <span class="separa"></span>
+
+                <div class="aright">
+                    <a href="/prensa/television.aspx" class="icono"><span>Canal CDTV</span></a>
+                    <a href="/prensa/radio.aspx" class="icono"><span>Radio</span></a>
+                    <a href="https://www.youtube.com/channel/UCYd5k2TyOyOmUJNx0SH17KA" class="icono social" target="_blank" title="Síguenos en Youtube"><i class="fa fa-youtube fa-2x"></i></a>
+                    <a href="https://x.com/Camara_cl" class="icono social" target="_blank" title="Síguenos en X"><i class="fa fa-x-twitter fa-2x"></i></a>
+                    <a href="https://www.facebook.com/CamaradeDiputadosdeChile" class="icono social" target="_blank" title="Síguenos en Facebook"><i class="fa fa-facebook-square fa-2x"></i></a>
+                    <a href="https://www.instagram.com/diputadasydiputadoscl/" class="icono social" target="_blank" title="Síguenos en Instagram"><i class="fa fa-instagram fa-2x"></i></a>
+                    <a href="https://www.flickr.com/photos/camaradediputadosdechile/" target="_blank" class="icono social" title="Síguenos en Flickr"><i class="fa fa-flickr fa-2x"></i></a>
+
+                    <div class="box-search">
+                        <form id="formBuscar">
+                            <input type="text" id="search_texto" name="search_texto" class="search" aria-label="Buscar en el sitio" placeholder="Buscar en el sitio" onclick="this.value = ''; return false;" />
+                            <button type="submit" class="boton-search fa fa-search" aria-label="Buscar" title="Buscar" onclick="formBuscar.action='/buscador.aspx'   ;formBuscar.submit()"></button>
+                        </form>
+                    </div>
+
+                    <span class="separa"></span>
+                </div>
+
+                <span class="separa"></span>
+            </div>
+
+            <span class="separa"></span>
+
+        </div>
+        <div class="toggler">
+            <div id="effect" class="newClass ui-corner-all box-menu">
+                <div class="logo-resp">
+                    <a href="/index.aspx" target="_top" class="logo-sm aleft">
+                        <img width="73" height="73" alt="Cámara de Diputados de Chile" src="/img/logo_blanco2.png"></a>
+                </div>
+                <div class="head-responsive aleft">
+                    <div class="auxi-responsive">
+                        <ul class="menu-top">
+                            <li><a href="/index.aspx" class="transition">Inicio</a></li>
+                            <li><a href="/mapa_del_sitio.aspx" class="transition">Mapa del sitio</a></li>
+                            <li><a href="/formacion_ciudadana/glosario.aspx" class="transition">Glosario</a></li>
+                            <li><a href="/formacion_ciudadana/faq.aspx" class="transition">Preguntas Frecuentes</a></li>
+                            <li><a href="/camara/formulario_contacto.aspx" class="transition">Contáctenos</a></li>
+                            <li><a href="/camara/visita.aspx" class="transition">Visitas</a></li>
+                        </ul>
+                        <span class="separa"></span>
+                        <a href="/prensa/television.aspx" class="icono"><i class="fa fa-play-circle-o fa-2x"></i><span>Canal de TV</span></a>
+                        <a href="/camara/site/edic/base/port/radio.html" class="icono"><i class="fa fa-volume-down fa-2x"></i><span>Radio</span></a>
+
+                        <div class="box-search">
+                            <input type="text" id="search_texto_responsive" name="search_texto_responsive" class="search" aria-label="Buscar en el sitio" placeholder="Buscar en el sitio" onclick="this.value = ''; return false;" />
+                            <button type="submit" class="boton-search fa fa-search" aria-label="Buscar"></button>
+                        </div>
+                        <span class="separa"></span>
+                    </div>
+                    <span class="separa"></span>
+                </div>
+
+                <nav id="cbp-hrmenu" class="menu-principal cbp-hrmenu">
+                    <ul class="menu">
+                        <li><a href="javascript:void(0);" id="buttonA" target="_top" class="first selected">Actividad Legislativa <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn" id="t1">
+                                <div id="button3" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-actividad-legislativa">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de ley</a></li>
+                                            <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Leyes Publicadas</a></li>
+                                            <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Sala de Sesiones</a></li>
+                                            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                            <li><a href="/sala/default.aspx" target="_blank">Trabajo en Sala</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <!--Ejemplo de rotulo con link-->
+                                            <h4><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de Ley</a></h4>
+                                            <article>
+                                                <span>Destacado</span>
+                                                <h5>
+                                                    Proyecto que crea el Registro de Deudores de Pensiones Alimenticias</h5>
+                                                <br />
+                                                <div style="text-align: justify;">
+                                                    <h5>
+                                                        Se debate en la Cámara el proyecto de ley que modifica la ley Nº14.908, Sobre abandono de familia y pago de pensiones alimenticias, y crea el Registro Nacional de Deudores de Pensiones de Alimentos. La propuesta presentada por el Ejecutivo facilita y mejora el sistema de pago de pensiones alimenticias y promueve el interés superior de niñas, niños y adolescentes, así como el principio de corresponsabilidad.</h5>
+                                                </div>
+                                                <br />
+                                                <h5>N° Boletín:
+                                                <a href="/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=14654&prmBOLETIN=14077-18">14077-18</a>
+                                                </h5>
+                                                <div class="separa"></div>
+                                            </article>
+
+                                            <a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx" class="ver-menu">Ver todos los proyectos<i class="fa fa-angle-right"></i></a>
+                                            <ul>
+                                                <li><a href="/legislacion/ProyectosDeLey/leyes_promulgadas.aspx">Leyes Publicadas</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></h4>
+                                            <ul>
+                                                <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx#marca">Comisiones Legislativas</a></li>
+                                                <li><a href="/legislacion/comisiones/citaciones_todas.aspx">Citaciones</a></li>
+                                                <li><a href="/legislacion/comisiones/resultados_todos.aspx">Resultados</a></li>
+                                            </ul>
+                                            <a href="/legislacion/comisiones/comisiones_permanentes.aspx" class="ver-menu">Ver todas las comisiones<i class="fa fa-angle-right"></i></a>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4 style="line-height: 2em; font-size: 14px;">Sesiones de Sala</h4>
+                                            <ul>
+                                                <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                                <li><a href="/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL" target="_blank">Tabla Semanal</a></li>
+                                                <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                                <li><a href="/legislacion/sesiones_sala/sesiones_sala.aspx">Sesiones de Sala</a></li>
+                                            </ul>
+                                            <a href="/sala/default.aspx" class="ver-menu" target="_blank">Trabajo en Sala<i class="fa fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!--FIN Contenido desplegable-->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="btnFiscalizacion" target="_top">Actividad Fiscalizadora <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button9" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-fiscalizacion">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/fiscalizacion/acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                                            <li><a href="/fiscalizacion/oficios_fiscalizacion/oficiosarticulo52.aspx">Oficios de Fiscalización Artículo 52</a></li>
+                                            <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx">Comisiones Investigadoras</a></li>
+                                            <li><a href="/fiscalizacion/interpelaciones/interpelaciones.aspx">Interpelaciones</a></li>
+                                            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                            <li><a href="fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e información</a></li>
+                                            <li><a href="/fiscalizacion/acusaciones_constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <h4><a>Actividad fiscalizadora</a></h4>
+                                            <ul>
+                                                <li><a href="/fiscalizacion/Acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                                                <li><a href="/fiscalizacion/oficios_fiscalizacion/oficiosarticulo52.aspx">Oficios de Fiscalización Artículo 52</a></li>
+                                                <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx#marca">Comisiones Investigadoras</a></li>
+                                                <li><a href="/fiscalizacion/Interpelaciones/Interpelaciones.aspx">Interpelaciones</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4><a>Otras Actividades</a></h4>
+                                            <ul>
+                                                <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                                <li><a href="/fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e informaciones</a></li>
+                                                <li><a href="/fiscalizacion/Acusaciones_Constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="buttonB" target="_top">Diputadas(os) <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button4" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-diputados">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                            <li><a href="/diputados/diputados.aspx">Diputadas y Diputados</a></li>
+                                            <li><a href="/diputados/partidos_politicos.aspx">Partidos Políticos</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                            <li><a href="/transparencia/transparencia_activa.aspx">Transparencia</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-4">
+                                            <div class="col grid-5">
+                                                <a href="/diputados/detalle/mociones.aspx?prmID=1009">
+                                                    <img src="/img.aspx?prmId=GRCL1009" width="147" height="152" alt="Foto de Jorge Alessandri Vergara" /></a>
+                                            </div>
+                                            <div class="col grid-6">
+                                                <span class="frase" style="display: none;">"Trabajaremos como Mesa, poniendo a Chile y a su pueblo como norte y referente de nuestras acciones. Poniendo el bienestar del país por sobre cualquier punto de vista o cualquier sesgo"</span>
+                                                <h5><a href="/diputados/detalle/mociones.aspx?prmID=1009">Jorge Alessandri Vergara</a></h5>
+                                                <p>
+                                                    Presidente de la Cámara de Diputadas y Diputados
+                                                     
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <ul>
+                                                <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                                <li><a href="/diputados/diputados.aspx#mostrarDiputados">Diputadas y Diputados</a></li>
+                                                <li><a href="/diputados/partidos_politicos.aspx">Partidos Políticos</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                                <li><a href="/transparencia/transparencia_activa.aspx">Transparencia</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <a href="/diputados/diputados.aspx#mostrarDiputados" class="ver-menu">Ver más información de las Diputadas y los Diputados<i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--FIN Contenido desplegable-->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="buttonC" target="_top">Acerca de la Cámara <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button5" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-diputados2">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/camara/acerca_de_la_camara.aspx">Organización y Autoridades</a></li>
+                                            <li><a href="/camara/portada_historia.aspx">Historia</a></li>
+                                            <li><a href="/camara/informacion_ciudadana.aspx">Información Ciudadana</a></li>
+                                            <li><a href="/camara/leyes_normas.aspx">Leyes y Normas</a></li>
+                                            <li><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/acerca_de_la_camara.aspx">Organización y Autoridades</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                                <li><a href="/camara/autoridades_administrativas.aspx">Autoridades Administrativas</a></li>
+                                                <li><a href="/diputados/diputados.aspx#mostrarDiputados">Diputadas y Diputados</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/portada_historia.aspx">Historia</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/historia_congreso_nacional.aspx">Congreso Nacional</a></li>
+                                                <li><a href="/camara/historia_camara_de_diputados.aspx#mostrarDiputados">Cámara de Diputadas y Diputados</a></li>
+                                                <li><a href="/camara/galeria_historica.aspx">Galería Histórica</a></li>
+                                                <li><a href="/camara/archivo_historico.aspx">Archivo Histórico</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/informacion_ciudadana.aspx">Información Ciudadana</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idMultiverso">Multiverso</a></li>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idMaterialDescargable">Material Descargable</a></li>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idGlosarioLegislativo">Glosario Legislativo</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/leyes_normas.aspx">Leyes y Normas</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/leyes_normas.aspx">Leyes y Normas que rigen a la Cámara de Diputadas y Diputados</a></li>
+                                            </ul>
+                                            <h4><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/formulario_contacto.aspx">Formulario de contacto</a></li>
+                                                <li><a href="/camara/visita.aspx">Visitas</a></li>
+                                            </ul>
+                                            <p>
+                                                Teléfonos:<br>
+                                                (56-32) 250 5000<br>
+                                                (56-2) 2674 7800
+                                            </p>
+                                        </div>
+                                        <a href="/camara/acerca_de_la_camara.aspx" class="ver-menu">Ver más información sobre la Cámara<i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+                        <li>
+                            <a href="javascript:void(0)" id="buttonCentroPrensa" target="_top">Centro de Prensa<i class="fa fa-caret-down"></i></a>
+
+                            <div class="colBtn">
+                                <div id="button6" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-centroprensa">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            
+                                            <li><a href="/prensa/prensa_cms.aspx">Prensa</a></li>
+                                            <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                                            <li><a href="/prensa/radio.aspx">Radio Cámara</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3 ">
+                                            <h4><a>Centro de Prensa</a></h4>
+                                            <ul>
+                                                
+                                                <li><a href="/prensa/prensa_cms.aspx">Prensa</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/prensa/radio.aspx">Radio</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+
+
+                        <li>
+                            
+                            <a href="javascript:void(0)" id="buttonTransparencia" target="_top">Transparencia<i class="fa fa-caret-down"></i></a>
+
+                            <div class="colBtn">
+                                <div id="button7" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-transparencia">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                                            <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                                            <li><a href="/transparencia/ley_de_lobby.aspx">Ley del Lobby</a></li>
+                                            <li><a href="/transparencia/FormularioinfLeyTransparencia.aspx">Solicitud de Información Ley de Transparencia</a></li>
+                                            <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <h4>Transparencia</h4>
+                                            <ul>
+                                                <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/ley_de_lobby.aspx">Ley de Lobby</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/datosAbiertos.aspx">Datos Abiertos</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+                    </ul>
+                    <!--Inicializar plugin .superfish()-->
+                    <script src="/js-local/jquery/plugins/HorizontalDropDownMenu/cbpHorizontalMenu.js"></script>
+                    <script>
+                        $(function () {
+                            cbpHorizontalMenu.init();
+                        });
+                    </script>
+                    <span class="separa"></span>
+                </nav>
+
+                <span class="separa"></span>
+            </div>
+        </div>
+
+        <span class="separa"></span>
+    </header>
+    <!-- fin header-->
+
+    <!-- inicio contenido-->
+    <div id="main" class="grid-12">
+
+        
+    <div class="box-menu-seccion">
+        <ul class="menu-port-int">
+            <li><a href="../ProyectosDeLey/leyes_promulgadas.aspx" id="ContentPlaceHolder1_btnLeyPromulgadas">Leyes Promulgadas</a></li>
+            <li><a href="../ProyectosDeLey/proyectos_ley.aspx" id="ContentPlaceHolder1_btnPley">Proyectos de Ley</a></li>
+            <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx" id="ContentPlaceHolder1_btnComisiones">Comisiones</a></li>
+            <li><a href="/legislacion/sesiones_sala/sesiones_sala.aspx" id="ContentPlaceHolder1_btnSala">Sesiones de Sala</a></li>    
+            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx" id="ContentPlaceHolder1_btnResoluciones">Resoluciones</a></li>
+            <li><a href="/sala/default.aspx" id="ContentPlaceHolder1_A1" target="_blank">Trabajo en Sala</a></li>
+        </ul>
+        <div class="separa"></div>
+    </div>
+    
+    <form method="post" action="./resultados_semana.aspx?prmSemana=2026-52" id="ctl00">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="4662F245" />
+</div>
+        <div class="auxi">           
+            <div class="top-tabs-sesiones">
+                <h4>Resultados Semana del 21 al 23 de diciembre de 2026</h4>
+                <a href="comisiones_permanentes.aspx" class="volver fa fa-chevron-circle-left"><span style="float: right; cursor: pointer; color: rgb(41, 104, 155); font-weight: bold;">Volver</span></a>
+                <div class="separa"></div>
+            </div>
+
+            
+                    <article class="grid-12 citaciones">
+                        <p class="fecha">LUNES, 21 DE DICIEMBRE DE 2026 </p>
+                        <div class="table-responsive">
+                            <table class="tabla">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><p>Comisión</p></th>
+                                        <th scope="col"><p>Horario </p></th>
+                                        <th scope="col"><p>Sala </p></th>
+                                        <th scope="col" class="w40"><p>Citación </p></th>
+                                        <th scope="col" class="w30"><p>Resultado </p></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                            <tr>
+                                                <td>Seguridad Ciudadana</td>
+                                                <td>13:00</td>
+                                                <td><p>Sala de Conferencias Inés Enríquez<br/>
+                                                    segundo nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión del Proyecto de ley que “Modifica diversos cuerpos legales para fortalecer la protección de redes de suministro de servicios públicos o domiciliarios”, boletín N° 18.612-07.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">-Se escuchó la exposición del Jefe Nacional Contra Robos y Focos Criminales, Prefecto Inspector José Millares Ayala,  y del Subprefecto Alejandro San Martín Aleksov. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión del Proyecto de ley que “Incorpora mecanismos de control destinados a prevenir, detectar y restringir la comercialización de armas por parte de los operadores de comercio electrónico y sus plataformas”, boletín N° 18.964-02.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">-se escuchó la exposición de las siguientes personas:<br/>- Coronel, Leonardo Albornoz Salinas, Jefe del Depto. de Control de Armas y Explosivos de la DGMN<br/> Capitán Jorge González Godoy, Asesor Jurídico de la DGMN. <br/>-	Las abogadas de la Corporación Humanas, señoras Mistral Ensignia Fries y Paula Salvo <br/><br/>Diputados Asistentes: Araya Cristián; Bassaletti Enrique; Coloma Jaime; Cretton Eduardo; González Mauro; Naveillan Gloria; Pinilla Patricio; Salinas Bernardo; Urrutia Tatiana Karina; Valenzuela Juan Marcelo<br/><br/>Reemplazos: La Diputada Barchiesi Chiara fue reemplazada por el Diputado Zamora Sebastián Nicolás </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>la Familia</td>
+                                                <td>14:50</td>
+                                                <td><p>Sala Octavio Jara Wolff<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Luego de terminada la cuenta, de conformidad con el artículo 211 del reglamento de la Cámara de Diputados, la Comisión deberá pronunciarse sobre la reclamación del comportamiento del Presidente de la Comisión, señor Juan Irarrázaval Rossel.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se rechaza la impugnación de la conducta del señor Presidente (censura). </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar con la discusión y votación particular del proyecto de ley, iniciado en moción de los diputados señores Irarrázaval, Urruticoechea, Durán y Ortiz; y de las diputadas señoras Parisi, Naranjo y Olmos, que refuerza la protección integral de niños, niñas y adolescentes en procesos judiciales y establece medidas de prevención y sanción de falsos informes y denuncias, boletín N°18326-18, en primer trámite constitucional y primero reglamentario.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se continuó con la discusión y votación particular del proyecto de ley.<br/><br/>Diputados Asistentes: Celedón Roberto; Fries Lorena; Irarrázaval Juan; Kast José Antonio; Lorca Benjamín; Muñoz Francesca; Naranjo Ximena; Olmos Paula; Ortiz Álvaro; Ossandón Ximena; Parisi Zandra; Valenzuela César<br/><br/>Reemplazos: La Diputada Pizarro Lorena fue reemplazada por el Diputado Barraza Marcos </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Seguridad Ciudadana</td>
+                                                <td>14:50</td>
+                                                <td><p>Sala de Conferencias Inés Enríquez<br/>
+                                                    segundo nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Reclamación formulada por la conducta del Presidente de la Comisión, conforme a lo  dispuesto en el artículo 211 del Reglamento de la Corporación.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se rechazó la censura </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar con el estudio del proyecto de ley que ““Establece un mecanismo excepcional de salida voluntaria para migrantes irregulares”, boletín N° 18.957-06, con urgencia calificada de “discusión inmediata”.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se escuchó la exposición de las siguientes personas:<br/>-	El Director del Trabajo, don David Oddó<br/> -	El Defensor de la Niñez, don Anur Quesille<br/>-	La abogada de la Corporación Humanas, señora Mistral Ensignia Fries y la señora Ailén Bustos. <br/>-	La Directora Jurídica del Servicio de Jesuitas de Migrantes, señora Gabriela Hilliger. <br/><br/>Diputados Asistentes: Araya Cristián; Araya Jaime Rafael Ricardo; Barchiesi Chiara; Bassaletti Enrique; Coloma Jaime; Cretton Eduardo; González Mauro; Leiva Raúl; Naveillan Gloria; Pinilla Patricio; Salinas Bernardo; Urrutia Tatiana Karina<br/><br/>Reemplazos: El Diputado Valenzuela Juan Marcelo fue reemplazado por el Diputado Olivares Javier<br/><br/>Otros Diputados asistentes: Zamora Sebastián Nicolás</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Recursos Hídricos y Desertificación</td>
+                                                <td>14:50</td>
+                                                <td><p>Sala N° 410<br/>
+                                                    cuarto nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">con el objeto de continuar con el estudio en general del proyecto de ley, originado en moción de las diputadas señoras Marcela Hernando y Eileen Urqueta y de los diputados señores René Alinco, Héctor Barría, Daniel Bustos (A), Ignacio Urcullú y Guillermo Valdés, que modifica el Código de Aguas para ordenar la formulación de los Planes Estratégicos de Recursos Hídricos en Cuencas, darles eficacia en las decisiones sobre el recurso e incorporar los ecosistemas hídricos entre sus contenidos. Boletín N°18.863-33. En primer trámite constitucional y primero reglamentario.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Concluida la lectura de la Cuenta, el Presidente dio inicio al Orden del Día y ofreció la palabra al asesor ministerial de la Dirección General de Aguas (DGA), señor Hipólito Zañartu, quien expuso sobre el proyecto de ley relativo a los Planes Estratégicos de Recursos Hídricos en Cuencas (Boletín N°18.863-33). En su presentación, detalló el marco vigente de estos instrumentos e informó que, de las 22 cuencas priorizadas del Grupo 1, dos planes se encuentran terminados (Huasco y Maullín) y veinte en etapa de elaboración o consulta, proyectándose iniciar en enero de 2027 una segunda fase de 17 cuencas. Respecto de la iniciativa legal, valoró los avances en transparencia y el rol de las Organizaciones de Usuarios del Agua, pero propuso fijar los criterios de priorización vía reglamento —y no por ley— para resguardar la flexibilidad operativa, incorporar los decretos de escasez y el agua como factor productivo, y advirtió que condicionar los derechos de aprovechamiento de aguas al plan respectivo debilita su ejercicio al transformarlo en una especie de "plano regulador". Finalizada la exposición y respondidas las consultas de los diputados, se trataron asuntos varios, se adoptaron los acuerdos correspondientes y se levantó la sesión a las 16:40 horas.<br/><br/>Diputados asistentes: DANIEL BUSTOS LEAL, HECTOR BARRÍA ÁNGULO, CAROLINA CUCUMIDES CALDERÓN, RENÉ MANUEL GARCÍA, MARCELA HERNANDO PÉREZ, JAVIER MUÑOZ RIQUELME, CAROLINA TELLO ROJAS, IGNACIO URCULLÚ CLÈMENT-LUND, EILEEN URQUETA ROJAS y FERNANDO ZAMORANO PERALTA.<br/><br/>Reemplazos:  No hubo.<br/><br/><br/>Diputados Asistentes: Barría Hector Alejandro; Bustos Daniel; Cucumides Carolina; García René Manuel; Hernando Marcela; Muñoz Javier; Tello Carolina; Urcullú Ignacio; Urqueta Eileen; Zamorano Fernando  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Futuro, Ciencias, Tecnología, Conocimiento e Innovación</td>
+                                                <td>14:51</td>
+                                                <td><p>Sala Arturo Longton Guerrero<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Sesión citada con objeto de continuar con la discusión y votación, en segundo trámite reglamentario, del proyecto de ley que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial (boletín N° 17795-19), en primer trámite constitucional, con urgencia calificada de “simple”.<br/><br/>La Comisión ha invitado a la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión despachó el proyecto de ley.  Diputado Informante el señor Felipe Ross.  Pasa a la Sala.<br/><br/>Concurrió a la sesión la ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.  La acompañó la asesora legislativa señora Sofía Sandoval Caro.<br/><br/>Diputados Asistentes: Briones Patricio; Manouchehri Daniel; Marowski Hans Alberto; Martínez Cristóbal; Montalva José; Neira Cristian; Ross Felipe; Serrano Daniela; Veloso Consuelo; Winter Gonzalo; Yeomans Gael<br/><br/>Reemplazos: El Diputado Celis Andrés fue reemplazado por el Diputado Ramírez Rodrigo<br/><br/>Otros Diputados asistentes: Kunstmann Leandro</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Desarrollo Social, Superación de la Pobreza y Planificación</td>
+                                                <td>14:56</td>
+                                                <td><p>Sala Juan Lobos Krause<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">iniciar la votación en particular del proyecto de ley que Establece derecho de atención preferente para realizar trámites presenciales y de priorización en el otorgamiento de prestaciones y beneficios sociales, a personas que indica (Boletín N° 17645-18).</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Esta sesión ordinaria tuvo por objeto iniciar la votación en particular del proyecto de ley que Establece derecho de atención preferente para realizar trámites presenciales y de priorización en el otorgamiento de prestaciones y beneficios sociales, a personas que indica (Boletín N° 17645-18). Votaciones pendientes.<br/><br/>Diputados Asistentes: Carvajal Carlos; Concha Sara; Contreras Flor; Cristoffanini Sebastián; Cáceres Valentina; Gatica Gustavo; Grohs Erich; Kast Tomás; Kunstmann Leandro; Macías Andrea; Pérez Marlene; Ramírez Tamara  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Cultura, Artes y Comunicaciones</td>
+                                                <td>15:01</td>
+                                                <td><p>Sala Ramón Pérez Opazo<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Votar en general e iniciar la discusión y votación particular del proyecto de ley que establece requisitos de elegibilidad para acceder a fondos públicos destinados a actividades culturales y artísticas, correspondiente al boletín N° 18622-24.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se despachó el proyecto de ley a la Sala y se designó como diputada informante a la señorita Javiera Rodríguez. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión y votación en particular del proyecto de ley que modifica el Código Penal y la ley N° 17.288, sobre monumentos nacionales, para agravar las penas por la apropiación o destrucción de monumentos nacionales y promover su denuncia, correspondiente a los boletines refundidos N°s 15025-24, 17710-24 y 18403-24.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se despachó el proyecto de ley a la Sala y se designó como diputado informante al señor Ricardo Neumann.<br/><br/>Diputados Asistentes: Achurra Ignacio Jaime; Bernales Alejandro; Chandía Carlos; Contreras Cristian; Cuello Luis Alberto; Neumann Ricardo; Orrego Francisco; Riquelme Alejandro; Rodríguez Javiera Valentina; Santana Juan; Urruticoechea Cristóbal; Videla Sebastián  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Zonas Extremas y Antártica Chilena</td>
+                                                <td>15:05</td>
+                                                <td><p>Sala Manuel Bustos Huerta<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">La sesión tiene por objeto recibir al Subsecretario de Desarrollo Regional y Administrativo, quien entregará un reporte sobre los avances en las materias planteadas por las comunas de la Región de Aysén, contenidas en el informe de audiencias territoriales elaborado por esta Comisión y remitido a dicha Subsecretaría.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se recibió la excusa del Subsecretario de Desarrollo Regional y Administrativo, don Sebastián Figueroa Melo, quien fue representado por el Asesor Jurídico Legislativo de la SUBDERE, don Maximiliano Ravest Ibarra, quien informó sobre los antecedentes y las gestiones realizadas por dicha Subsecretaría en relación con los planteamientos formulados por las comunas de la Región de Aysén, en el marco de las audiencias territoriales desarrolladas por esta Comisión. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Asimismo, se recibirá en audiencia a funcionarios de la Biblioteca del Congreso Nacional, quienes expondrán los antecedentes elaborados por dicha entidad sobre las becas de mantención para la educación superior correspondientes a Aysén, Patagonia Aysén y Magallanes.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Asimismo, se recibió en audiencia al Investigador del Área de Economía de la Asesoría Técnica Parlamentaria (ATP) de la Biblioteca del Congreso Nacional, don Mauricio Holz; al Analista de la Sección Historia Legislativa y Parlamentaria, don Ángelo Palli, y a la Coordinadora del Área Gobierno, Defensa, Seguridad y Relaciones Internacionales, señora Verónica Barrios, quienes expusieron los antecedentes elaborados por dicha entidad sobre las becas de mantención para la educación superior correspondientes a Aysén, Patagonia Aysén y Magallanes.<br/><br/>Diputados Asistentes: Alinco René; Bianchi Carlos; Díaz Jorge; Jofré Alvaro Arturo; Malla Luis; Nahuelquin Alex; Nuyado Emilia; Reyes Claudia; Valdebenito Alejandra; Valenzuela Daniel<br/><br/>Reemplazos: La Diputada Jéldrez Stephanie fue reemplazada por el Diputado Araya Cristián </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Control del Sistema de Inteligencia del Estado</td>
+                                                <td>15:34</td>
+                                                <td><p>Sala Pedro Pablo Álvarez-Salamanca<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Recibir los informes de los organismos que se señalan enseguida, sobre el cumplimiento de los objetivos generales para los cuales están destinados los gastos reservados correspondiente al primer semestre de 2026:<br/>- Ministerio de Seguridad Pública, en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863; en la ley N°21.730, que creó el Ministerio de Seguridad Pública, y el decreto supremo N°349, de 2025, del Ministerio de Hacienda, que creó la partida presupuestaria 32, capítulo 01, programa 01, subtítulo 22, glosa 03 que entrega recursos para gastos reservados a la Subsecretaría de Seguridad Pública.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión escucho la intervención del señor ministro, en relación a la materia por la   cual fue invitado a exponer. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Agencia Nacional de Inteligencia (ANI) en virtud de lo ordenado en el artículo 4°, inciso noveno, de la ley N°19.863. </td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión escuchó al señor Director  de la ANI.<br/><br/>Diputados Asistentes: Brito Jorge; González Sofía; Ilabaca Marcos; Olivares Javier; Pardo Luis; Schubert Stephan; Weisse Flor  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>CEI 14 fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026</td>
+                                                <td>20:06</td>
+                                                <td><p>Sala Juan Lobos Krause<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">tratar las materias propias de la investigación encomendada a la comisión. </td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">En esta sesión ordinaria tuvo por objeto tratar las materias propias de la investigación encomendada a la comisión especial investigadora encargada de fiscalizar los actos de gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2028-2026.  Para tales efectos expuso la Presidenta del Banco Central de Chile, señora Rossana Costa Costa; el Profesor de Derecho Laboral y Seguridad Social U de Chile, Magíster U de Washington, USA; Doctorado en Universidad de Edimburgo, Escocia, señor Jorge Martínez Rivera y Profesor docente asociado y director docente del Instituto de Economía de la Pontificia Universidad Católica de Chile, señor Jaime Casassus Vargas.<br/><br/>Diputados Asistentes: Alinco René; Arqueros Carlo; Charpentier Paz; Cucumides Carolina; Cuello Luis Alberto; Guzmán Jorge; Muñoz Paulina; Olavarría Mario; Ramírez Tamara; Sánchez Luis; Ulloa Héctor; Veloso Consuelo; Yeomans Gael  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="separa"></div>
+                    </article>
+                
+                    <article class="grid-12 citaciones">
+                        <p class="fecha">MARTES, 22 DE DICIEMBRE DE 2026 </p>
+                        <div class="table-responsive">
+                            <table class="tabla">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><p>Comisión</p></th>
+                                        <th scope="col"><p>Horario </p></th>
+                                        <th scope="col"><p>Sala </p></th>
+                                        <th scope="col" class="w40"><p>Citación </p></th>
+                                        <th scope="col" class="w30"><p>Resultado </p></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                            <tr>
+                                                <td>CEI 15  Fiscalización y control de Codelco respecto de las diferencias en los registros de producción e inventario, prestaciones a organizaciones sindicales  y rentabilidad de sus inversiones.</td>
+                                                <td>08:30</td>
+                                                <td><p>Sala Arturo Longton Guerrero<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">tomar conocimiento del cronograma de trabajo que presentará el presidente de la Comisión, diputado señor Carlo Arqueros Pizarro, y adoptar acuerdos para invitados y oficios. </td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Tras darse lectura a la Cuenta, el Presidente de la Comisión presentó su propuesta metodológica y cronograma de trabajo, cuyo objetivo es levantar información objetiva para determinar conclusiones y responsabilidades.<br/><br/>El plan establece una dinámica previa que incluye el envío anticipado de preguntas, la recepción de presentaciones 24 horas antes de cada sesión y el uso de una matriz de repositorio con avances semanales para elaborar el informe final. Asimismo, fija una estructura de tiempos acotados para exposiciones, preguntas y respuestas, junto a un cronograma temático dividido en cinco etapas de análisis y consolidación. <br/><br/>Finalmente, la Comisión acordó la nómina de invitados que serán citados para las próximas sesiones.<br/><br/>Diputados Asistentes: Arqueros Carlo; Bassaletti Enrique; Cáceres Valentina; Grohs Erich; Kunstmann Leandro; Mulet Jaime; Rivas José Antonio; Salinas Bernardo; Sulantay Marco Antonio; Tapia Cristián; Valenzuela Daniel<br/><br/>Reemplazos: El Diputado Olivares Javier fue reemplazado por la Diputada Olmos Paula </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Minería y Energía</td>
+                                                <td>13:50</td>
+                                                <td><p>Sala Juan Lobos Krause<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Abordar los antecedentes relativos a las descargas de soluciones provenientes de la faena minera Los Bronces, de la empresa Anglo American, al estero San Francisco, afluente del río Mapocho, con el objeto de conocer las causas y los efectos o impactos de tales vertimientos, así como las medidas adoptadas por la empresa y las actuaciones de fiscalización y procedimientos administrativos desarrollados por los organismos competentes.<br/><br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Esta sesión especial tuvo por objeto abordar los antecedentes relativos a las descargas de residuos líquidos provenientes de la faena minera Los Bronces, de la empresa Anglo American, al estero San Francisco, afluente del río Mapocho, con el objeto de conocer las causas y los efectos o impactos de tales vertimientos, así como las medidas adoptadas por la empresa y las actuaciones de fiscalización y procedimientos administrativos desarrollados por los organismos competentes. Para tales efectos expuso el  Director Nacional (S) del Servicio Nacional de Geología y Minería, Sernageomin, señor Mauricio Lorca Miranda.<br/><br/>Diputados Asistentes: Arqueros Carlo; Cáceres Valentina; Díaz Jorge; Grohs Erich; Olmos Paula; Rivas José Antonio; Salinas Bernardo; Sulantay Marco Antonio; Tapia Cristián; Urcullú Ignacio; Valenzuela Daniel; Videla Sebastián <br/><br/>Otros Diputados asistentes: Hernando Marcela</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Agricultura, Silvicultura y Desarrollo Rural</td>
+                                                <td>15:00</td>
+                                                <td><p>Sala Pedro Pablo Álvarez-Salamanca<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">tratar el vertimiento de sustancias contaminantes desde minera Los Bronces en afluentes del río Mapocho y su impacto en la agricultura.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se escuchó la exposiciópn de las siguientes autoridades:<br/>- El Subsecretario de Agricultura, señor Francesco Venezian. CONFIRMADO<br/>- El Subsecretario de Medio Ambiente, señor José Ignacio Vial. CONFIRMADO<br/><br/><br/>Diputados Asistentes: Alinco René; Bugueño Felix Elliot; Bustos Daniel; González Sofía; Lilayu Daniel; Menchaca Cristian; Muñoz Javier; Nuyado Emilia; Ramírez Rodrigo; Reyes Claudia; Romero Natalia Angelica; Valdés Guillermo <br/><br/>Otros Diputados asistentes: Coloma Jaime; Cucumides Carolina</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Educación</td>
+                                                <td>15:00</td>
+                                                <td><p>Sala de Conferencias Inés Enríquez<br/>
+                                                    segundo nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Sesión ordinaria citada con objeto de analizar la situación de las trabajadoras de la educación parvularia pública en relación con el receso de verano, que en el año 2026 se extendió desde la segunda quincena de enero hasta febrero y para el año 2027 no se mantendría, lo que implica un retroceso en las condiciones ya conquistadas, entre otras problemáticas que las afectan.<br/><br/>En razón de lo anterior, la Comisión ha invitado a la subsecretaria de Educación Parvularia, señora María Cristina Tupper Castillo; a la vicepresidenta ejecutiva de la Junta Nacional de Jardines Infantiles (JUNJI), señora Denise Arriagada Obregón; a la presidenta de la Confederación Nacional Movimiento VTF, señora Chris Parra Riffo, y a la presidenta de la Confederación Nacional de Jardines VTF Chile, señora Clarisa Seco Tapia.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión escuchó a las siguientes invitadas, quienes expusieron en el orden siguiente:<br/>•	Presidenta de la Confederación Nacional Movimiento VTF, señora Chris Parra Riffo.  La acompañaron la presidenta de la Federación Fanor VTF, señora Marcela Zuleta Munizaga; la directora Yecenia Menares Molina, y la tesorera Olaya Núñez Montecinos.<br/>•	Presidenta de la Confederación Nacional de Jardines VTF Chile, señora Clarisa Seco Tapia.  La acompañaron la directora señora Jessica Hernandez, y la secretaria señora Karem Vásquez Olivares.<br/>•	Subsecretaria de Educación Parvularia, señora María Cristina Tupper Castillo.  La acompañaron la jefa del Departamento Normativo de la División Jurídica, señora María Cristina Urzúa Bravo, y la asesora legislativa señora Tania Villarroel Oyarzún.<br/><br/>Estuvo presente en la sesión la vicepresidenta ejecutiva de la Junta Nacional de Jardines Infantiles (JUNJI), señora Denise Arriagada Obregón, acompañada de su jefe de gabinete señor Felipe Zafe Contreras.<br/><br/><br/>Diputados Asistentes: Barría Hector Alejandro; Becerra Valentina; Bobadilla Sergio; Charpentier Paz; Concha Sara; Neumann Ricardo; Olmos Paula; Pardo Luis; Santana Juan; Schneider Emilia; Serrano Daniela; Vergara Diego; Verdugo Germán <br/><br/>Otros Diputados asistentes: Urcullú Ignacio</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Deportes y Recreación</td>
+                                                <td>15:03</td>
+                                                <td><p>Sala Octavio Jara Wolff<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Discutir y votar en particular el proyecto de ley, iniciado en Mensaje de S.E. el Presidente de la República, que modifica el Capítulo VI del Título II del Libro I del Código del Trabajo, para ampliar la relación especial de trabajo a deportistas de modalidades o especialidades deportivas distintas al fútbol profesional, correspondiente al boletín N° 18730-29, con urgencia calificada de “simple”.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Asistió don Jaime Espínola,  asesor jurídico del gabinete del Subsecretario y Ministro del Deporte.<br/><br/>Se aprobó el proyecto de ley, siendo designado diputado informante el señor Matías Fernández Hartwig. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar con la discusión general del proyecto de ley, iniciado en moción de los diputados Jorge Guzmán, Roberto Arroyo, Patricio Briones, Carlos Carvajal, Carlos Chandía, Tomás Kast, Cristian Mella, Marco Antonio Sulantay y Cristián Tapia, y de la diputada Marisela Santibáñez, que establece un régimen especial de nacionalización para deportistas de alto rendimiento y proyección internacional, boletín N° 18325-06.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se escuchó la exposición de las señoras Ornella Zunino Oyarzún, Jefa del Departamento de Nacionalidad y Gabriela Alejandra Cabellos Huarcaya, abogada de la Dirección Jurídica, del Servicio Nacional de Migraciones.<br/><br/>Diputados Asistentes: Arroyo Roberto; Briones Patricio; Carvajal Carlos; Chandía Carlos; Cristoffanini Sebastián; Fernández Matías; Mella Cristian; Santibáñez Marisela; Sulantay Marco Antonio; Tapia Cristián; Zamora Sebastián Nicolás<br/><br/>Reemplazos: El Diputado Teao Hotuiti fue reemplazado por el Diputado Martínez Cristóbal<br/><br/>Otros Diputados asistentes: Guzmán Jorge</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana</td>
+                                                <td>15:05</td>
+                                                <td><p>Sala Manuel Bustos Huerta<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">La sesión tiene por objeto recibir al Ministro de Relaciones Exteriores, para continuar el tratamiento de las materias relativas al estrecho de Magallanes y a fin de que dé respuesta a las consultas formuladas durante la sesión 24ª, celebrada el martes 15 de diciembre.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La sesión se celebró en carácter de secreta, con la asistencia del Ministro de Relaciones Exteriores, don Francisco Pérez Mackenna.<br/><br/>Acompañaron al Ministro la Embajadora y Directora Jurídica, doña Fernanda Garcés Ramírez; el Director de Límites, don Samy Hawa; el Asesor del Ministro, don Gustavo Benavente, y los Asesores Legislativos, señores Juan José Lagorio y Hugo Jofré.<br/><br/>Diputados Asistentes: Araya Cristián; Beltran Juan Carlos; Del Real Catalina; Díaz Jorge; Martínez Cristóbal; Muñoz Francesca; Parisi Zandra; Pizarro Lorena; Santelices Macarena; Schubert Stephan; Soto Raúl; Venegas Nelson; Winter Gonzalo <br/><br/>Otros Diputados asistentes: Riquelme Alejandro</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización</td>
+                                                <td>15:05</td>
+                                                <td><p>Sala Arturo Longton Guerrero<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Votación particular de los proyectos de ley, en primer trámite constitucional y reglamentario, con urgencia calificada de “simple”, de origen en sendas mociones refundidas: a) tipifica la simulación al celebrar matrimonios o acuerdos de unión civil con fines migratorios (Boletín N°18.537-06); y b) sanciona la celebración de matrimonios y acuerdos de unión civil destinados a obtener beneficios estatales o residencia en el país (Boletín N°18.544-06). Vencimiento de la urgencia: 13 de enero.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">El ministro de Justicia y Derechos Humanos se refirió al contenido de la indicación sustitutiva del Ejecutivo a estos proyectos. Luego de un debate, la Presidenta de la Comisión propuso despachar estas mociones refundidas en la próxima sesión, y así se acordó. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar la discusión general del proyecto de ley que interpreta la Constitución Política de la República para fijar el sentido y alcance del inciso final del artículo 11 (Boletín N°18.736-07).</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se dejó pendiente para una próxima sesión. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión general del proyecto de ley, de origen en moción de las diputadas señoras Pérez, doña Joanna; Mora, Tello, Parra, Castillo, doña Priscilla; y de los diputados señores Jofré, Ross, Valenzuela, don César; y Olavarría, que establece procedimiento general de rehabilitación de la nacionalidad chilena (Boletín N° 18.942-06).</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se dejó pendiente para una próxima sesión. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar la discusión general de los siguientes proyectos de ley, de origen en sendas mociones, en primer trámite constitucional: a) Modifica el decreto ley N°3.063, de 1979, sobre rentas municipales, para establecer el carácter obligatorio del otorgamiento de patentes provisorias en los casos que indica (Boletín N° 18.769-06); b) Modifica el decreto con fuerza de ley N°1, de 1989, del Ministerio de Salud, para activar y precisar el régimen de autorización sanitaria aplicable a actividades económicas de bajo riesgo (Boletín N° 18.713-11); y c) Modifica el decreto ley N°3.063, de 1979, sobre rentas municipales, para agilizar el otorgamiento de la patente municipal a la micro y pequeña empresa (Boletín N° 18.721-06).</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La ministra de Economía se refirió en términos generales a estos proyectos, cuya idea matriz comparte el Ejecutivo. El gobierno presentará una propuesta sobre la materia. <br/><br/>Diputados Asistentes: Carter Álvaro; Jofré Alvaro Arturo; Mora Claudia; Olavarría Mario; Olivares Javier; Ortiz Álvaro; Parra Andrea; Pérez Joanna; Sabat Omar; Tello Carolina; Valenzuela César<br/><br/>Reemplazos: El Diputado Riquelme Alejandro fue reemplazado por el Diputado Moreno Benjamín; La Diputada Santelices Macarena fue reemplazada por la Diputada Margarit Pia </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Hacienda</td>
+                                                <td>15:06</td>
+                                                <td><p>Sala de Conferencias Juan Bustos Ramírez<br/>
+                                                    segundo nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar el estudio hasta total despacho del proyecto de ley, originado en mensaje de S.E. el Presidente de la República, que entrega un bono extraordinario de apoyo a la niñez, correspondiente al boletín N°18989-05, en primer trámite constitucional y reglamentario, con urgencia calificada de "discusión Inmediata".<br/><br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">El Presidente explicó las razones por las cuales no se tramitó este proyecto en la Comisión.<br/><br/>Los integrantes rindieron homenaje a la Abogado Secretaria, señora María Eugenia Silva Ferrer por su trayectoria profesional en la Corporación.<br/><br/>Diputados Asistentes: Castillo Priscilla; Coloma Jaime; Durán Eduardo; Karlezi Pier; Meza Jose Carlos; Romero Agustín; Ugarte Fernando; Weisse Flor<br/><br/>Reemplazos: El Diputado Barrera Boris fue reemplazado por la Diputada Hassler Irací </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Constitución, Legislación, Justicia y Reglamento</td>
+                                                <td>15:07</td>
+                                                <td><p>Sala Francisco Bulnes Sanfuentes<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar la discusión general del proyecto de ley que modifica el Código de Procedimiento Civil para mejorar el acceso a la justicia de la ciudadanía, correspondiente al boletín N° 18.903-07, con urgencia suma. En esta sesión se procederá a votar en general el proyecto.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Asistió el Ministro de Justicia y Derechos Humanos don Fernando Rabat. Expusieron los profesores de Derecho Procesal señores Jesús Ezurmendia, José Pedro Silva y Pedro Rencoret y doña Carolina Coppo.<br/><br/>Se aprobó en general el proyecto y se fijó como plazo para presentar indicaciones el día viernes 8 de enero a las 12:00 horas.<br/><br/><br/>Diputados Asistentes: Barraza Marcos; Cretton Eduardo; Fries Lorena; Guzmán Jorge; Hube Constanza; Ilabaca Marcos; Irarrázaval Juan; Jiles Pamela; Kast José Antonio; Montalva José; Mulet Jaime; Orrego Francisco; Sánchez Luis  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo</td>
+                                                <td>17:30</td>
+                                                <td><p>Sala Ramón Pérez Opazo<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar la discusión y votación particular del proyecto de ley, iniciado en mensaje de S. E. el Presidente de la República que fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción para participar como aportante en fondos de fondos y en fondos de capital de riesgo, boletín N° 18819-03, con urgencia calificada de “suma”, en primer trámite constitucional y primero reglamentario.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se continuó con la discusión y votación particular del proyecto de ley.<br/><br/>Participaron de la sesión la Ministra de Economía, Fomento y Turismo, señora Ximena Rincón; quien asiste junto a su Jefe de Gabinete señor Gonzalo Mardones.  El Subsecretario de Economía, señor Karlfranz Koehler, quien asiste junto al Asesor Legislativo, señor Benjamín Rodríguez.  El Vicepresidente Ejecutivo de Corfo, señor José Ignacio Mujica, quien asiste junto a su jefe de gabinete, señor Andrés Fuica, y la asesora, señora Ángeles Romo.<br/><br/><br/>Diputados Asistentes: Briones Patricio; Castillo Priscilla; Cristoffanini Sebastián; Cucumides Carolina; Hassler Irací; Kast Tomás; Riquelme Alejandro; Ross Felipe; Schonhaut Constanza Gabriela; Soto Raúl; Sulantay Marco Antonio; Verdugo Germán<br/><br/>Reemplazos: El Diputado Teao Hotuiti fue reemplazado por el Diputado Cretton Eduardo </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Personas Mayores y Discapacidad</td>
+                                                <td>17:30</td>
+                                                <td><p>Sala Octavio Jara Wolff<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Recibir en audiencia al Dr. Germán Lobos Investigador para que se refiera al Proyecto FONDECYT Prevalencia e Incidencia del Maltrato en Personas Mayores Facultad de Economía y Negocios Universidad de Talca.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se recibió al Dr. Germán Lobos Investigador para referirse al tema señalado en la tabla. </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar el estudio del proyecto de ley que Modifica la ley N° 20.422 para garantizar el derecho de las personas con discapacidad al acceso, permanencia y progreso en la educación superior, boletín N° 17718-35, iniciado en moción de las diputadas Sara Concha (A), y Francesca Muñoz y del diputado Luis Malla y de las exdiputadas Mónica Arce, Karen Medina, y Marcia Raphael.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Pendiente </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar el estudio del Proyecto de ley que "introduce la obligación de difusión de normas de buen trato hacia las personas mayores en el servicio privado de transporte de pasajeros". BOLETÍN N° 18895-35, iniciado en moción de las diputadas Sofía González, (A); Ximena Naranjo, Ana María Gazmuri, Tatiana Urrutia, Eileen Urqueta y Emilia Nuyado; y de los diputados Luis Malla, Gustavo Gatica, Luis Bugueño y César Valenzuela.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Pendiente.<br/><br/>Diputados Asistentes: Becerra Valentina; Bugueño Felix Elliot; Díaz Jorge; Gazmuri Ana María; González Sofía; Guzmán Jorge; Malla Luis; Nahuelquin Alex; Naranjo Ximena; Nuyado Emilia; Urqueta Eileen; Urrutia Tatiana Karina<br/><br/>Reemplazos: El Diputado Neira Cristian fue reemplazado por el Diputado Urcullú Ignacio<br/><br/>Otros Diputados asistentes: Concha Sara; Santibáñez Marisela</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Obras Públicas, Transportes y Telecomunicaciones</td>
+                                                <td>17:47</td>
+                                                <td><p>Sala de Conferencias Inés Enríquez<br/>
+                                                    segundo nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión en particular del proyecto de los diputados señores Riquelme, Sánchez, Kunstmann, Menchaca, Vergara, Ross; Kast, don José Antonio, y Lorca; y de la diputada señora Del Real, con urgencia calificada de simple, que "modifica la ley N°18.290, de Tránsito, con el objeto de elevar las sanciones por alteración de sistemas de escape y emisiones de vehículos motorizados". Proyectos refundidos: Boletín N°18680-15, Boletín N°18729-15, y Boletín N°18744-15. Plazo de indicaciones pendiente.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Pendiente </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar con la discusión del proyecto de ley que "Modifica la Ley General de Telecomunicaciones en materia de asignación de direcciones IP y deber de información de los proveedores de acceso a Internet". Boletín N°16858-15.<br/>	<br/>Se encuentra invitada la Subsecretaria de Telecomunicaciones, señora Romina Garrido Iglesias.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se aprobó el proyecto en segundo trámite reglamentario.<br/>Diputado Informante: Leandro Kunstmann Collado.<br/><br/>Diputados Asistentes: Achurra Ignacio Jaime; Bianchi Carlos; Camaño Felipe; Castillo Irene Nathalie; Crisóstomo Francisco; García René Manuel; Karlezi Pier; Kunstmann Leandro; Menchaca Cristian; Mulet Jaime; Ossandón Fabián; Pérez Marlene; Romero Natalia Angelica  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Trabajo y Seguridad Social</td>
+                                                <td>17:51</td>
+                                                <td><p>Sala Manuel Bustos Huerta<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">La sesión tiene por objeto iniciar el estudio del proyecto de ley, originado en mensaje de S.E. el Presidente de la República, que modifica la Ley N° 21.063, que crea el Seguro para el Acompañamiento de Niños y Niñas (Ley SANNA), con el objeto de incorporar una nueva contingencia y extender la cobertura en aquellas que indica, correspondiente al boletín N° 18.803-13, en primer trámite constitucional y primer trámite reglamentario, con urgencia calificada de “suma”.<br/><br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se inició el estudio del proyecto de ley, correspondiente al boletín N° 18.803-13, que modifica la Ley N° 21.063, que crea el Seguro para el Acompañamiento de Niños y Niñas (Ley SANNA), con el objeto de incorporar una nueva contingencia y extender la cobertura en aquellas que indica. Finalizado su análisis, el proyecto fue aprobado en general.<br/><br/>Para estos efectos, asistieron el Ministro del Trabajo y Previsión Social, don Diego Schalper Sepúlveda; el Subsecretario del Trabajo, don Gustavo Rosende; la Subsecretaria de Previsión Social, doña María Elisa Cabezón; el Superintendente de Seguridad Social, don Patricio Fernández Pérez, y la Directora Ejecutiva de Oncomamás, doña Beatriz Troncoso Alcalde, acompañada de la Directora, doña Evelyn Castillo Miranda.<br/><br/>Asimismo, participó en el homenaje de reconocimiento a don Pedro Muga y doña Alejandra Fernández el exdiputado, don Rodolfo Seguel.<br/><br/>Diputados Asistentes: Arqueros Carlo; Cuello Luis Alberto; Hube Constanza; Meza Jose Carlos; Muñoz Paulina; Olavarría Mario; Ossandón Ximena; Pinilla Patricio; Ramírez Tamara; Schubert Stephan; Ulloa Héctor; Yeomans Gael <br/><br/>Otros Diputados asistentes: Becerra Valentina; Veloso Consuelo</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Salud</td>
+                                                <td>17:55</td>
+                                                <td><p>Sala Juan Lobos Krause<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Continuar la discusión del proyecto de ley que “Modifica diversos cuerpos legales para regular la comercialización de productos farmacéuticos y sancionar su venta ilegal”. Boletín N° 15.850-11(S). Urgencia suma.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Finalizada la lectura de la Cuenta, la Comisión acordó celebrar una sesión especial el lunes 4 de enero de 2027, de 13:00 a 15:00 horas, para abordar los alcances sanitarios de la crisis del río Mapocho. Se acordó convocar a la Ministra de Salud, a la Subsecretaria de Salud Pública, al Seremi de Salud de la Región Metropolitana, al Superintendente de Servicios Sanitarios y al Colegio Médico; se pidio invitar, asimismo, a los encargados de calidad de agua potable de las empresas sanitarias, cuyos nombres enviarán  los integrantes de la Comisión al correo institucional.<br/><br/>Iniciado el Orden del Día, expuso la directora nacional del Instituto de Salud Pública (ISP), Dra. Catterina Ferreccio, acompañada por la jefa de la Unidad de Fiscalía del Instituto de Salud Pública, señora Mariela Mege Sierra, quienes advirtieron que todo fármaco comercializado fuera de farmacias autorizadas —ya sea en ferias, vía pública o redes sociales— se considera legalmente falsificado y peligroso. Subrayaron que la pérdida de trazabilidad y control de almacenamiento anula la eficacia del producto y expone a la población a sustancias tóxicas y riesgos mortales, por lo que urge fortalecer la fiscalización y las sanciones.  Ambas ven de manera positiva esta iniciativa<br/><br/>Posteriormente, la Policía de Investigaciones (PDI) presentó su experiencia operativa en el combate al comercio informal mediante el trabajo coordinado con la Seremi de Salud y el SAG. La institución detalló su labor de inteligencia e investigación enfocada en tres ejes: vendedores informales, delitos en flagrancia y centros de distribución de mayor formalidad. Destacó que su objetivo es desarticular organizaciones criminales y clanes familiares, atacando el enriquecimiento ilícito. Finalmente, la PDI valoró positivamente el proyecto de ley, recomendando revisar el régimen de penalidades y anunciando observaciones específicas al texto.<br/> </td>
+                                                                </tr>
+                                                            
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Iniciar la discusión particular del proyecto de ley que "Modifica el Código Sanitario en materia de rotulación y etiquetado del recurso jurel". Boletín N° 17.800-11. Urgencia simple.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">NO SE TRATÓ<br/><br/>Diputados Asistentes: Arroyo Roberto; Betancurt Lilian; Charpentier Paz; Durán Eduardo; Fernández Matías; Lilayu Daniel; Mella Cristian; Rodríguez Javiera Valentina; Valdebenito Alejandra<br/><br/>Reemplazos: La Diputada Bello Maria Francisca fue reemplazada por la Diputada Veloso Consuelo; El Diputado Manouchehri Daniel fue reemplazado por la Diputada Hernando Marcela; El Diputado Zamorano Fernando fue reemplazado por el Diputado Carvajal Carlos<br/><br/>Otros Diputados asistentes: Lorca Benjamín; Marowski Hans Alberto</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>Defensa Nacional</td>
+                                                <td>18:01</td>
+                                                <td><p>Sala N° 408<br/>
+                                                    cuarto nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">recibir al señor Director General de Movilización Nacional, con el objeto de continuar la tramitación en general  del proyecto de ley que “aumenta la pena aplicable al delito de ingreso no autorizado a recintos miliares y policiales, y fortalece la protección de la seguridad pública”, boletines N°s 18.361-02 y 18.381-02, refundidos. Lo anterior para que dicha autoridad se refiera a las propuestas contenidas en minuta que se ha hecho llegar a la Comisión.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión recibió al señor Director General de Movilización Nacional, Sr. General de Brigada Oscar Tacussis Miranda, Director General de Movilización Nacional. quien hizo uso de la palabra, para referirse al  proyecto de ley que “aumenta la pena aplicable al delito de ingreso no autorizado a recintos miliares y policiales, y fortalece la protección de la seguridad pública”, boletines N°s 18.361-02 y 18.381-02, refundidos. A su vez, también el Sr.  Capitán Jorge González Godoy,  se refirió al proyecto, en su calidad de Asesor Jurídico de la Dirección General de Movilización Nacional.<br/><br/>Diputados Asistentes: Barraza Marcos; Carter Álvaro; Cuadrado Carlos; Leiva Raúl; Marowski Hans Alberto; Olivares Javier; Sabat Omar; Sánchez Luis; Valenzuela Daniel; Zamora Sebastián Nicolás  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="separa"></div>
+                    </article>
+                
+                    <article class="grid-12 citaciones">
+                        <p class="fecha">MIÉRCOLES, 23 DE DICIEMBRE DE 2026 </p>
+                        <div class="table-responsive">
+                            <table class="tabla">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><p>Comisión</p></th>
+                                        <th scope="col"><p>Horario </p></th>
+                                        <th scope="col"><p>Sala </p></th>
+                                        <th scope="col" class="w40"><p>Citación </p></th>
+                                        <th scope="col" class="w30"><p>Resultado </p></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                            <tr>
+                                                <td>Revisora de Cuentas</td>
+                                                <td>10:37</td>
+                                                <td><p>Sala Pedro Pablo Álvarez-Salamanca<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">recibir al señor Secretario General de la Corporación, señor Miguel Landeros Perkic. En la oportunidad se tratará sobre el estado de la licitación para contratar la auditoría externa de los gastos institucionales correspondientes a los años 2027 y 2028, sin perjuicio de otras materias de competencia de la Comisión.<br/><br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">Se recibió al señor secretario general quien se refirió a las materias de la citación.<br/><br/>Diputados Asistentes: García René Manuel; Kast José Antonio; Moreno Benjamín; Ossandón Fabián; Zamorano Fernando  </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>CEI 18 Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2026 y la actualidad, en relación con el incidente medioambiental provocado por el vertimiento de soluciones acuosas derivadas de procesos mineros por parte de Minera Los Bronces al río San Francisco, a partir de noviembre de 2026, y sus efectos en las cuencas de los ríos Mapocho y Maipo, en las regiones Metropolitana de Santiago y de Valparaíso.</td>
+                                                <td>13:30</td>
+                                                <td><p>Sala Juan Lobos Krause<br/>
+                                                    tercer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">Cita a sesión constitutiva de las Comisiones Especiales Investigadoras encargadas de reunir información relativa a los actos del Gobierno y de los órganos y servicios de la Administración del Estado, entre el 11 de marzo de 2026 y la actualidad, en relación con el incidente medioambiental provocado por el vertimiento de soluciones acuosas derivadas de procesos mineros por parte de Minera Los Bronces al río San Francisco, a partir de noviembre de 2026, y sus efectos en las cuencas de los ríos Mapocho y Maipo, en las regiones Metropolitana de Santiago y de Valparaíso. (CEIs 18 y 19 y 20) para el día 23 de diciembre de 2026, a las 13:30, en la sala 330 (Sala Juan Lobos Krause).<br/><br/>En conformidad con lo dispuesto en las disposiciones reglamentarias vigentes, esta sesión tiene por objeto:<br/>1.	Constituir la Comisión.<br/>2.	Elegir de su seno, por mayoría de votos, a quien presida la Comisión.<br/>3.	Fijar	días	y	horas	para	sus	sesiones ordinarias.<br/>4.	Adoptar los demás acuerdos inherentes al desempeño de su cometido.<br/></td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">La Comisión procedió a constituirse y eligió como presidente al diputado señor Cristián Araya Lerdo de Tejada.<br/><br/>Acordó celebrar sesiones el próximo lunes 28 de diciembre, de 13:00 a 16:00 horas, y de 17:00 a 19:30 horas, en la sede del Congreso Nacional en Santiago.<br/><br/>Acordó celebrar sus sesiones ordinarias en la ciudad de Santiago , los lunes de 10 a 12 horas<br/><br/><br/><br/>Diputados Asistentes: Araya Cristián; Araya Jaime Rafael Ricardo; Bassaletti Enrique; Coloma Jaime; Jofré Alvaro Arturo; Kast José Antonio; Mora Claudia; Mulet Jaime; Ramírez Tamara; Schonhaut Constanza Gabriela; Serrano Daniela; Valenzuela César<br/><br/>Reemplazos: El Diputado Olavarría Mario fue reemplazado por el Diputado Sulantay Marco Antonio<br/><br/>Otros Diputados asistentes: Jiles Pamela; Leiva Raúl; Manouchehri Daniel</td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="separa"></div>
+                    </article>
+                
+
+        </div>
+    </form>
+
+
+
+    <div class="separa"></div>
+
+
+    </div>
+    <!-- fin contenido-->
+
+    <!-- inicio footer-->
+    <footer id="footer">
+        <div class="auxi">
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACTIVIDAD LEGISLATIVA</li>
+                    <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de ley</a></li>
+                    <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></li>
+                    <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                    <li><a href="/sala/default.aspx" target="_blank">Trabajo en Sala</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACTIVIDAD FISCALIZADORA</li>
+                    <li><a href="/fiscalizacion/acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                    <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx">Comisiones Investigadoras</a></li>
+                    <li><a href="/fiscalizacion/interpelaciones/interpelaciones.aspx">Interpelaciones</a></li>
+                    <li><a href="fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e información</a></li>
+                    <li><a href="/fiscalizacion/acusaciones_constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">DIPUTADAS Y DIPUTADOS</li>
+                    <li><a href="/diputados/diputados.aspx">Diputadas y Diputados</a></li>
+                    <li><a href="/diputados/partidos_politicos.aspx">Partidos</a></li>
+                    <li><a href="/diputados/bancadas_parlamentarias.aspx">Bancadas Parlamentarias</a></li>
+                    <li><a href="/diputados/grupos_interparlamentarios.aspx">Grupos Interparlamentarios</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACERCA DE LA CÁMARA </li>
+                    <li><a href="/camara/acerca_de_la_camara.aspx">Organización</a></li>
+                    <li><a href="/camara/portada_historia.aspx">Historia</a></li>
+                    <li><a href="/camara/leyes_normas.aspx">Marco Normativo</a></li>
+                    <li><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">CENTRO DE PRENSA</li>
+                    <li><a href="/cms">Prensa</a></li>
+                    <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                    <li><a href="/prensa/radio.aspx">Radio Cámara</a></li>
+
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">TRANSPARENCIA</li>
+                    <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                    <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                    <li><a href="/transparencia/ley_de_lobby.aspx">Ley del Lobby</a></li>
+                    <li><a href="/transparencia/FormularioinfLeyTransparencia.aspx">Solicitud de Información Ley de Transparencia</a></li>
+                    <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+            <span class="separa"></span>
+        </div>
+
+
+        <div class="footer-bootom">
+            <div class="auxi">
+                <ul class="logos-footer">
+                    <li><a href="http://www.senado.cl/" target="_blank">
+                        <img src="/img/logo_senado.jpg" width="165" height="65" alt="" /><span>Senado de Chile</span></a></li>
+                    <li><a href="http://www.pjud.cl/" target="_blank">
+                        <img src="/img/logo_poder_judicial.jpg" width="165" height="65" alt="" /><span>Poder judicial</span></a></li>
+                    <li><a href="https://www.tribunalconstitucional.cl/" target="_blank">
+                        <img src="/img/logo_tribunal.jpg" width="165" height="65" alt="" /><span>Tribunal Constitucional</span></a></li>
+                    <li><a href="http://www.gob.cl/" target="_blank">
+                        <img src="/img/logo_gobierno.jpg" width="165" height="65" alt="" /><span>Gobierno de Chile</span></a></li>
+                    <li><a href="https://www.bcn.cl/" target="_blank">
+                        <img src="/img/logo_bcn.jpg" width="165" height="65" alt="" /><span>Biblioteca del Congreso</span></a></li>
+                    <li><a href="https://www.servel.cl/" target="_blank">
+                        <img src="/img/logo_servel.jpg" width="165" height="65" alt="" /><span>Servicio Electoral</span></a></li>
+                </ul>
+
+                <p>
+                    <img src="/img/escudo2.jpg" width="126" height="127" alt="" /><br />
+                    <span>CÁMARA DE DIPUTADAS Y DIPUTADOS DE CHILE</span><br />
+                    Avenida Pedro Montt 2890 Valparaíso.<br />
+                    Compañía 1131, Santiago.<br />
+                    Teléfonos: (56-32) 250 5000 - (56-2) 2674 7800
+                </p>
+                <p><a href="https://webant.camara.cl/" target="_blank">______</a></p>
+                <span class="separa"></span>
+            </div>
+            <span class="separa"></span>
+        </div>
+        <div class="separa"></div>
+    </footer>
+
+    <!-- fin footer-->
+<script>window.__CF$cv$params={r:'a70c56ad69f9a29b',t:'MTc5ODQxNjU5MA==',u:'01a2b9e0919e75dfa277c07ff6bb2dbc',ut:'Ctzw6RXpzhKMjOevpMD9pZpcppDFH7qo_X-K4jdbbCuiauP74-PM47RLukF5Kt-7sd25Uzg3R5lSgj-kbH89jJ9GwAX6BWpyORDtwXpvckgTxl8vDYsaH8edxeFI3eT60ogSq8ZQOXdvvuLmT_y-RHps8bvCjBFlwWGhJbdtV9jR2KohUgcUifSh-vNr9CvrAg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a70c56ad69f9a29b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
