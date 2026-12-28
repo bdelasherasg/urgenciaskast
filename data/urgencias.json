@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-28T19:29-03:00",
- "senado_al": "2026-12-28T07:31-03:00",
+ "actualizado": "2026-12-28T19:44-03:00",
+ "senado_al": "2026-12-28T19:32-03:00",
  "muestra": false,
  "inicio_gobierno": "2026-03-11",
  "niveles": [
@@ -16539,13 +16539,6 @@
    "estado": "En tramitación",
    "urgencias": [
     {
-     "tipo": "Suma",
-     "ingreso": "2023-12-23",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "571-374"
-    },
-    {
      "tipo": "Simple",
      "ingreso": "2026-04-21",
      "retiro": "2026-05-05",
@@ -16674,18 +16667,19 @@
     {
      "tipo": "Simple",
      "ingreso": "2026-12-21",
-     "retiro": null,
+     "retiro": "2026-12-23",
      "camara": "Cámara de Diputados",
      "oficio": "549-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-12-23",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "571-374"
     }
    ],
    "tramites": [
-    {
-     "fecha": "2023-12-23",
-     "descripcion": "Cuenta del Mensaje 571-374 que hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
     {
      "fecha": "2026-04-20",
      "descripcion": "Ingreso de proyecto .",
@@ -16901,6 +16895,12 @@
      "descripcion": "Cuenta del Mensaje 549-374 que retira y hace presente la urgencia Simple",
      "etapa": "Segundo trámite constitucional",
      "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-23",
+     "descripcion": "Cuenta del Mensaje 571-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Cámara de Diputados"
     }
    ],
    "enlaces": {
@@ -16909,15 +16909,15 @@
     "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18863&tipodoc=mensaje_mocion"
    },
    "renovaciones": 12,
-   "cambios_tipo": 6,
-   "urgencias_gobierno": 19,
+   "cambios_tipo": 7,
+   "urgencias_gobierno": 20,
    "camara_actual": "Cámara de Diputados",
    "urgencia_vigente": {
     "tipo": "Suma",
-    "desde": "2023-12-23",
-    "vence": "2024-01-07",
+    "desde": "2026-12-23",
+    "vence": "2027-01-07",
     "camara": "Cámara de Diputados",
-    "estado": "vencida",
+    "estado": "vigente",
     "plazo_dias": 15,
     "oficio": "571-374",
     "mixta": false
