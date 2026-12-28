@@ -1,0 +1,3185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+       <!-- inicio metatags-->
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-16"/>
+
+    <!-- utiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv=pragma;" content="no-cache"/>
+    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate"/>
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="author" content="Senado" >
+    <meta name="generator" content="Prontus CMS" >
+
+    <!-- Iconos -->
+    <link rel="icon" href="/senado/imag/v2/logos/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/senado/imag/v2/logos/apple-icon.png">
+    <link rel="apple-touch-icon" href="/senado/imag/v2/logos/apple-icon-76x76.png" sizes="76x76">
+    <link rel="apple-touch-icon" href="/senado/imag/v2/logos/apple-icon-120x120.png" sizes="120x120">
+    <link rel="apple-touch-icon" href="/senado/imag/v2/logos/apple-icon-152x152.png" sizes="152x152">
+    <!-- fin metatags-->
+
+
+    <!-- inicio hojas de estilo-->
+    <link type="text/css" rel="stylesheet" href="/senado/css/v2/reset.css">
+    <link type="text/css" rel="stylesheet" href="/senado/css/v2/global.css">
+    <link type="text/css" rel="stylesheet" href="/senado/css/v2/gridpak.css">
+    <link type="text/css" rel="stylesheet" href="/senado/css/v2/font-awesome.css">
+
+
+    <!--sin papeles -->
+    <script language="JavaScript" src="/appsenado/includes/sinpapeles/sinpapeles.js"></script>
+
+
+
+    <!-- fin hojas de estilo-->
+
+    <link type="text/css" rel="stylesheet" href="/senado/css/v1/global_2018.css" />
+    <link type="text/css" rel="stylesheet" href="/senado/css/v1/sala_sesiones.css" />
+    <link type="text/css" rel="stylesheet" href="/senado/css/v1/tinyscrollbar.css" />
+    <link type="text/css" rel="stylesheet" href="/senado/css/listados.css" />
+
+    <script type="text/javascript" src="/senado/js-local/v2/jquery/jquery-3.2.1.min.js"></script>
+    <script type="text/javascript" src="/senado/js-local/v2/jquery/jquery-migrate-1.2.1.min.js"></script>
+
+
+    <!--#include virtual="/senado/js-local/_includedjavascripts_port.html"-->
+
+
+
+
+
+
+  <link type="text/css" rel="stylesheet" href="/senado/css/sesion_actividades.css" />
+
+
+  <script language="JavaScript" type="text/javascript">
+   function muestra_asistencia(idcomision,idsesion,idpunto,sesion) {
+      var URL = "mo=comisiones&ac=asistencia_sesion&idcomision=" + idcomision +
+      "&idsesion=" + idsesion + "&idpunto=" + idpunto + "&sesion=" + sesion;
+       var jsel = document.createElement('SCRIPT');
+       jsel.type = 'text/javascript';
+       jsel.src = "/appsenado/lanzador.php?"+URL;
+       document.body.appendChild (jsel);
+   }
+  </script>
+</head>
+<body class="desktop">
+
+<!-- saltar al contenido-->
+<div class="access1">
+    <a href="#contenido-ppal" tabindex="-1">Click acá para ir directamente al contenido</a>
+</div>
+  <header id="header">
+    <div class="top-header">
+      <div class="auxi span-11">
+        <div class="aright">
+        <nav id="menu-top" class="aleft">
+          <ul class="menu-top">
+            
+                
+                    <li  class="select"  >
+                        <a href="https://www.senado.cl"><span>Inicio</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/senado/site/edic/base/port/transparencia_2017.html"><span>Transparencia</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/senado/site/edic/base/port/ley_lobby.html"><span>Lobby</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/senado/site/edic/base/port/probidad.html"><span>Probidad</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/envianos-tu-curriculo"><span>Envíanos tu CV</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/senado/site/edic/base/port/consulta_y_participacion.html"><span>Vinculación Ciudadana</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="https://senado.cl/columna-de-opinion-0"><span>Columna de Opinión</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/appsenado/templates/tramitacion/index.php?"><span>Trámite de Proyectos</span></a>
+                    </li>
+                
+            
+                
+                    <li  >
+                        <a href="/contactenos/senado/2018-06-12/121903.html"><span>Contáctenos</span></a>
+                    </li>
+                
+            
+          </ul>
+        </nav>
+
+        <div class="box-accesibilidad aleft" aria-hidden="true">
+          <a href="#" onclick="FontSize.cambiaSize('mas'); return false;" title="Aumentar tamaño de letra" class="ico-mas" aria-label="Aumentar tamaño de letra"></a>
+          <a href="#" onclick="FontSize.cambiaSize('menos'); return false;" title="Disminuir tamaño de letra" class="ico-menos" aria-label="Disminuir tamaño de letra"></a>
+          <a href="#" title="Cambiar contraste de la página" class="ico-contraste" aria-label="Cambiar contraste de la página"></a>
+        </div>
+        <div class="separa"></div>
+        </div>
+      <div class="separa"></div>
+      </div>
+    <div class="separa"></div>
+    </div>
+
+    <div class="auxi span-11">
+
+      
+        <nav id="cbp-hrmenu" class="cbp-hrmenu pad-none">
+            
+            
+                <a href="/" class="logo aleft">
+                    <img src="/senado/site/artic/20130906/imag/foto_0000000320130906173348.png" alt="" class="fullwidth">
+                </a>
+            
+            
+
+                    <ul class="menu-principal pad-none">
+                    
+                    
+                        <!-- loop -->
+                        <li>
+                            <a href="/senado/site/edic/base/port/institucion.html" target="_top"  > Acerca del Senado <i class="fa fa-caret-down" aria-hidden="true"> </i></a>
+                            
+                            <div class="cbp-hrsub">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="box-principal">
+                                        
+                                        <h3>
+                                        
+                                            <a href="/funciones-del-senado/senado/2012-11-07/100615.html" target="_top" >
+                                        
+                                        Funciones del Senado
+                                        
+                                            </a>
+                                        
+                                        </h3>
+                                         <p>La principal función del Senado es la de concurrir, en unión con la Cámara de Diputados, a la formación de las leyes y a la aprobación de los tratados internacionales.</p> 
+
+                                        
+                                        <a href="/funciones-del-senado/senado/2012-11-07/100615.html" target="_top"  class="leer-mas2"> leer más </a>
+                                        
+
+                                        
+                                    </div>
+                                    <div>
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/senado/site/edic/base/port/institucion.html" target="_top" >  Autoridades   </a> 
+                                        </h4>
+                                         <p>Conozca las autoridades del Senado</p> 
+                                        
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/reglamento-del-senado-actualizado-marzo-2020" target="_top" >  Reglamento del Senado  </a> 
+                                        </h4>
+                                         <p>Texto actualizado a marzo de 2020</p> 
+                                        
+                                        
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/constitucion-politica-capitulo-i-bases-de-la-institucionalidad/senado/2012-01-16/093048.html" target="_top" >  Constitución Política  </a> 
+                                        </h4>
+                                         <p>Constitución Política de Chile actualizada</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/antecedentes-historicos-del-senado" target="_top" >  Antecedentes Históricos  </a> 
+                                        </h4>
+                                         <p>Conoce la historia del Senado y descarga información histórica.</p> 
+                                        
+                                        
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/titulo-i-disposiciones-generales" target="_top" >  Ley Orgánica Constitucional  </a> 
+                                        </h4>
+                                         <p>Ley Orgánica Constitucional del Congreso Nacional.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/nombramientos-en-que-interviene-el-senado/senado/2012-01-17/182456.html" target="_top" >  Nombramientos en que interviene el Senado  </a> 
+                                        </h4>
+                                         <p>Facultades que tiene el Senado en los Nombramientos.</p> 
+                                        
+                                        
+                                        
+                                       
+                                    </div>
+                                </div><!-- /cbp-hrsub-inner -->
+                            </div><!-- /cbp-hrsub -->
+                            
+                        </li>
+                        <!-- /loop -->
+                    
+                    
+                    
+                        <!-- loop -->
+                        <li>
+                            <a href="/senado/site/edic/base/port/sala_sesiones.html" target="_top"  > Sala de Sesiones <i class="fa fa-caret-down" aria-hidden="true"> </i></a>
+                            
+                            <div class="cbp-hrsub">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="box-principal">
+                                        
+                                        <h3>
+                                        
+                                            <a href="/sala-de-sesiones" target="_top" >
+                                        
+                                        Sala de Sesiones
+                                        
+                                            </a>
+                                        
+                                        </h3>
+                                         <p>Es el recinto donde celebra sus reuniones -denominadas sesiones- el Senado.
+La Sala es el órgano superior del Senado. Está conformada por la totalidad de sus miembros (50). </p> 
+
+                                        
+                                        <a href="/sala-de-sesiones" target="_top"  class="leer-mas2"> leer más </a>
+                                        
+
+                                        
+                                    </div>
+                                    <div>
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=doctosSesion&tipo=27" target="_top" >  Tabla  </a> 
+                                        </h4>
+                                         <p>Proyectos que se discutirán en la sesión del día.</p> 
+                                        
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones" target="_top" >  Plazo de Indicaciones  </a> 
+                                        </h4>
+                                         <p>Listado del plazo de indicaciones que se presentan en Secretaría.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=doctosSesion&tipo=28" target="_top" >  Resumen  </a> 
+                                        </h4>
+                                         <p>Vea el resumen de lo que acontece en la Sala de Sesiones</p> 
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=doctosSesion&tipo=26" target="_top" >  Cuenta  </a> 
+                                        </h4>
+                                         <p>Se da cuenta de los mensajes, oficios, mociones e informes que ingresan al Senado.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=votacionSala&legiini=462" target="_top" >  Votaciones  </a> 
+                                        </h4>
+                                         <p>Vea como votaron los Senadores en los diferentes proyectos tratados en la Sala de Sesiones</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=asistenciaSenadores&camara=S&legiini=361&legiid=504" target="_top" >  Asistencia  </a> 
+                                        </h4>
+                                         <p>Entérese de la asistencia de los Senadores a las Sesiones de Sala</p> 
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&listado=1&ac=listado&legi=504" target="_top" >  Sesiones  </a> 
+                                        </h4>
+                                         <p>Se muestra la tabla, resumen, cuenta, diario de sesiones y asistencia de las sesiones celebradas en el Senado</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/templates/inadmisibles/listadoInadmisibles.html" target="_top" >  Mociones Inadmisibles  </a> 
+                                        </h4>
+                                         <p>Infórmese de las mociones que fueron declaradas inadmisibles. </p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=sesionessala&ac=intervenciones&legiid=504&legiini=1" target="_top" >  Intervenciones  </a> 
+                                        </h4>
+                                         <p>Lea las intervenciones que realizan los Senadores en las Sesiones de Sala.</p> 
+                                        
+                                       
+                                    </div>
+                                </div><!-- /cbp-hrsub-inner -->
+                            </div><!-- /cbp-hrsub -->
+                            
+                        </li>
+                        <!-- /loop -->
+                    
+                    
+                    
+                        <!-- loop -->
+                        <li>
+                            <a href="/senado/site/edic/base/port/comisiones.html" target="_top"  > Comisiones <i class="fa fa-caret-down" aria-hidden="true"> </i></a>
+                            
+                            <div class="cbp-hrsub">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="box-principal">
+                                        
+                                        <h3>
+                                        
+                                            <a href="/comisiones/senado/2018-06-13/171655.html" target="_top" >
+                                        
+                                        Acerca de las Comisiones
+                                        
+                                            </a>
+                                        
+                                        </h3>
+                                         <p>Las Comisiones son dirigidas por un Presidente -elegido de entre los cinco que las conforman- y su tarea principal es estudiar, discutir y votar los proyectos de ley...</p> 
+
+                                        
+                                        <a href="/comisiones/senado/2018-06-13/171655.html" target="_top"  class="leer-mas2"> leer más </a>
+                                        
+
+                                        
+                                    </div>
+                                    <div>
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1" target="_top" >  Citaciones por fecha  </a> 
+                                        </h4>
+                                         <p>Próximas citaciones a Comisiones ordenadas por fecha</p> 
+                                        
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=asist_x_senador" target="_top" >  Asistencia por Senador  </a> 
+                                        </h4>
+                                         <p>Conoce la asistencia de los Senadores a la Comisiones en las que participa.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=4" target="_top" >  Citaciones Subcomisiones Presupuestos  </a> 
+                                        </h4>
+                                         <p>Vea las citaciones de las Subcomisiones de Presupuestos</p> 
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2" target="_top" >  Citaciones por Comisión  </a> 
+                                        </h4>
+                                         <p>Próximas citaciones a Comisiones ordenadas por Comisión</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/senado/site/tax/port/fid_general/taxport_14___1.html" target="_top" >  Noticias de Comisiones  </a> 
+                                        </h4>
+                                         <p>Revisa las noticias de Comisiones publicadas en el portal del Senado.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/diario-de-sesiones-cemp-2024" target="_top" >  Diario de Sesiones CEMP  </a> 
+                                        </h4>
+                                         <p>Acceda al debate efectuado en la Comisión Especial Mixta de Presupuestos (CEMP)</p> 
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones" target="_top" >  Sesiones y Actividades  </a> 
+                                        </h4>
+                                         <p>Encuentra el trabajo realizado en las últimas sesiones de actividades de Comisiones.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=comisiones&ac=listado" target="_top" >  Listado de las Comisiones  </a> 
+                                        </h4>
+                                         <p>Conozca todas las Comisiones Permanentes del Senado</p> 
+                                        
+                                        
+                                        
+                                       
+                                    </div>
+                                </div><!-- /cbp-hrsub-inner -->
+                            </div><!-- /cbp-hrsub -->
+                            
+                        </li>
+                        <!-- /loop -->
+                    
+                    
+                    
+                        <!-- loop -->
+                        <li>
+                            <a href="/senado/site/edic/base/port/senadores.html" target="_top"  > Senadores <i class="fa fa-caret-down" aria-hidden="true"> </i></a>
+                            
+                            <div class="cbp-hrsub">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="box-principal">
+                                        
+                                        <h3>
+                                        
+                                            <a href="/senadores/senado/2018-06-13/172942.html" target="_top" >
+                                        
+                                        Acerca de Senadores
+                                        
+                                            </a>
+                                        
+                                        </h3>
+                                         <p>El Senado se compone de miembros elegidos en votación directa por circunscripciones senatoriales, en consideración a las regiones del país.</p> 
+
+                                        
+                                        <a href="/senadores/senado/2018-06-13/172942.html" target="_top"  class="leer-mas2"> leer más </a>
+                                        
+
+                                        
+                                    </div>
+                                    <div>
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=senadores&ac=presivice&tipo=1" target="_top" >  Presidentes y Vicepresidentes  </a> 
+                                        </h4>
+                                         <p>En la primera sesión de cada período legislativo, el Senado elegirá un Presidente y un Vicepresidente, quienes constituirán la Mesa de la Corporación.</p> 
+                                        
+
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=senadores&ac=periodos" target="_top" >  Senadores y sus periodos legislativos  </a> 
+                                        </h4>
+                                         <p>Conoce la información a partir de 1990.</p> 
+                                        
+                                        
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=acuerdos_comite&ac=listado_acuerdos&origen=1" target="_top" >  Comités Parlamentarios  </a> 
+                                        </h4>
+                                         <p>Los Comités constituyen los organismos relacionadores entre la Mesa del Senado y la Corporación para la tramitación de los asuntos sometidos a su conocimiento.</p> 
+                                        
+                                        
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/index.php?mo=senadores&ac=listado" target="_top" >  Listados A-Z  </a> 
+                                        </h4>
+                                         <p>Actuales Senadores ordenados alfabéticamente.</p> 
+                                        
+                                        
+                                        
+                                        
+                                    </div>
+                                    <div>
+                                        
+                                        <h4>
+                                        
+                                        <a href="/appsenado/templates/senadores/regiones_2018.html" target="_top" >  Circunscripciones Senatoriales  </a> 
+                                        </h4>
+                                         <p>En consideración a las regiones del país, cada una de las cuales constituirá, a lo menos, una circunscripción. La ley orgánica constitucional respectiva determinará el número de Senadores, las circunscripciones senatoriales y la forma de su elección.</p> 
+                                        
+                                        
+                                        
+                                        
+                                        
+                                       
+                                    </div>
+                                </div><!-- /cbp-hrsub-inner -->
+                            </div><!-- /cbp-hrsub -->
+                            
+                        </li>
+                        <!-- /loop -->
+                    
+                    
+                    </ul>
+
+                    
+                        
+                            <!-- redes sociales-->
+                            <ul class="box-rrss">
+                        
+                        
+                            
+                            
+                                <li>
+                                    <a href="https://twitter.com/senado_chile" target="_blank" class="ico aleft">
+                                        <img src="/senado/site/artic/20121113/imag/foto_0000000220121113150105/foto_0000000220121113150105_ic_twitter.png" alt="" class="fullwidth">
+                                    </a>
+                                </li>
+                            
+                            
+                        
+                        
+                    
+                        
+                        
+                            
+                            
+                                <li>
+                                    <a href="https://instagram.com/senadochile/" target="_blank" class="ico aleft">
+                                        <img src="/senado/site/artic/20131004/imag/foto_0000000220131004120249/foto_0000000220131004120249_ic_instagram.png" alt="" class="fullwidth">
+                                    </a>
+                                </li>
+                            
+                            
+                        
+                        
+                    
+                        
+                        
+                            
+                            
+                                <li>
+                                    <a href="https://www.youtube.com/c/TVSENADOCHILE" target="_blank" class="ico aleft">
+                                        <img src="/senado/site/artic/20121123/imag/foto_0000000120121123213445.png" alt="" class="fullwidth">
+                                    </a>
+                                </li>
+                            
+                            
+                        
+                        
+                    
+                        
+                        
+                            
+                            
+                                <li>
+                                    <a href="https://www.flickr.com/people/senado_chile/" target="_top" class="ico aleft">
+                                        <img src="/senado/site/artic/20180622/imag/foto_0000000420180622114741.jpg" alt="" class="fullwidth">
+                                    </a>
+                                </li>
+                            
+                            
+                        
+                        
+                    
+                        
+                        
+                            
+                            
+                                <li>
+                                    <a href="https://www.facebook.com/SenadodeChile/?modal=admin_todo_tour" target="_blank" class="ico aleft">
+                                        <img src="/senado/site/artic/20190722/imag/foto_0000000320190722105902/foto_0000000320190722105902_ic_facebook.png" alt="" class="fullwidth">
+                                    </a>
+                                </li>
+                            
+                            
+                        
+                        
+                    
+                        
+                        
+                            
+                        
+                        
+                            </ul>
+                            <!-- / fin redes sociales-->
+                            
+                                
+                                    
+                                        <div class="box-boton">
+                                            <a href="https://centrorespuestas.senado.cl/public_html/front-end/form_estandar.php" target="_top"><img src="/senado/site/artic/20210712/imag/foto_0000000120210712184600/foto_0000000120210520161725_ic_contactenos.png" alt="" class="fullwidth">Contáctenos</a>
+                                        </div>
+                                    
+                                
+                            
+                        
+                    
+
+                    <div class="content-search aright">
+
+          <div class="lupa-buscador aleft click-lupa"><i class="fa fa-search fa-2x" aria-hidden="true"></i></div>
+          <div class="separa"></div>
+          </div>
+
+          <!--Box Movil-->
+                <div class="separa"></div>
+                </nav>
+                <script src="/senado/js-local/v2/jquery/plugins/horizontal_menu/cbpHorizontalMenu.js"></script>
+            <script>
+                $(function() {
+                    cbpHorizontalMenu.init();
+                });
+            </script>
+  <!--FIN Navegacion-->
+
+    <div class="separa"></div>
+    </div>
+        <!--Box Movil-->
+          <div class="box-search">
+            <div class="auxi-search">
+            <form id="form_buscar" method="get" action="/cgi-bin/prontus_search.cgi" class="navbar-form navbar-right">
+                <input type="hidden" id="search_prontus" name="search_prontus" value="senado">
+                <input type="hidden" name="search_idx" value="all">
+                <input type="hidden" name="search_tmp" value="search.html">
+                <input type="hidden" name="search_modo" value="and">
+                <input type="hidden" name="search_orden" value="cro">
+                <input type="hidden" name="search_resxpag" value="30">
+                <input id="search_texto" name="search_texto" type="text" placeholder="Buscar en SENADO.CL" aria-label="Búsqueda" autocomplete="off" class="campo-search">
+                <input tabindex="-1" title="Buscar" class="boton-search trackevent" data-ga-category="Buscar" data-ga_action="MainSearch" data-ga_opt_label="BtnTopSearch" id="searchButton2" type="submit" value="Buscar" data-deploy="false"><br>
+            </form>
+            <div class="separa"></div>
+            </div>
+          <div class="separa"></div>
+          </div>
+        <!--FIN Box Movil-->
+  <span class="separa"></span>
+  </header>
+  
+  <!-- menu side -->
+    
+      
+        <nav class="menu_side">
+           <ul>
+      
+      
+        
+          
+            <li class="has-subnav">
+               <a href="http://www.senado.cl/appsenado/index.php?mo=sesionessala&ac=votacionSala&legiini=462" target="_top">
+               <img src="/senado/site/artic/20210712/imag/foto_0000000120210712183551/foto_0000000520210520160305_ic_votaciones.png" alt="">
+               <span class="nav-text">Votaciones</span>
+               </a>
+            </li>
+          
+          
+        
+      
+      
+    
+      
+      
+        
+          
+            <li class="has-subnav">
+               <a href="https://www.senado.cl/senado/site/edic/base/port/consulta_y_participacion.html" target="_top">
+               <img src="/senado/site/artic/20210712/imag/foto_0000000120210712183648/foto_0000000420210520160351_ic_vinculacion.png" alt="">
+               <span class="nav-text">Vinculación Ciudadana</span>
+               </a>
+            </li>
+          
+          
+        
+      
+      
+    
+      
+      
+        
+          
+            <li class="has-subnav">
+               <a href="https://tv.senado.cl/" target="_top">
+               <img src="/senado/site/artic/20210712/imag/foto_0000000220210712183751/LOGO_TV_SENADO_BLANCO_DIMENSIONADO.png" alt="">
+               <span class="nav-text">TV Senado</span>
+               </a>
+            </li>
+          
+          
+        
+      
+      
+    
+      
+      
+        
+          
+            <li class="has-subnav">
+               <a href="http://www.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1" target="_top">
+               <img src="/senado/site/artic/20210712/imag/foto_0000000120210712183845/foto_0000000220210520160546_ic_eventos.png" alt="">
+               <span class="nav-text">Citaciones de Comisiones</span>
+               </a>
+            </li>
+          
+          
+        
+      
+      
+    
+      
+      
+        
+          
+            <li class="has-subnav">
+               <a href="http://senado.cl/visite-el-senado" target="_blank">
+               <img src="/senado/site/artic/20220530/imag/foto_0000000120220530115924/foto_0000000420210520160351_ic_vinculacion.png" alt="">
+               <span class="nav-text">Visita el Senado</span>
+               </a>
+            </li>
+          
+          
+        
+      
+      
+           </ul>
+        </nav>
+      
+    
+<!-- menu side -->
+
+
+
+
+
+  <div id="main">
+  <div class="auxi-art">
+    <section class="seccion1 sans">
+      <div class="col1">
+        <h2 class="serif">&Uacute;ltimas Sesiones</h2>
+      	<article>
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[10:30 hras.]</strong></span>
+            <h1 class="titular serif">Comisión Mixta para Boletín N° 18940-05</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 52 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 52 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Otorga reajuste general de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica, y modifica diversos cuerpos legales Bolet&iacute;n N&ordm; 18940-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La comisión mixta eligió como su Presidente al Senador señor Javier Macaya Danús y se abocó a las materias de su competencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachada la Comisión Mixta. Pasa a la Cámara de Diputados.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1492&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín N° 18940-05&idsesion=23329&idpunto=nada&fecha=22/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1492&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín N° 18940-05&idsesion=23329&idpunto=nada&fecha=22/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[11:00 hras.]</strong></span>
+            <h1 class="titular serif">de Agricultura y de Recursos Hídricos, unidas, por contaminación Los Bronces.</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Conocer los impactos de los vertimientos de químicos de la mina Los Bronces sobre las aguas de la Región Metropolitana y la posible afectación a la agricultura, flora y fauna alrededor de la cuenca del Río Mapocho.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó la exposiciones de los invitados a la sesión, quienes, a su vez, respondieron las consultas e inquietudes de los Honorables Senadores/as presentes</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Oficiar al Consejo de Defensa del Estado a fin de consultar la posibilidad de aplicar la ley N° 20.393 respecto del titular de la faena Los Bronces.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1491&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Agricultura y de Recursos Hídricos, unidas, por contaminación Los Bronces.&idsesion=23331&idpunto=nada&fecha=22/12/2026&inicio=11:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1491&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Agricultura y de Recursos Hídricos, unidas, por contaminación Los Bronces.&idsesion=23331&idpunto=nada&fecha=22/12/2026&inicio=11:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">24/12/2026 <strong>[10:00 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 45 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 45 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros Bolet&iacute;n N&ordm; 15905-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión continuó el estudio en particular del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros (Boletín N° 15.905-25).  
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado.  Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23335&idpunto=nada&fecha=24/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23335&idpunto=nada&fecha=24/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">23/12/2026 <strong>[11:00 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 35 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 35 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros Bolet&iacute;n N&ordm; 15905-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión continuó el estudio en particular del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros (Boletín N° 15.905-25). </td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23333&idpunto=nada&fecha=23/12/2026&inicio=11:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23333&idpunto=nada&fecha=23/12/2026&inicio=11:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[10:00 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 0 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 0 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales Bolet&iacute;n N&ordm; 17637-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).
+
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se aprobó en general, pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23325&idpunto=nada&fecha=22/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23325&idpunto=nada&fecha=22/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[09:36 hras.]</strong></span>
+            <h1 class="titular serif">de Economía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 33 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 33 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados. Bolet&iacute;n N&ordm; 18286-03.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se inició el estudio del referido proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23326&idpunto=nada&fecha=22/12/2026&inicio=09:36&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23326&idpunto=nada&fecha=22/12/2026&inicio=09:36&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[11:15 hras.]</strong></span>
+            <h1 class="titular serif">de Familia, Infancia y Adolescencia.</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 5 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 5 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Establece un beneficio de compensación por la compra de pañales y de medicamentos Bolet&iacute;n N&ordm; 18255-31.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó al Ejecutivo y se inició el estudio de las indicaciones presentadas al proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1323&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Familia, Infancia y Adolescencia.&idsesion=23323&idpunto=nada&fecha=22/12/2026&inicio=11:15&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1323&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Familia, Infancia y Adolescencia.&idsesion=23323&idpunto=nada&fecha=22/12/2026&inicio=11:15&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[12:39 hras.]</strong></span>
+            <h1 class="titular serif">de Hacienda</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 51 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 51 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Oficio de Su Excelencia el Presidente de la República, por el que solicita el acuerdo del Senado para nombrar como Consejero del Banco Central de Chile al señor Juan Andrés Fontaine Talavera  Bolet&iacute;n N&ordm; S  2785-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La comisión se abocó a la materia de su competencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23330&idpunto=nada&fecha=22/12/2026&inicio=12:39&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23330&idpunto=nada&fecha=22/12/2026&inicio=12:39&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[10:30 hras.]</strong></span>
+            <h1 class="titular serif">de Medio Ambiente, Cambio Climático y Bienes Nacionales</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 59 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 59 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Continuar recabando antecedentes respecto de la contingencia ambiental ocurrida recientemente en el río Mapocho y las consecuencias para la seguridad hídrica de la Región Metropolitana. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escucharon las presentaciones de la Ministra del Medio Ambiente, del Superintendente del Medio Ambiente, del Consejo de Defensa del Estado, de la Policía de Investigaciones y del Ministerio Público. </td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=193&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Medio Ambiente, Cambio Climático y Bienes Nacionales&idsesion=23304&idpunto=nada&fecha=22/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=193&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Medio Ambiente, Cambio Climático y Bienes Nacionales&idsesion=23304&idpunto=nada&fecha=22/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">21/12/2026 <strong>[10:16 hras.]</strong></span>
+            <h1 class="titular serif">de Régimen Interior</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 13 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 13 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Tratar asuntos de su competencia. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Tratar asuntos de su competencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=201&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Régimen Interior&idsesion=23322&idpunto=nada&fecha=21/12/2026&inicio=10:16&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=201&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Régimen Interior&idsesion=23322&idpunto=nada&fecha=21/12/2026&inicio=10:16&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">21/12/2026 <strong>[11:20 hras.]</strong></span>
+            <h1 class="titular serif">de Relaciones Exteriores y de Defensa Nacional, unidas</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 13 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 13 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Oficio de Su Excelencia el Presidente de la República, por el que solicita el acuerdo del Senado para prorrogar la permanencia de tropas y medios nacionales en Bosnia y Herzegovina, desde el 1 de enero hasta el 31 de diciembre de 2027  Bolet&iacute;n N&ordm; S 2783-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Las Comisiones unidas escucharon a los invitados.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=323&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Relaciones Exteriores y de Defensa Nacional, unidas&idsesion=23318&idpunto=nada&fecha=21/12/2026&inicio=11:20&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=323&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Relaciones Exteriores y de Defensa Nacional, unidas&idsesion=23318&idpunto=nada&fecha=21/12/2026&inicio=11:20&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Salud</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 44 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 44 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar la contaminación de las aguas del Río Mapocho y la Alerta Sanitaria decretada por esta causa. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>-Se tomó conocimiento del reporte efectuado por la Ministra de Salud sobre la situación de emergencia sanitaria derivada de la contaminación del Río Mapocho, en cuanto a las medidas preventivas adoptadas por la autoridad, monitoreos realizados y recomendaciones a la población, entre otras materias.
+Seguidamente, se escucharon las opiniones del resto de los invitados, para finalizar con una ronda de consultas por parte de Sus Señorías presentes.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>No hubo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23324&idpunto=nada&fecha=22/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23324&idpunto=nada&fecha=22/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica el periodo de carencia del subsidio de incapacidad laboral por accidente o enfermedad común, introduce modificaciones en su aplicación al sector público, fortalece las facultades de las Comisiones de Medicina Preventiva e Invalidez, y modifica las normas que indica Bolet&iacute;n N&ordm; 17678-11.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión atendió la exposición efectuada por los representantes de la Comisión Nacional de Evaluación y Productividad (CNEP), acerca de los resultados del informe realizado por dicha entidad, sobre licencias médicas y el Subsidio de Incapacidad Laboral.
+Lo miembros presentes efectuaron consultas sobre esta presentación.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente. Proseguir en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23324&idpunto=nada&fecha=22/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23324&idpunto=nada&fecha=22/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[11:23 hras.]</strong></span>
+            <h1 class="titular serif">de Seguridad Pública</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 8 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 8 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley, en segundo trámite constitucional, que aumenta sanciones aplicables al delito de atentado contra la autoridad cometido contra miembros de las Fuerzas de Orden y Seguridad Pública Bolet&iacute;n N&ordm; 17662-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión continuó el estudio del proyecto de ley de la referencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se fijó un nuevo plazo de indicaciones interno hasta las 12:00 horas del martes 29 de diciembre de 2026, en la Secretaría de la Comisión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23327&idpunto=nada&fecha=22/12/2026&inicio=11:23&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23327&idpunto=nada&fecha=22/12/2026&inicio=11:23&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley, en segundo trámite constitucional, que establece la obligación de acreditar el origen lícito del dinero destinado al pago de la caución económica sustitutiva de la prisión preventiva, así como de los honorarios de la defensa del imputado, en los casos que señala (Boletines N° 17.111-07 y 17.125-25, refundidos). Bolet&iacute;n N&ordm; 17111-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión inició el estudio del proyecto de ley y, para el efecto, recibió al Ministro de Justicia y Derechos Humanos, señor Fernando Rabat; a la Subsecretaria  de Seguridad Pública, señora Pilar Giannini y a representantes del Ministerio Público y de la Defensoría Penal Pública.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Seguirá su análisis en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23327&idpunto=nada&fecha=22/12/2026&inicio=11:23&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23327&idpunto=nada&fecha=22/12/2026&inicio=11:23&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">22/12/2026 <strong>[10:00 hras.]</strong></span>
+            <h1 class="titular serif">de Vivienda y Urbanismo</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 0 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 0 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Recibir al Ministro de Vivienda y Urbanismo, señor Guillermo Rolando, con el objeto de conocer las principales orientaciones y lineamientos estratégicos de su gestión, ahondando especialmente en el marco presupuestario, los principales programas en ejecución y los procesos de reconstrucción en curso en diversas zonas del país. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó la exposición del señor Ministro.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=197&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Vivienda y Urbanismo&idsesion=23328&idpunto=nada&fecha=22/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=197&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Vivienda y Urbanismo&idsesion=23328&idpunto=nada&fecha=22/12/2026&inicio=10:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">21/12/2026 <strong>[11:11 hras.]</strong></span>
+            <h1 class="titular serif">Revisora de Cuentas</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 21 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 21 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar la ejecución presupuestaria y revisar las cuentas de la Corporación. La Presidenta anunció que, una vez concluido el análisis, pondrá en votación la aprobación de las cuentas de la Corporación.
+
+A esta sesión se encuentran especialmente invitados el Secretario General del Senado, señor Luis Rojas, y el Prosecretario y Tesorero del Senado, señor Andrés Salas.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se analizaron la ejecución presupuestaria y revisaron las cuentas de la Corporación. 
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobadas las cuentas año 2025. Pasa a la Comisión de Régimen.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23315&idpunto=nada&fecha=21/12/2026&inicio=11:11&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23315&idpunto=nada&fecha=21/12/2026&inicio=11:11&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[15:00 hras.]</strong></span>
+            <h1 class="titular serif">Comisión Especial de Zonas Extremas y Territorios Especiales</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 33 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 33 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar los altos índices de TBC en la zona norte del país.
+
+A este punto se invitará a la Subsecretaria de Salud Pública. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó la primera parte de la exposición efectuada por la Subsecretaria de Salud (S), respecto del tema convocado.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>-Proseguir con el tratamiento de este asunto en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=899&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Especial de Zonas Extremas y Territorios Especiales&idsesion=23309&idpunto=nada&fecha=16/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=899&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Especial de Zonas Extremas y Territorios Especiales&idsesion=23309&idpunto=nada&fecha=16/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica la ley N° 19.664, con el objeto de establecer la movilidad territorial exclusiva entre zonas extremas y territorios especiales del país para los médicos que deben cumplir su período asistencial obligatorio. Bolet&iacute;n N&ordm; 18548-11.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>-Se procedió a votar en particular, la nueva propuesta de redacción para el proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado en general y en particular. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=899&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Especial de Zonas Extremas y Territorios Especiales&idsesion=23309&idpunto=nada&fecha=16/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=899&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Especial de Zonas Extremas y Territorios Especiales&idsesion=23309&idpunto=nada&fecha=16/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[15:30 hras.]</strong></span>
+            <h1 class="titular serif">Comisión Mixta para Boletín Nº 14309-04</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 18 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 18 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Continuar la discusión y proponer la forma y modo de resolver las discrepancias surgidas durante la tramitación del proyecto de ley que establece un sistema de subvenciones para la modalidad educativa de reingreso, correspondiente al Boletín N° 14.309-04. Bolet&iacute;n N&ordm; 14309-04.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuó la discusión de la propuesta para resolver las discrepancias surgidas durante la tramitación del proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado. </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1477&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín Nº 14309-04&idsesion=23308&idpunto=nada&fecha=16/12/2026&inicio=15:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1477&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín Nº 14309-04&idsesion=23308&idpunto=nada&fecha=16/12/2026&inicio=15:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[14:30 hras.]</strong></span>
+            <h1 class="titular serif">Comisión Mixta para Boletín Nº 16743-04</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 43 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 43 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Continuar la discusión y proponer la forma y modo de resolver las discrepancias surgidas durante la tramitación del proyecto de ley que modifica diversos cuerpos legales, con el objeto de facilitar la creación de nuevos establecimientos educacionales (Boletín N° 16.743-04). Bolet&iacute;n N&ordm; 16743-04.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuó la discusión de la propuesta para resolver las discrepancias surgidas durante la tramitación del proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1490&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín Nº 16743-04&idsesion=23292&idpunto=nada&fecha=16/12/2026&inicio=14:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1490&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Comisión Mixta para Boletín Nº 16743-04&idsesion=23292&idpunto=nada&fecha=16/12/2026&inicio=14:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">17/12/2026 <strong>[10:30 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales Bolet&iacute;n N&ordm; 17637-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuar con el estudio del proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar con el estudio del proyecto en una proxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23312&idpunto=nada&fecha=17/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23312&idpunto=nada&fecha=17/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[11:25 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 15 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 15 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros Bolet&iacute;n N&ordm; 15905-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión se abocó al estudio del proyecto de ley que modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros.  En esta ocasión se escuchó al Ministro de Seguridad Pública, señor Martín Arrau.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.  La Comisión acordó fijar un plazo de indicaciones hasta el día viernes 18 de diciembre, a las 16:00 horas en la Secretaría de la Comisión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23306&idpunto=nada&fecha=16/12/2026&inicio=11:25&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23306&idpunto=nada&fecha=16/12/2026&inicio=11:25&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros Bolet&iacute;n N&ordm; 18258-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión se abocó al análisis del proyecto de ley que modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros.
+
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23306&idpunto=nada&fecha=16/12/2026&inicio=11:25&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23306&idpunto=nada&fecha=16/12/2026&inicio=11:25&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[12:45 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 45 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 45 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal Bolet&iacute;n N&ordm; 18881-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Con el objeto  iniciar el estudio del proyecto de ley, en primer trámite constitucional, que deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal (Boletín N° 18.881-25).
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23297&idpunto=nada&fecha=15/12/2026&inicio=12:45&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23297&idpunto=nada&fecha=15/12/2026&inicio=12:45&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[10:30 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 40 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 40 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales Bolet&iacute;n N&ordm; 17637-07.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuar con el estudio del proyecto de ley, en segundo tramite constitucional, que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales (Boletín N° 17.637-07).</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar con el estudio del proyecto en una proxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23284&idpunto=nada&fecha=14/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=186&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento&idsesion=23284&idpunto=nada&fecha=14/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Constitución, Legislación, Justicia y Reglamento y de Economía, unidas</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 50 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 50 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para designar como consejeros del Consejo Directivo de la Agencia de Protección de Datos Personales a las señoras Sandra Quijada Javer y Carmen Domínguez Espinoza y a los señores Leonardo Soto Ferrada, Juan Galli Basili y Roberto Godoy Fuentes, por el período que indica en cada caso  Bolet&iacute;n N&ordm; S 2778-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión se abocó al análisis del Oficio de Su Excelencia el Presidente de la República, mediante el cual solicita el acuerdo del Senado para designar como consejeros del Consejo Directivo de la Agencia de Protección de Datos Personales a las señoras Sandra Quijada Javer y Carmen Domínguez Espinoza y a los señores Leonardo Soto Ferrada, Juan Galli Basili y Roberto Godoy Fuentes, por el período que indica en cada caso.
+
+A esta sesión han sido invitados el Ministro de Economía, Fomento y Turismo, señor Daniel Mas, y el Ministro Secretario General de la Presidencia, señor José García Ruminot.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado.  Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=264&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento y de Economía, unidas&idsesion=23305&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=264&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Constitución, Legislación, Justicia y Reglamento y de Economía, unidas&idsesion=23305&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">17/12/2026 <strong>[11:30 hras.]</strong></span>
+            <h1 class="titular serif">de Cultura, Patrimonio, Artes, Deportes y Recreación</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 40 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 40 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar la temática relativa a la "Pista de Aguas Quietas". </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó la exposición del señor Ministro del Deporte y de los diversos invitados, en relación con el proyecto de la "Pista de Aguas Quietas". Posteriormente, se escucharon las preguntas y opiniones de los senadores, autoridades e invitados presentes.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se acordó oficiar a S.E. el Presidente de la República, con copia al Ministro de Obras Públicas, y del Deporte, respecto de incluir el proyecto de "Pista de Aguas Quietas" en el plan de infraestructura nacional.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1324&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Cultura, Patrimonio, Artes, Deportes y Recreación&idsesion=23313&idpunto=nada&fecha=17/12/2026&inicio=11:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1324&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Cultura, Patrimonio, Artes, Deportes y Recreación&idsesion=23313&idpunto=nada&fecha=17/12/2026&inicio=11:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[15:30 hras.]</strong></span>
+            <h1 class="titular serif">de Cultura, Patrimonio, Artes, Deportes y Recreación</h1>
+            <!--<span class="duracion">[duraci&oacute;n 4 hrs. 4 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 4 hrs 4 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Continuar la discusión en particular del proyecto de ley, en segundo trámite constitucional, de Patrimonio Cultural (Boletín N° 12.712-24). Bolet&iacute;n N&ordm; 12712-24.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuó la discusión en particular del proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1324&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Cultura, Patrimonio, Artes, Deportes y Recreación&idsesion=23288&idpunto=nada&fecha=14/12/2026&inicio=15:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1324&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Cultura, Patrimonio, Artes, Deportes y Recreación&idsesion=23288&idpunto=nada&fecha=14/12/2026&inicio=15:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[15:00 hras.]</strong></span>
+            <h1 class="titular serif">de Derechos Humanos, Nacionalidad y Ciudadanía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 0 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 0 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica la ley N° 18.046, Ley sobre Sociedades Anónimas, con el objeto de establecer obligaciones para promover la protección de derechos humanos, a las personas jurídicas que indica. Bolet&iacute;n N&ordm; 17196-17.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuar el análisis de las iniciativas legislativas vinculadas a Derechos Humanos y Empresas, correspondientes a los proyectos de ley contenidos en los Boletines Nos 17.196-17 y 17.446-17.
+Se escuchó al Director del Instituto Nacional de Derechos Humanos.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Sesionar el lunes 21 de diciembre en Valparaíso, en horario a definir.
+La señora Judith Schönsteiner expondrá en la siguiente sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que establece y regula la debida diligencia de las empresas en el respeto a los derechos humanos, el medio ambiente y el cambio climático Bolet&iacute;n N&ordm; 17446-17.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Continuar el análisis de las iniciativas legislativas vinculadas a Derechos Humanos y Empresas, correspondientes a los proyectos de ley contenidos en los Boletines Nos 17.196-17 y 17.446-17.
+Se escuchó al Director del Instituto Nacional de Derechos Humanos.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Sesionar el lunes 21 de diciembre en Valparaíso, en horario a definir.
+La señora Judith Schönsteiner expondrá en la siguiente sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que dicta normas sobre protección de personas defensoras de la naturaleza y los derechos humanos medioambientales. Bolet&iacute;n N&ordm; 16886-12.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>No se trató este punto.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=199&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Derechos Humanos, Nacionalidad y Ciudadanía&idsesion=23289&idpunto=nada&fecha=15/12/2026&inicio=15:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">17/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Desafíos del Futuro, Ciencia, Tecnología e Innovación</h1>
+            <!--<span class="duracion">[duraci&oacute;n 4 hrs. 14 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 4 hrs 14 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Seminario para analizar el sentido y alcance de la indicación sustitutiva ingresada por el Ejecutivo al proyecto de ley que regula los sistemas de inteligencia artificial (Boletines Nos 15.869-19 y 16.821-19, refundidos).
+
+Se hace presente que el proyecto se encuentra para primer informe en estado de tabla en la Sala del Senado, por lo que la sesión tendrá un carácter meramente informativo.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó a los distintos invitados.
+
+
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=941&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Desafíos del Futuro, Ciencia, Tecnología e Innovación&idsesion=23311&idpunto=nada&fecha=17/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=941&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Desafíos del Futuro, Ciencia, Tecnología e Innovación&idsesion=23311&idpunto=nada&fecha=17/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[15:37 hras.]</strong></span>
+            <h1 class="titular serif">de Desafíos del Futuro, Ciencia, Tecnología e Innovación</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Recibir a la Ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao, para referirse al sentido y alcance de la indicación sustitutiva ingresada por el Ejecutivo al proyecto de ley que regula los sistemas de inteligencia artificial (Boletines Nos 15.869-19 y  16.821-19, refundidos).
+
+Se hace presente que el proyecto se encuentra para primer informe en estado de tabla en la Sala del Senado, por lo que la sesión tendrá un carácter meramente informativo.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se recibió a la Jefa de Gabinete, del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, señora Pamela Gidi,  quien se refirió al sentido y alcance de la indicación sustitutiva ingresada por el Ejecutivo al proyecto de ley que regula los sistemas de inteligencia artificial (Boletines Nos 15.869-19 y  16.821-19, refundidos).
+
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=941&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Desafíos del Futuro, Ciencia, Tecnología e Innovación&idsesion=23287&idpunto=nada&fecha=14/12/2026&inicio=15:37&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=941&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Desafíos del Futuro, Ciencia, Tecnología e Innovación&idsesion=23287&idpunto=nada&fecha=14/12/2026&inicio=15:37&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[09:48 hras.]</strong></span>
+            <h1 class="titular serif">de Economía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 28 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 28 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica la ley N° 20.423, para establecer medidas que garanticen el cumplimiento de estándares de seguridad en servicios de turismo aventura. Bolet&iacute;n N&ordm; 17163-03.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se continuo con el estudio del referido proyecto de ley.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se despachó al proyecto de ley. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23294&idpunto=nada&fecha=15/12/2026&inicio=09:48&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23294&idpunto=nada&fecha=15/12/2026&inicio=09:48&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[17:14 hras.]</strong></span>
+            <h1 class="titular serif">de Economía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 20 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 20 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que regula el desarrollo de plataformas de apuestas en línea. Bolet&iacute;n N&ordm; 14838-03.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se continuó con el estudio de referido proyecto de ley.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23291&idpunto=nada&fecha=14/12/2026&inicio=17:14&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=187&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Economía&idsesion=23291&idpunto=nada&fecha=14/12/2026&inicio=17:14&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[12:02 hras.]</strong></span>
+            <h1 class="titular serif">de Gobierno, Descentralización y Regionalización</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 41 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 41 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios (Boletines N°s 18.338-06; 17.211-06; 18.020-06, y 17.790-06, refundidos).
+
+
+ Bolet&iacute;n N&ordm; 18338-06.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión continuó el estudio del proyecto de ley, escuchando la exposición de los invitados. Y se realizó un intercambio de opiniones con los integrantes de la Comisión.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Proseguirá su estudio en una próxima sesión.  Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=185&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Gobierno, Descentralización y Regionalización&idsesion=23282&idpunto=nada&fecha=14/12/2026&inicio=12:02&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=185&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Gobierno, Descentralización y Regionalización&idsesion=23282&idpunto=nada&fecha=14/12/2026&inicio=12:02&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[10:30 hras.]</strong></span>
+            <h1 class="titular serif">de Hacienda</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 12 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 12 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Informe de Política Monetaria del Banco Central de Chile (IPOM). </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La comisión recibió la presentación de la Presidenta del Banco Central</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23302&idpunto=nada&fecha=16/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23302&idpunto=nada&fecha=16/12/2026&inicio=10:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[10:53 hras.]</strong></span>
+            <h1 class="titular serif">de Hacienda</h1>
+            <!--<span class="duracion">[duraci&oacute;n 10 hrs. 2 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 10 hrs 2 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Otorga reajuste general de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica, y modifica diversos cuerpos legales Bolet&iacute;n N&ordm; 18940-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La comisión recibió las presentaciones del Ministro de Hacienda y de los distintos gremios que solicitaron audiencia junto con abocarse a las materias de su competencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado en general y en particular. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23295&idpunto=nada&fecha=15/12/2026&inicio=10:53&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23295&idpunto=nada&fecha=15/12/2026&inicio=10:53&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[10:29 hras.]</strong></span>
+            <h1 class="titular serif">de Hacienda</h1>
+            <!--<span class="duracion">[duraci&oacute;n 5 hrs. 10 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 5 hrs 10 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Reforma al mercado de capitales y financiamiento de la casa propia Bolet&iacute;n N&ordm; 18643-05.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La comisión se abocó a continuar con la votación en particular.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23281&idpunto=nada&fecha=14/12/2026&inicio=10:29&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=188&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Hacienda&idsesion=23281&idpunto=nada&fecha=14/12/2026&inicio=10:29&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[12:35 hras.]</strong></span>
+            <h1 class="titular serif">de Medio Ambiente, Cambio Climático y Bienes Nacionales</h1>
+            <!--<span class="duracion">[duraci&oacute;n 2 hrs. 6 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 2 hrs 6 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Conocer los antecedentes de la contingencia ambiental de la faena minera Los Bronces, las medidas adoptadas por la Superintendencia del Medio Ambiente SMA, las eventuales responsabilidades de la empresa y las acciones para resguardar el humedal del río Mapocho y la seguridad hídrica de la Región Metropolitana. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escucharon las exposiciones de los invitados y se intercambiaron opiniones respecto de la materia en debate.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar en una próxima sesión invitando al Ministerio Público, Consejo de Defensa del Estado y a la PDI.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=193&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Medio Ambiente, Cambio Climático y Bienes Nacionales&idsesion=23279&idpunto=nada&fecha=14/12/2026&inicio=12:35&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=193&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Medio Ambiente, Cambio Climático y Bienes Nacionales&idsesion=23279&idpunto=nada&fecha=14/12/2026&inicio=12:35&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[09:10 hras.]</strong></span>
+            <h1 class="titular serif">de Minería y Energía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 45 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 45 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>"Hablemos de Codelco: diálogo con las organizaciones de trabajadores".
+
+A esta sesión fueron especialmente invitados representantes de los sindicatos de las Divisiones El Teniente, Ventanas y Andina.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión escuchó a los representantes de los Sindicatos invitados.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=196&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Minería y Energía&idsesion=23300&idpunto=nada&fecha=16/12/2026&inicio=09:10&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=196&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Minería y Energía&idsesion=23300&idpunto=nada&fecha=16/12/2026&inicio=09:10&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[15:35 hras.]</strong></span>
+            <h1 class="titular serif">de Minería y Energía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 8 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 8 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres Bolet&iacute;n N&ordm; 18821-08.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Estudio y votación en general del proyecto de ley que modifica la Ley General de Servicios Eléctricos para facilitar la conexión de infraestructura de recarga de vehículos eléctricos y su acceso al régimen de precios libres.
+
+A esta sesión fueron especialmente invitados: el Ministro de Transportes y Telecomunicaciones; la Ministra de Energía, ACENOR, ACESOL A.G.; el Centro de Movilidad Sostenible, y Empresas Eléctricas A.G.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado en general. Pasa a la Sala del Senado.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=196&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Minería y Energía&idsesion=23285&idpunto=nada&fecha=14/12/2026&inicio=15:35&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=196&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Minería y Energía&idsesion=23285&idpunto=nada&fecha=14/12/2026&inicio=15:35&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Recursos Hídricos, Desertificación y Sequía</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Recibir la exposición de una Delegación de la Escuela de Embajadores Climáticos Indígenas, en torno al tema Seguridad Hídrica y Derecho Humano al Agua.
+
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó a los invitados.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se enviaron diversos oficios respecto del tema abordado.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1009&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Recursos Hídricos, Desertificación y Sequía&idsesion=23301&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1009&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Recursos Hídricos, Desertificación y Sequía&idsesion=23301&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Continuar la discusión de las indicaciones formuladas al proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.998, con el propósito de modernizar y fortalecer el régimen jurídico aplicable a los servicios sanitarios rurales. Bolet&iacute;n N&ordm; 17877-33.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se continuó la votación de las indicaciones.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente. Proseguirá su estudio en la próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1009&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Recursos Hídricos, Desertificación y Sequía&idsesion=23301&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1009&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Recursos Hídricos, Desertificación y Sequía&idsesion=23301&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[12:30 hras.]</strong></span>
+            <h1 class="titular serif">de Relaciones Exteriores</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Aprueba el Protocolo por el cual se adicionan los capítulos de Género y Comercio, y de Micro, Pequeñas y Medianas Empresas, al Tratado de Libre Comercio entre la República de Chile y los Estados Unidos Mexicanos, suscrito en Ciudad de México el 30 de septiembre de 2024 Bolet&iacute;n N&ordm; 17479-10.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión escuchó a los invitados.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=221&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Relaciones Exteriores&idsesion=23298&idpunto=nada&fecha=15/12/2026&inicio=12:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=221&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Relaciones Exteriores&idsesion=23298&idpunto=nada&fecha=15/12/2026&inicio=12:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Salud</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 32 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 32 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica la ley N° 20.850, que Crea un sistema de protección financiera para diagnósticos y tratamientos de alto costo y rinde homenaje póstumo a don Luis Ricarte Soto Gallegos, para modificar la distribución del Fondo y lograr una mayor disponibilidad de recursos en beneficio de los pacientes Bolet&iacute;n N&ordm; 15047-11.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>-Se procedió a votar en general la iniciativa de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Aprobado en general. Pasa a la Sala.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica el período de carencia del subsidio de incapacidad laboral por accidente o enfermedad común, introduce modificaciones en su aplicación al sector público, fortalece las facultades de las Comisiones de Medicina Preventiva e Invalidez, y modifica las normas que indica. Bolet&iacute;n N&ordm; 17678-11.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se tomó conocimiento de las presentaciones efectuadas por los invitados y se efectuó una ronda de consultas por parte de Sus Señorías.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente. Proseguir en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Recibir a la señora Carolina Goic de la Fundación Todas, para que presente los principales resultados de la encuesta Nacional: Cuidados y Salud de las Mujeres en Chile (Fundación Todas/Cadem). </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La señora Carolina Goic de la Fundación Todas, efectuó una presentación sobre el tema convocado.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>-Se acordó solicitar a la Fundación Todas una propuesta de trabajo conjunto para abordar las iniciativas sobre salud de la mujer.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23293&idpunto=nada&fecha=15/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[14:00 hras.]</strong></span>
+            <h1 class="titular serif">de Salud</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 30 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 30 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que regula la venta de bebidas con aditivos  energizantes y sustancias estimulantes a menores de edad (Boletines N°s. 11.058-11 y 15.241-11, refundidos). Bolet&iacute;n N&ordm; 11058-11.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>-Se escucharon las exposiciones de los representantes del Ministerio de Salud y de la Sociedad Chilena de Pediatria, quienes plantearon sus apreciaciones respecto de esta iniciativa.
+Las Honorables Senadoras señoras Cariola y Órdenes adhirieron al proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente. Proseguir en una próxima sesión.
+Se acordaron diversos oficios. </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23283&idpunto=nada&fecha=14/12/2026&inicio=14:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23283&idpunto=nada&fecha=14/12/2026&inicio=14:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Conocer el Plan Verano Seguro en las Ferias Libres de Chile y las medidas propuestas para proteger a feriantes y consumidores frente al calor y la conservación de los alimentos durante el verano 2026-2027.
+
+Para el análisis de este asunto se invitará a la Confederación Gremial Nacional de Organizaciones de Ferias Libres (ASOF C.G.). </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>-Se tomó conocimiento de las propuestas realizadas por los representantes de la ASOF C.G.
+Se propuso realizar gestiones para que el Minsal y el Ministerio de Economía reciban a los directivos de esta asociación para efectos de implementar un plan de acción de verano para las ferias libres del país.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Se acordaron oficios relativos al tema tratado.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23283&idpunto=nada&fecha=14/12/2026&inicio=14:00&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Salud&idsesion=23283&idpunto=nada&fecha=14/12/2026&inicio=14:00&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">15/12/2026 <strong>[11:10 hras.]</strong></span>
+            <h1 class="titular serif">de Seguridad Pública</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 25 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 25 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Recibir a representantes de la Casa de Moneda Chile a fin de conocer el trabajo que realiza dicha empresa y, especialmente, el rol que cumple y las capacidades que ha desarrollado en materias vinculadas a la seguridad documental, trazabilidad, identificación, autenticación y tecnología, como soluciones orientadas a fortalecer la fe pública. </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión recibió al Presidente de Casa de Moneda de Chile, señor Patricio Arrau quien expuso ante los Senadores presentes sobre la materia de la referencia.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley, en primer trámite constitucional, que modifica el Código Procesal Penal y la ley N°19.970, que crea el sistema nacional de registros de ADN, para agilizar las investigaciones penales Bolet&iacute;n N&ordm; 18585-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión inició el estudio de las indicaciones presentadas al proyecto de ley y, para el efecto, recibió al Ministro de Seguridad Pública, señor Martín Arrau.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>La Comisión votó las indicaciones presentadas y despachó el proyecto.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley, en primer trámite constitucional, que regula el uso de la fuerza por parte de Gendarmería de Chile. Bolet&iacute;n N&ordm; 18238-25.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>No se trató este punto. </td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=615&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Seguridad Pública&idsesion=23296&idpunto=nada&fecha=15/12/2026&inicio=11:10&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[09:30 hras.]</strong></span>
+            <h1 class="titular serif">de Transportes y Telecomunicaciones</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 11 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 11 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Proyecto de ley que modifica el Código de Comercio para regular las condiciones de contratación y pago de los servicios de transporte de carga por carretera por empresas de menor tamaño Bolet&iacute;n N&ordm; 18860-15.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se escuchó al Subsecretario de de Economía, señor Karlfranz Koehler. </td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=198&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Transportes y Telecomunicaciones&idsesion=23299&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=198&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Transportes y Telecomunicaciones&idsesion=23299&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Modifica la ley N° 18.290, de Tránsito, para tipificar y sancionar la conducción temeraria de vehículos Bolet&iacute;n N&ordm; 17702-15.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se analizaron y se votaron las indicaciones presentadas al proyecto de ley.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Despachado el proyecto. Pasa a la Sala del Senado.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=198&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Transportes y Telecomunicaciones&idsesion=23299&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=198&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de Transportes y Telecomunicaciones&idsesion=23299&idpunto=nada&fecha=16/12/2026&inicio=09:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[12:30 hras.]</strong></span>
+            <h1 class="titular serif">del Adulto Mayor y Discapacidad</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 40 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 40 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Establece una ley marco para la atención temprana de niños y niñas con discapacidad, rezago del desarrollo o factores de riesgo asociados. Bolet&iacute;n N&ordm; 18547-35.</strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>La Comisión inició el estudio escuchando las exposiciones de los invitados. Se realizaron comentarios y observaciones por parte del Presidente de la Comisión.</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Proseguirá su estudio en una próxima sesión.  Pendiente.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=1133&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=del Adulto Mayor y Discapacidad&idsesion=23307&idpunto=nada&fecha=16/12/2026&inicio=12:30&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=1133&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=del Adulto Mayor y Discapacidad&idsesion=23307&idpunto=nada&fecha=16/12/2026&inicio=12:30&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">16/12/2026 <strong>[15:45 hras.]</strong></span>
+            <h1 class="titular serif">Revisora de Cuentas</h1>
+            <!--<span class="duracion">[duraci&oacute;n 0 hrs. 33 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 0 hrs 33 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar la ejecución presupuestaria y revisar las cuentas de la Corporación.
+
+A esta sesión se encuentran especialmente invitados el Secretario General del Senado, señor Luis Rojas, y el Prosecretario y Tesorero del Senado, señor Andrés Salas.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se analizó la ejecución presupuestaria y revisó las cuentas de la Corporación.
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23310&idpunto=nada&fecha=16/12/2026&inicio=15:45&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23310&idpunto=nada&fecha=16/12/2026&inicio=15:45&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+          
+
+
+          <header class="shadow">
+            <span class="fecha">14/12/2026 <strong>[14:12 hras.]</strong></span>
+            <h1 class="titular serif">Revisora de Cuentas</h1>
+            <!--<span class="duracion">[duraci&oacute;n 1 hrs. 9 min.]</span>-->
+
+            <span class="duracion">[duraci&oacute;n 1 hrs 9 min.]</span>
+
+            <span class="separa"></span><!-- separa -->
+          </header>
+          
+          <div>
+            <table>
+              <tbody>
+                <tr>
+                  <th>TEMA:</th>
+                  <td><strong>Analizar la ejecución presupuestaria y revisar las cuentas de la Corporación.
+
+A esta sesión se encuentran especialmente invitados el Secretario General del Senado, señor Luis Rojas, y el Prosecretario y Tesorero del Senado, señor Andrés Salas.
+ </strong></td>
+                </tr>
+                <tr>
+                  <th>MATERIA:</th>
+                  <td>Se analizó la ejecución presupuestaria y revisaron las cuentas de la Corporación.
+
+
+</td>
+                </tr>
+                <tr>
+                  <th>ACUERDOS:</th>
+                  <td>Continuar en una próxima sesión.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <footer>
+            <span class="go">
+            <a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23286&idpunto=nada&fecha=14/12/2026&inicio=14:12&termino=&lugar=&listado=2" target="_blank">Detalle sesión</a>&nbsp;&nbsp;<a href="/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas_ult&idcomision=202&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=Revisora de Cuentas&idsesion=23286&idpunto=nada&fecha=14/12/2026&inicio=14:12&termino=&lugar=&listado=2" target="_blank">Sesiones del año</a>
+            </span>
+          </footer>
+          
+          
+        </article>
+      </div>
+    </section>
+    <section class="seccion2 sans">
+      <div class="col1">
+        <h2 class="serif">&Uacute;ltima Actividad</h2>
+      	<article>
+          
+          <header class="shadow">
+            <span class="fecha">25/11/2026 <strong></strong></span>
+            <h1 class="titular serif">de Agricultura</h1>
+            <span class="separa"></span><!-- separa -->
+          </header>
+          <div>
+            <table style="width: 97%">
+              <tbody>
+                <tr>
+                  <th style="width: 90px">ACTIVIDAD:</th>
+                  <td><strong>Continuar el análisis del proyecto de ley que modifica la ley N°18.455, que fija normas sobre producción, elaboración y comercialización de alcoholes </strong></td>
+                </tr>
+                <tr>
+                  <th>TEMA:</th>
+                  <td>Continuar el análisis del proyecto de ley que modifica la ley N°18.455, que fija normas sobre producción, elaboración y comercialización de alcoholes etílicos, bebidas alcohólicas y vinagres, y deroga el Libro I de la ley N°17.105</td>
+                </tr>
+                <tr>
+                  <th>SENADORES:</th>
+                  <td><b>Senadores:</b><br>Sepúlveda Orbenes Alejandra<br>Urrutia Bonilla Ignacio<br></td>
+                </tr>
+
+                <tr>
+                  <th>Documentos:</th>
+                  <td></td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+        
+          <header class="shadow">
+            <span class="fecha">23/11/2026 <strong></strong></span>
+            <h1 class="titular serif">de Derechos Humanos, Nacionalidad y Ciudadanía</h1>
+            <span class="separa"></span><!-- separa -->
+          </header>
+          <div>
+            <table style="width: 97%">
+              <tbody>
+                <tr>
+                  <th style="width: 90px">ACTIVIDAD:</th>
+                  <td><strong>Opinión de diversas autoridades, académicos, representantes de organizaciones y de experiencias comparadas, respecto de Derechos Humanos y Empresas</strong></td>
+                </tr>
+                <tr>
+                  <th>TEMA:</th>
+                  <td>Se escuchó a los invitados, quienes se refirieron a Derechos Humanos y Empresas, en el marco de las iniciativas legislativas vinculadas a esta materia, correspondientes a los proyectos de ley contenidos en los Boletines Nos 17.196-17 y 17.446-17.</td>
+                </tr>
+                <tr>
+                  <th>SENADORES:</th>
+                  <td><b>Senadores:</b><br>Campillai Rojas Fabiola<br>Walker Prieto Matías<br></td>
+                </tr>
+
+                <tr>
+                  <th>Documentos:</th>
+                  <td><a class="a1" title="Derechos Humanos y Empresas" href="/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=26936&tipodoc=docto_comision">Documento 1</a>&nbsp;&nbsp;&nbsp;<a class="a1" title="La Debida Diligencia" href="/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=26938&tipodoc=docto_comision">Documento 2</a>&nbsp;&nbsp;&nbsp;<a class="a1" title="Diagnóstico Empresas y Derechos Humanos" href="/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=26939&tipodoc=docto_comision">Documento 3</a></td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+        
+          <header class="shadow">
+            <span class="fecha">28/10/2026 <strong></strong></span>
+            <h1 class="titular serif">de Agricultura</h1>
+            <span class="separa"></span><!-- separa -->
+          </header>
+          <div>
+            <table style="width: 97%">
+              <tbody>
+                <tr>
+                  <th style="width: 90px">ACTIVIDAD:</th>
+                  <td><strong>Escuchar la exposición de profesionales de la Biblioteca del Congreso Nacional sobre el presupuesto del Ministerio de Agricultura para el año 2027.</strong></td>
+                </tr>
+                <tr>
+                  <th>TEMA:</th>
+                  <td>Los integrantes presentes escucharon a los profesionales Paco González y Pablo Morales respecto del presupuesto del Ministerio para 2027, les hicieron preguntas y surgieron solicitudes de información detallada.</td>
+                </tr>
+                <tr>
+                  <th>SENADORES:</th>
+                  <td><b>Senadores:</b><br>Sepúlveda Orbenes Alejandra<br>Urrutia Bonilla Ignacio<br></td>
+                </tr>
+
+                <tr>
+                  <th>Documentos:</th>
+                  <td></td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+        
+          <header class="shadow">
+            <span class="fecha">03/10/2026 <strong></strong></span>
+            <h1 class="titular serif">de Salud</h1>
+            <span class="separa"></span><!-- separa -->
+          </header>
+          <div>
+            <table style="width: 97%">
+              <tbody>
+                <tr>
+                  <th style="width: 90px">ACTIVIDAD:</th>
+                  <td><strong>Visita Consulado de Chile en Peru.</strong></td>
+                </tr>
+                <tr>
+                  <th>TEMA:</th>
+                  <td>Visitar el Consulado de Chile en la ciudad de Tacna y, posteriormente, reunirse con el Colegio Médico del Peru.</td>
+                </tr>
+                <tr>
+                  <th>SENADORES:</th>
+                  <td><b>Senadores:</b><br>Castro González Juan Luis<br>Lee Flores Enrique<br></td>
+                </tr>
+
+                <tr>
+                  <th>Documentos:</th>
+                  <td></td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+        
+          <header class="shadow">
+            <span class="fecha">03/10/2026 <strong></strong></span>
+            <h1 class="titular serif">Comisión Especial de Zonas Extremas y Territorios Especiales</h1>
+            <span class="separa"></span><!-- separa -->
+          </header>
+          <div>
+            <table style="width: 97%">
+              <tbody>
+                <tr>
+                  <th style="width: 90px">ACTIVIDAD:</th>
+                  <td><strong>Visita Consulado de Chile en Peru.</strong></td>
+                </tr>
+                <tr>
+                  <th>TEMA:</th>
+                  <td>Visitar el Consulado de Chile en la ciudad de Tacna y, posteriormente, reunirse con el Colegio Médico del Peru.</td>
+                </tr>
+                <tr>
+                  <th>SENADORES:</th>
+                  <td><b>Senadores:</b><br>Castro González Juan Luis<br>Lee Flores Enrique<br></td>
+                </tr>
+
+                <tr>
+                  <th>Documentos:</th>
+                  <td></td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+         
+        </article>
+      </div>
+    </section>
+  </div>
+  </div>
+
+
+  <!-- Footer-->
+    <footer id="footer">
+<div class="auxi">
+<article class="info-footer aleft span-5">
+
+
+
+
+<a href="" target="_top"  class="logo aleft">
+    <img src="/senado/site/artic/20121116/imag/foto_0000000320121116162329.png" alt="" class="fullwidth">
+</a>
+
+
+
+
+
+
+
+
+<p>Avenida Pedro Montt s/n, Valparaíso. Teléfono: (56-32) 250 4000 / Morandé 441, Santiago. Teléfono: (56-2) 2519 6700</p>
+
+
+
+
+
+<div class="separa"></div>
+</article>
+
+<ul class="aleft link-footer">
+    
+        
+            
+                <li><a href="http://centrorespuestas.senado.cl/public_html/front-end/form_estandar.php" target="_top" > Contacto </a></li>
+            
+        
+    
+</ul>
+
+<article class="contacto">
+    <p class="aleft">Conéctate con el Senado</p>
+    
+        
+            <a href="https://twitter.com/senado_chile" target="_blank" class="ico aleft">
+                <img src="/senado/site/artic/20121113/imag/foto_0000000220121113150105/foto_0000000220121113150105_ic_twitter.png" alt="Síguenos en Twitter" class="fullwidth">
+            </a>
+        
+    
+        
+            <a href="https://instagram.com/senadochile/" target="_blank" class="ico aleft">
+                <img src="/senado/site/artic/20131004/imag/foto_0000000220131004120249/foto_0000000220131004120249_ic_instagram.png" alt="Síguenos en Instagram" class="fullwidth">
+            </a>
+        
+    
+        
+            <a href="https://www.youtube.com/c/TVSENADOCHILE" target="_blank" class="ico aleft">
+                <img src="/senado/site/artic/20121123/imag/foto_0000000120121123213445.png" alt="Síguenos en Youtube" class="fullwidth">
+            </a>
+        
+    
+        
+            <a href="https://www.flickr.com/people/senado_chile/" target="_top" class="ico aleft">
+                <img src="/senado/site/artic/20180622/imag/foto_0000000420180622114741.jpg" alt="" class="fullwidth">
+            </a>
+        
+    
+        
+            <a href="https://www.facebook.com/SenadodeChile/?modal=admin_todo_tour" target="_blank" class="ico aleft">
+                <img src="/senado/site/artic/20190722/imag/foto_0000000320190722105902/foto_0000000320190722105902_ic_facebook.png" alt="Síguenos en facebook" class="fullwidth">
+            </a>
+        
+    
+
+    <div class="separa"></div>
+</article>
+
+<div class="separa"></div>
+
+<ul class="bottom-footer aright">
+    
+</ul>
+
+<div class="separa"></div>
+</div>
+<div class="separa"></div>
+<!-- saltar al top-->
+<div class="access1">
+<a tabindex="-1" href="#header">Click acá para ir directamente al principio de la página</a>
+</div>
+</footer>
+
+
+  <!-- FIN Footer-->
+
+</body>
+</html>
+
+

@@ -1,0 +1,898 @@
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-CL">
+
+<head>
+    <!-- inicio metatags-->
+    <title>Honorable Cámara de Diputadas y Diputados - Chile</title>
+    <meta name="robots" content="index, follow">
+    <meta charset="utf-8">
+    <meta name="description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="og:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <!-- utiles -->
+    <link rel="canonical" href="https://www.camara.cl">
+    <meta name="robots" content="noodp,noydir">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+    <!-- Meta tags Twitter-->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:site" content="https://www.camara.cl">
+    <meta property="twitter:title" content="Honorable Cámara de Diputadas y Diputados">
+    <meta property="twitter:description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="twitter:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <meta property="twitter:url" content="">
+    <!-- Fin Meta tags Twitter-->
+
+    <!-- Meta tags FB  -->
+    <meta property="og:title" content="Honorable Cámara de Diputadas y Diputados">
+    
+    <meta property="og:description" content="Sitio oficial de la Honorable Cámara de Diputados de Chile, organismo encargado por la Constitución Política de la elaboración de las leyes en conjunto con el Gobierno y el Senado">
+    <meta property="og:type" content="Article">
+    <meta property="og:url" content="https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-53">
+    <meta property="og:image" content="https://www.camara.cl/img/escudo2.jpg">
+    <!-- Fin Meta tags FB  -->
+    <!-- fin metatags-->
+    <!-- inicio hojas de estilo-->
+
+    <link type="text/css" rel="stylesheet" href="/css/reset.css" />
+    <link type="text/css" rel="stylesheet" href="/css/global.css" />
+    <link type="text/css" rel="stylesheet" href="/css/menu.css" />
+    <link type="text/css" rel="stylesheet" href="/css/fontAwesome/css/all.css" />
+    <link type="text/css" rel="stylesheet" href="/css/font-awesome.css" />
+    
+
+    
+    <link type="text/css" rel="stylesheet" href="/css/articulo.css">
+    <link type="text/css" rel="stylesheet" href="/css/style.css">
+    <link type="text/css" rel="stylesheet" href="/css/responsive-tabs.css">
+
+
+    <!-- fin hojas de estilo-->
+
+    <!-- inicio javascripts-->
+    <link href="/js-local/jquery/plugins/colorbox/example1/colorbox.css" rel="stylesheet" type="text/css" />
+    <script src="/js-local/jquery/jquery.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/lib/jquery-ui.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/jquery-migrate-1.2.1.min.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/jquery.slimscroll/jquery.slimscroll.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/jquery.bxslider/jquery.bxslider.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/totop/jquery.ui.totop.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/totop/easing.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/menu_acordeon/menu.js" type="text/javascript"></script>
+    <script src="/js-local/jquery/plugins/datepicker/js/i18n/ui.datepicker-es.js" type="text/javascript"></script>
+    <link href="/js-local/jquery/plugins/datepicker/css/ui-lightness/jquery-ui-1.8.16.custom.css" rel="stylesheet" type="text/css" />
+
+    <script src="/js-local/excel/table2excel.js"></script>
+
+    
+    
+        
+    
+
+    <!-- fin javascripts-->
+
+
+    <style type="text/css">
+        .menu li a.selected, .menu-top li a.selected {
+            background: #f04c56;
+            color: #fff;
+        }
+    </style>
+
+    <!--Fin Estilos para marcar botones en Header-->
+
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-34027487-5', 'auto');
+        ga('send', 'pageview');
+
+    </script>
+</head>
+
+
+
+
+
+<body class="bodysite">
+
+    <script>
+        function report() {
+            var frame_top = $('#miIframe').contents().find('body').scrollTop();
+            alert(frame_top);
+        }
+    </script>
+
+    <!-- inicio header-->
+    <script>
+        $(window).scroll(function () {
+            if ($(this).scrollTop() > 1) {
+                $('#header').addClass("sticky");
+            }
+            else {
+                $('#header').removeClass("sticky");
+            }
+        });
+    </script>
+
+
+
+
+    <header id="header" class="grid-12">
+        <div class="auxi">
+            
+            <h1 id="logo" class="aleft">
+                <a target="_top" href="/index.aspx">
+                    <img src="/img/logo_blanco2.png" width="73" height="73" alt="Volver a la Portada del sitio" /></a>
+                <span><span>CÁMARA DE</span>DIPUTADAS Y DIPUTADOS</span>
+            </h1>
+
+            <!--Inicio Botón Responsive-->
+            <div id="button" class="ui-state-default ui-corner-all responsiveBtn">
+                <div class="colBtn">
+                    <div id="button2" class="con">
+                        <div class="bar top"></div>
+                        <div class="bar middle"></div>
+                        <div class="bar bottom"></div>
+                    </div>
+                </div>
+            </div>
+			<script>
+                $(function () {
+                    $("#button").click(function () {
+                        $("#effect").toggleClass("show", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#button").click(function () {
+                        $("#button2").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonA").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button3").toggleClass("open", 1000);
+                        $("#buttonA").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonB").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button4").toggleClass("open", 1000);
+                        $("#buttonB").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonC").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button5").toggleClass("open", 1000);
+                        $("#buttonC").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonD").click(function () {
+                        $("#button6").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonE").click(function () {
+                        $("#button7").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+            <script>
+                $(function () {
+                    $("#buttonF").click(function () {
+                        $("#button8").toggleClass("open", 1000);
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#btnFiscalizacion").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#button9").toggleClass("open", 1000);
+                        $("#btnFiscalizacion").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#buttonCentroPrensa").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#buttonCentroPrensa").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $("#buttonTransparencia").click(function () {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+
+                        $("#buttonTransparencia").parent('li').addClass('cbp-hropen');
+                    });
+                });
+            </script>
+
+            <script>
+                $(function () {
+                    $('.cbp-hrsub').mouseleave(function (e) {
+                        $("#buttonA").parent('li').parent('ul').find('li').removeClass("cbp-hropen");
+                    });
+                });
+            </script>
+
+            <!--Fin Botón Responsive-->
+
+            <div class="head aright">
+                <ul class="menu-top">
+                    <li><a href="/index.aspx" id="btnInicio" class="first transition"><i class="fa fa-home"></i>Inicio</a></li>
+                    <li><a href="/mapa_del_sitio.aspx" id="btnMapa" class="transition">Mapa del sitio</a></li>
+                    <li><a href="/formacion_ciudadana/glosario.aspx" id="btnGlosario" class="transition">Glosario</a></li>
+                    <li><a href="/formacion_ciudadana/faq.aspx" id="btnPreguntas" class="transition">Preguntas Frecuentes</a></li>
+                    <li><a href="/camara/formulario_contacto.aspx" id="btnContacto" class="transition">Contáctenos</a></li>
+                    <li><a href="/camara/visita.aspx" id="btnVisitas" class="transition">Visitas</a></li>
+                </ul>
+                <span class="separa"></span>
+
+                <div class="aright">
+                    <a href="/prensa/television.aspx" class="icono"><span>Canal CDTV</span></a>
+                    <a href="/prensa/radio.aspx" class="icono"><span>Radio</span></a>
+                    <a href="https://www.youtube.com/channel/UCYd5k2TyOyOmUJNx0SH17KA" class="icono social" target="_blank" title="Síguenos en Youtube"><i class="fa fa-youtube fa-2x"></i></a>
+                    <a href="https://x.com/Camara_cl" class="icono social" target="_blank" title="Síguenos en X"><i class="fa fa-x-twitter fa-2x"></i></a>
+                    <a href="https://www.facebook.com/CamaradeDiputadosdeChile" class="icono social" target="_blank" title="Síguenos en Facebook"><i class="fa fa-facebook-square fa-2x"></i></a>
+                    <a href="https://www.instagram.com/diputadasydiputadoscl/" class="icono social" target="_blank" title="Síguenos en Instagram"><i class="fa fa-instagram fa-2x"></i></a>
+                    <a href="https://www.flickr.com/photos/camaradediputadosdechile/" target="_blank" class="icono social" title="Síguenos en Flickr"><i class="fa fa-flickr fa-2x"></i></a>
+
+                    <div class="box-search">
+                        <form id="formBuscar">
+                            <input type="text" id="search_texto" name="search_texto" class="search" aria-label="Buscar en el sitio" placeholder="Buscar en el sitio" onclick="this.value = ''; return false;" />
+                            <button type="submit" class="boton-search fa fa-search" aria-label="Buscar" title="Buscar" onclick="formBuscar.action='/buscador.aspx'   ;formBuscar.submit()"></button>
+                        </form>
+                    </div>
+
+                    <span class="separa"></span>
+                </div>
+
+                <span class="separa"></span>
+            </div>
+
+            <span class="separa"></span>
+
+        </div>
+        <div class="toggler">
+            <div id="effect" class="newClass ui-corner-all box-menu">
+                <div class="logo-resp">
+                    <a href="/index.aspx" target="_top" class="logo-sm aleft">
+                        <img width="73" height="73" alt="Cámara de Diputados de Chile" src="/img/logo_blanco2.png"></a>
+                </div>
+                <div class="head-responsive aleft">
+                    <div class="auxi-responsive">
+                        <ul class="menu-top">
+                            <li><a href="/index.aspx" class="transition">Inicio</a></li>
+                            <li><a href="/mapa_del_sitio.aspx" class="transition">Mapa del sitio</a></li>
+                            <li><a href="/formacion_ciudadana/glosario.aspx" class="transition">Glosario</a></li>
+                            <li><a href="/formacion_ciudadana/faq.aspx" class="transition">Preguntas Frecuentes</a></li>
+                            <li><a href="/camara/formulario_contacto.aspx" class="transition">Contáctenos</a></li>
+                            <li><a href="/camara/visita.aspx" class="transition">Visitas</a></li>
+                        </ul>
+                        <span class="separa"></span>
+                        <a href="/prensa/television.aspx" class="icono"><i class="fa fa-play-circle-o fa-2x"></i><span>Canal de TV</span></a>
+                        <a href="/camara/site/edic/base/port/radio.html" class="icono"><i class="fa fa-volume-down fa-2x"></i><span>Radio</span></a>
+
+                        <div class="box-search">
+                            <input type="text" id="search_texto_responsive" name="search_texto_responsive" class="search" aria-label="Buscar en el sitio" placeholder="Buscar en el sitio" onclick="this.value = ''; return false;" />
+                            <button type="submit" class="boton-search fa fa-search" aria-label="Buscar"></button>
+                        </div>
+                        <span class="separa"></span>
+                    </div>
+                    <span class="separa"></span>
+                </div>
+
+                <nav id="cbp-hrmenu" class="menu-principal cbp-hrmenu">
+                    <ul class="menu">
+                        <li><a href="javascript:void(0);" id="buttonA" target="_top" class="first selected">Actividad Legislativa <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn" id="t1">
+                                <div id="button3" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-actividad-legislativa">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de ley</a></li>
+                                            <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Leyes Publicadas</a></li>
+                                            <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Sala de Sesiones</a></li>
+                                            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                            <li><a href="/sala/default.aspx" target="_blank">Trabajo en Sala</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <!--Ejemplo de rotulo con link-->
+                                            <h4><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de Ley</a></h4>
+                                            <article>
+                                                <span>Destacado</span>
+                                                <h5>
+                                                    Proyecto que crea el Registro de Deudores de Pensiones Alimenticias</h5>
+                                                <br />
+                                                <div style="text-align: justify;">
+                                                    <h5>
+                                                        Se debate en la Cámara el proyecto de ley que modifica la ley Nº14.908, Sobre abandono de familia y pago de pensiones alimenticias, y crea el Registro Nacional de Deudores de Pensiones de Alimentos. La propuesta presentada por el Ejecutivo facilita y mejora el sistema de pago de pensiones alimenticias y promueve el interés superior de niñas, niños y adolescentes, así como el principio de corresponsabilidad.</h5>
+                                                </div>
+                                                <br />
+                                                <h5>N° Boletín:
+                                                <a href="/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=14654&prmBOLETIN=14077-18">14077-18</a>
+                                                </h5>
+                                                <div class="separa"></div>
+                                            </article>
+
+                                            <a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx" class="ver-menu">Ver todos los proyectos<i class="fa fa-angle-right"></i></a>
+                                            <ul>
+                                                <li><a href="/legislacion/ProyectosDeLey/leyes_promulgadas.aspx">Leyes Publicadas</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></h4>
+                                            <ul>
+                                                <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx#marca">Comisiones Legislativas</a></li>
+                                                <li><a href="/legislacion/comisiones/citaciones_todas.aspx">Citaciones</a></li>
+                                                <li><a href="/legislacion/comisiones/resultados_todos.aspx">Resultados</a></li>
+                                            </ul>
+                                            <a href="/legislacion/comisiones/comisiones_permanentes.aspx" class="ver-menu">Ver todas las comisiones<i class="fa fa-angle-right"></i></a>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4 style="line-height: 2em; font-size: 14px;">Sesiones de Sala</h4>
+                                            <ul>
+                                                <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                                <li><a href="/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL" target="_blank">Tabla Semanal</a></li>
+                                                <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                                <li><a href="/legislacion/sesiones_sala/sesiones_sala.aspx">Sesiones de Sala</a></li>
+                                            </ul>
+                                            <a href="/sala/default.aspx" class="ver-menu" target="_blank">Trabajo en Sala<i class="fa fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!--FIN Contenido desplegable-->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="btnFiscalizacion" target="_top">Actividad Fiscalizadora <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button9" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-fiscalizacion">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/fiscalizacion/acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                                            <li><a href="/fiscalizacion/oficios_fiscalizacion/oficiosarticulo52.aspx">Oficios de Fiscalización Artículo 52</a></li>
+                                            <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx">Comisiones Investigadoras</a></li>
+                                            <li><a href="/fiscalizacion/interpelaciones/interpelaciones.aspx">Interpelaciones</a></li>
+                                            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                            <li><a href="fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e información</a></li>
+                                            <li><a href="/fiscalizacion/acusaciones_constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <h4><a>Actividad fiscalizadora</a></h4>
+                                            <ul>
+                                                <li><a href="/fiscalizacion/Acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                                                <li><a href="/fiscalizacion/oficios_fiscalizacion/oficiosarticulo52.aspx">Oficios de Fiscalización Artículo 52</a></li>
+                                                <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx#marca">Comisiones Investigadoras</a></li>
+                                                <li><a href="/fiscalizacion/Interpelaciones/Interpelaciones.aspx">Interpelaciones</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <h4><a>Otras Actividades</a></h4>
+                                            <ul>
+                                                <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                                                <li><a href="/fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e informaciones</a></li>
+                                                <li><a href="/fiscalizacion/Acusaciones_Constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="buttonB" target="_top">Diputadas(os) <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button4" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <!--Contenido desplegable-->
+                            <div class="cbp-hrsub" id="box-diputados">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                            <li><a href="/diputados/diputados.aspx">Diputadas y Diputados</a></li>
+                                            <li><a href="/diputados/partidos_politicos.aspx">Partidos Políticos</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                            <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                            <li><a href="/transparencia/transparencia_activa.aspx">Transparencia</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-4">
+                                            <div class="col grid-5">
+                                                <a href="/diputados/detalle/mociones.aspx?prmID=1009">
+                                                    <img src="/img.aspx?prmId=GRCL1009" width="147" height="152" alt="Foto de Jorge Alessandri Vergara" /></a>
+                                            </div>
+                                            <div class="col grid-6">
+                                                <span class="frase" style="display: none;">"Trabajaremos como Mesa, poniendo a Chile y a su pueblo como norte y referente de nuestras acciones. Poniendo el bienestar del país por sobre cualquier punto de vista o cualquier sesgo"</span>
+                                                <h5><a href="/diputados/detalle/mociones.aspx?prmID=1009">Jorge Alessandri Vergara</a></h5>
+                                                <p>
+                                                    Presidente de la Cámara de Diputadas y Diputados
+                                                     
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col grid-3">
+                                            <ul>
+                                                <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                                <li><a href="/diputados/diputados.aspx#mostrarDiputados">Diputadas y Diputados</a></li>
+                                                <li><a href="/diputados/partidos_politicos.aspx">Partidos Políticos</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/asistencia_resumen.aspx">Asistencia</a></li>
+                                                <li><a href="/legislacion/sala_sesiones/votaciones.aspx">Votaciones</a></li>
+                                                <li><a href="/transparencia/transparencia_activa.aspx">Transparencia</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <a href="/diputados/diputados.aspx#mostrarDiputados" class="ver-menu">Ver más información de las Diputadas y los Diputados<i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--FIN Contenido desplegable-->
+                        </li>
+
+                        <li><a href="javascript:void(0)" id="buttonC" target="_top">Acerca de la Cámara <i class="fa fa-caret-down"></i></a>
+                            <div class="colBtn">
+                                <div id="button5" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-diputados2">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/camara/acerca_de_la_camara.aspx">Organización y Autoridades</a></li>
+                                            <li><a href="/camara/portada_historia.aspx">Historia</a></li>
+                                            <li><a href="/camara/informacion_ciudadana.aspx">Información Ciudadana</a></li>
+                                            <li><a href="/camara/leyes_normas.aspx">Leyes y Normas</a></li>
+                                            <li><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/acerca_de_la_camara.aspx">Organización y Autoridades</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/mesa_directiva.aspx">Mesa Directiva</a></li>
+                                                <li><a href="/camara/autoridades_administrativas.aspx">Autoridades Administrativas</a></li>
+                                                <li><a href="/diputados/diputados.aspx#mostrarDiputados">Diputadas y Diputados</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/portada_historia.aspx">Historia</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/historia_congreso_nacional.aspx">Congreso Nacional</a></li>
+                                                <li><a href="/camara/historia_camara_de_diputados.aspx#mostrarDiputados">Cámara de Diputadas y Diputados</a></li>
+                                                <li><a href="/camara/galeria_historica.aspx">Galería Histórica</a></li>
+                                                <li><a href="/camara/archivo_historico.aspx">Archivo Histórico</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/informacion_ciudadana.aspx">Información Ciudadana</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idMultiverso">Multiverso</a></li>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idMaterialDescargable">Material Descargable</a></li>
+                                                <li><a href="/camara/informacion_ciudadana.aspx/#idGlosarioLegislativo">Glosario Legislativo</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col grid-3 grid-wpad grid-3-add">
+                                            <h4><a href="/camara/leyes_normas.aspx">Leyes y Normas</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/leyes_normas.aspx">Leyes y Normas que rigen a la Cámara de Diputadas y Diputados</a></li>
+                                            </ul>
+                                            <h4><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></h4>
+                                            <ul>
+                                                <li><a href="/camara/formulario_contacto.aspx">Formulario de contacto</a></li>
+                                                <li><a href="/camara/visita.aspx">Visitas</a></li>
+                                            </ul>
+                                            <p>
+                                                Teléfonos:<br>
+                                                (56-32) 250 5000<br>
+                                                (56-2) 2674 7800
+                                            </p>
+                                        </div>
+                                        <a href="/camara/acerca_de_la_camara.aspx" class="ver-menu">Ver más información sobre la Cámara<i class="fa fa-angle-right"></i></a>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+                        <li>
+                            <a href="javascript:void(0)" id="buttonCentroPrensa" target="_top">Centro de Prensa<i class="fa fa-caret-down"></i></a>
+
+                            <div class="colBtn">
+                                <div id="button6" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-centroprensa">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            
+                                            <li><a href="/prensa/prensa_cms.aspx">Prensa</a></li>
+                                            <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                                            <li><a href="/prensa/radio.aspx">Radio Cámara</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3 ">
+                                            <h4><a>Centro de Prensa</a></h4>
+                                            <ul>
+                                                
+                                                <li><a href="/prensa/prensa_cms.aspx">Prensa</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/prensa/radio.aspx">Radio</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+
+
+
+                        <li>
+                            
+                            <a href="javascript:void(0)" id="buttonTransparencia" target="_top">Transparencia<i class="fa fa-caret-down"></i></a>
+
+                            <div class="colBtn">
+                                <div id="button7" class="special-con">
+                                    <div class="bar arrow-top-fall"></div>
+                                    <div class="bar arrow-middle-fall"></div>
+                                    <div class="bar arrow-bottom-fall"></div>
+                                </div>
+                            </div>
+                            <div class="cbp-hrsub" id="box-transparencia">
+                                <div class="cbp-hrsub-inner">
+                                    <div class="show_movil">
+                                        <ul>
+                                            <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                                            <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                                            <li><a href="/transparencia/ley_de_lobby.aspx">Ley del Lobby</a></li>
+                                            <li><a href="/transparencia/FormularioinfLeyTransparencia.aspx">Solicitud de Información Ley de Transparencia</a></li>
+                                            <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="show_desktop">
+                                        <div class="col grid-3">
+                                            <h4>Transparencia</h4>
+                                            <ul>
+                                                <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/ley_de_lobby.aspx">Ley de Lobby</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/datosAbiertos.aspx">Datos Abiertos</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /cbp-hrsub-inner -->
+                            </div>
+                            <!-- /cbp-hrsub -->
+                        </li>
+                    </ul>
+                    <!--Inicializar plugin .superfish()-->
+                    <script src="/js-local/jquery/plugins/HorizontalDropDownMenu/cbpHorizontalMenu.js"></script>
+                    <script>
+                        $(function () {
+                            cbpHorizontalMenu.init();
+                        });
+                    </script>
+                    <span class="separa"></span>
+                </nav>
+
+                <span class="separa"></span>
+            </div>
+        </div>
+
+        <span class="separa"></span>
+    </header>
+    <!-- fin header-->
+
+    <!-- inicio contenido-->
+    <div id="main" class="grid-12">
+
+        
+    <div class="box-menu-seccion">
+        <ul class="menu-port-int">
+            <li><a href="../ProyectosDeLey/leyes_promulgadas.aspx" id="ContentPlaceHolder1_btnLeyPromulgadas">Leyes Promulgadas</a></li>
+            <li><a href="../ProyectosDeLey/proyectos_ley.aspx" id="ContentPlaceHolder1_btnPley">Proyectos de Ley</a></li>
+            <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx" id="ContentPlaceHolder1_btnComisiones">Comisiones</a></li>
+            <li><a href="/legislacion/sesiones_sala/sesiones_sala.aspx" id="ContentPlaceHolder1_btnSala">Sesiones de Sala</a></li>    
+            <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx" id="ContentPlaceHolder1_btnResoluciones">Resoluciones</a></li>
+            <li><a href="/sala/default.aspx" id="ContentPlaceHolder1_A1" target="_blank">Trabajo en Sala</a></li>
+        </ul>
+        <div class="separa"></div>
+    </div>
+    
+    <form method="post" action="./citaciones_semana.aspx?prmSemana=2026-53" id="ctl00">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D7B91B7B" />
+</div>
+        <div class="auxi">           
+            <div class="top-tabs-sesiones">
+                <h4>Citaciones Semana del 28 al 28 de diciembre de 2026</h4>
+                <a href="comisiones_permanentes.aspx" class="volver fa fa-chevron-circle-left"><span style="float: right; cursor: pointer; color: rgb(41, 104, 155); font-weight: bold;">Volver</span></a>
+                <div class="separa"></div>
+                <div style="margin-top: -10px;">
+                    <a href="reportes/verDocumento.aspx?prmSemana=2026-53&prmTipo=CITACIONESSEMANALES" target="_blank" style="font-size:12px;">Descargar (PDF)</a>
+                </div>
+            </div>
+
+            
+                    <article class="grid-12 citaciones">
+                   
+                        <p class="fecha">LUNES, 28 DE DICIEMBRE DE 2026 </p>
+                        <div class="table-responsive">
+                            <table class="tabla">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><p>Comisión</p></th>
+                                        <th scope="col"><p>Horario </p></th>
+                                        <th scope="col"><p>Sala </p></th>
+                                        <th scope="col" class="w40"><p>Citación </p></th>
+                                        <th scope="col" class="w30"><p>Invitados </p></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                            <tr>
+                                                <td>CEI 18 Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2026 y la actualidad, en relación con el incidente medioambiental provocado por el vertimiento de soluciones acuosas derivadas de procesos mineros por parte de Minera Los Bronces al río San Francisco, a partir de noviembre de 2026, y sus efectos en las cuencas de los ríos Mapocho y Maipo, en las regiones Metropolitana de Santiago y de Valparaíso.                                                    
+                                                    <br /><p style="font-size:12px;font-weight:bold; color:red"></p>
+                                                </td>                                                
+                                                <td>13:00 a 16:00</td>
+                                                <td><p>Sala de Lectura<br/>
+                                                    primer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">tratar las materias a que aluden los mandatos conferidos por la Sala, que en copia se adjuntan.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">A esta sesión han sido invitadas (os) los ministros del Interior, señor Claudio Alvarado Andrade; del Medio Ambiente, señora Francisca Toledo Echegaray; de Minería, señor Daniel Mas Valdés; y el Gobernador Regional de la región metropolitana, señor Claudio Orrego Larraín.                    </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                            <tr>
+                                                <td>CEI 18 Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2026 y la actualidad, en relación con el incidente medioambiental provocado por el vertimiento de soluciones acuosas derivadas de procesos mineros por parte de Minera Los Bronces al río San Francisco, a partir de noviembre de 2026, y sus efectos en las cuencas de los ríos Mapocho y Maipo, en las regiones Metropolitana de Santiago y de Valparaíso.                                                    
+                                                    <br /><p style="font-size:12px;font-weight:bold; color:red"></p>
+                                                </td>                                                
+                                                <td>17:00 a 19:30</td>
+                                                <td><p>Sala de Lectura<br/>
+                                                    primer nivel (Presencial)</p></td>
+                                                <td colspan="2">
+                                                    <table cellpadding="5">
+                                                        
+                                                                <tr>
+                                                                    <td class="w40" style="text-align: justify; padding-right: 6px; padding-bottom: 10px; vertical-align: top;">tratar las materias a que aluden los mandatos conferidos por la Sala, que en copia se adjuntan.</td>
+                                                                    <td class="w30" style="text-align: justify; padding-left: 6px; padding-bottom: 6px; vertical-align: top;">A esta sesión han sido invitados (as) los ministros de Agricultura, señor Jaime Campos Quiroga; y de Salud, señora May Chomalí Garib.                    </td>
+                                                                </tr>
+                                                            
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="separa"></div>
+                    </article>
+                
+
+        </div>
+    </form>
+
+
+
+    <div class="separa"></div>
+
+
+    </div>
+    <!-- fin contenido-->
+
+    <!-- inicio footer-->
+    <footer id="footer">
+        <div class="auxi">
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACTIVIDAD LEGISLATIVA</li>
+                    <li><a href="/legislacion/ProyectosDeLey/proyectos_ley.aspx">Proyectos de ley</a></li>
+                    <li><a href="/legislacion/comisiones/comisiones_permanentes.aspx">Comisiones</a></li>
+                    <li><a href="/legislacion/resoluciones/proyectos_resolucion.aspx">Resoluciones</a></li>
+                    <li><a href="/sala/default.aspx" target="_blank">Trabajo en Sala</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACTIVIDAD FISCALIZADORA</li>
+                    <li><a href="/fiscalizacion/acuerdos/proyectos_acuerdo.aspx">Acuerdos</a></li>
+                    <li><a href="/fiscalizacion/comisiones_investigadoras/comisiones_investigadoras.aspx">Comisiones Investigadoras</a></li>
+                    <li><a href="/fiscalizacion/interpelaciones/interpelaciones.aspx">Interpelaciones</a></li>
+                    <li><a href="fiscalizacion/solicitud_antecedentes_informacion/consulta_solicitud.aspx">Solicitud de antecedentes e información</a></li>
+                    <li><a href="/fiscalizacion/acusaciones_constitucionales.aspx">Acusaciones Constitucionales</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">DIPUTADAS Y DIPUTADOS</li>
+                    <li><a href="/diputados/diputados.aspx">Diputadas y Diputados</a></li>
+                    <li><a href="/diputados/partidos_politicos.aspx">Partidos</a></li>
+                    <li><a href="/diputados/bancadas_parlamentarias.aspx">Bancadas Parlamentarias</a></li>
+                    <li><a href="/diputados/grupos_interparlamentarios.aspx">Grupos Interparlamentarios</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">ACERCA DE LA CÁMARA </li>
+                    <li><a href="/camara/acerca_de_la_camara.aspx">Organización</a></li>
+                    <li><a href="/camara/portada_historia.aspx">Historia</a></li>
+                    <li><a href="/camara/leyes_normas.aspx">Marco Normativo</a></li>
+                    <li><a href="/camara/formulario_contacto.aspx">Contacto y Visitas</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">CENTRO DE PRENSA</li>
+                    <li><a href="/cms">Prensa</a></li>
+                    <li><a href="/prensa/television.aspx">Canal CDTV</a></li>
+                    <li><a href="/prensa/radio.aspx">Radio Cámara</a></li>
+
+                </ul>
+                <span class="separa"></span>
+            </div>
+
+
+            <div class="grid-2 aleft">
+                <ul class="list-footer">
+                    <li class="rot">TRANSPARENCIA</li>
+                    <li><a href="/transparencia/transparencia_activa.aspx">Transparencia Activa</a></li>
+                    <li><a href="/transparencia/transparencia_pasiva.aspx">Transparencia Pasiva</a></li>
+                    <li><a href="/transparencia/ley_de_lobby.aspx">Ley del Lobby</a></li>
+                    <li><a href="/transparencia/FormularioinfLeyTransparencia.aspx">Solicitud de Información Ley de Transparencia</a></li>
+                    <li><a href="/transparencia/leydatospersonales.aspx">Ley de Datos Personales</a></li>
+                </ul>
+                <span class="separa"></span>
+            </div>
+            <span class="separa"></span>
+        </div>
+
+
+        <div class="footer-bootom">
+            <div class="auxi">
+                <ul class="logos-footer">
+                    <li><a href="http://www.senado.cl/" target="_blank">
+                        <img src="/img/logo_senado.jpg" width="165" height="65" alt="" /><span>Senado de Chile</span></a></li>
+                    <li><a href="http://www.pjud.cl/" target="_blank">
+                        <img src="/img/logo_poder_judicial.jpg" width="165" height="65" alt="" /><span>Poder judicial</span></a></li>
+                    <li><a href="https://www.tribunalconstitucional.cl/" target="_blank">
+                        <img src="/img/logo_tribunal.jpg" width="165" height="65" alt="" /><span>Tribunal Constitucional</span></a></li>
+                    <li><a href="http://www.gob.cl/" target="_blank">
+                        <img src="/img/logo_gobierno.jpg" width="165" height="65" alt="" /><span>Gobierno de Chile</span></a></li>
+                    <li><a href="https://www.bcn.cl/" target="_blank">
+                        <img src="/img/logo_bcn.jpg" width="165" height="65" alt="" /><span>Biblioteca del Congreso</span></a></li>
+                    <li><a href="https://www.servel.cl/" target="_blank">
+                        <img src="/img/logo_servel.jpg" width="165" height="65" alt="" /><span>Servicio Electoral</span></a></li>
+                </ul>
+
+                <p>
+                    <img src="/img/escudo2.jpg" width="126" height="127" alt="" /><br />
+                    <span>CÁMARA DE DIPUTADAS Y DIPUTADOS DE CHILE</span><br />
+                    Avenida Pedro Montt 2890 Valparaíso.<br />
+                    Compañía 1131, Santiago.<br />
+                    Teléfonos: (56-32) 250 5000 - (56-2) 2674 7800
+                </p>
+                <p><a href="https://webant.camara.cl/" target="_blank">______</a></p>
+                <span class="separa"></span>
+            </div>
+            <span class="separa"></span>
+        </div>
+        <div class="separa"></div>
+    </footer>
+
+    <!-- fin footer-->
+<script>window.__CF$cv$params={r:'a70c56507a9aa29b',t:'MTc5ODQxNjU3Ng==',u:'01a2b9e0919e75dfa277c07ff6bb2dbc',ut:'CiQN72LUCDfLt1A6AH7AflTsXjigZuD8XviKi9m4VBcgiQYahznWu4Aby0fW71WUUpFDrlyK25RrDmjNDmHQIbbh073OGWdZCitiQtJYHhlAUN4OUDxUr-0DOY7AMIbR3iJaDZBtVDxIsIcQUv-Pxk_64vMeDXBSmKsvR1YtvcsUBToWctEBjz8RBtixb8Qfxw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a70c56507a9aa29b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
