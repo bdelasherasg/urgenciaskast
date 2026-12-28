@@ -1,14 +1,63 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-27T22:06-03:00",
+ "actualizado": "2026-12-27T22:45-03:00",
  "conteos": {
-  "urgencias_vigentes": 0,
-  "discusion_inmediata": 0,
-  "vencen_7_dias": 0,
+  "urgencias_vigentes": 53,
+  "discusion_inmediata": 5,
+  "vencen_7_dias": 7,
   "citaciones_7_dias": 0
  },
- "proximos_vencimientos": [],
+ "proximos_vencimientos": [
+  {
+   "boletin": "16300-07",
+   "titulo": "Modifica el Código Penal para extender la legítima defensa privilegiada al funcionario militar o policial que actúe en defensa de su persona o derechos, o de los de un tercero, encontrándose en calidad de franco",
+   "sintesis": "Extiende la legítima defensa privilegiada al policía o militar que, estando de franco, repele una agresión grave contra sí o contra un tercero. La Cámara lo aprobó; el Senado lo revisa.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-12-27",
+   "url": "https://urgenciaskast.cl/p/16300-07.html"
+  },
+  {
+   "boletin": "17662-07",
+   "titulo": "Aumenta sanciones aplicables al delito de atentado contra la autoridad cometido contra miembros de las Fuerzas de Orden y Seguridad Pública",
+   "sintesis": "Sanciona con prisión y multa los insultos graves a carabineros y policías de Investigaciones, y agrava el atentado contra la autoridad. La Cámara lo aprobó; el Senado lo estudia con discusión inmediata.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-12-27",
+   "url": "https://urgenciaskast.cl/p/17662-07.html"
+  },
+  {
+   "boletin": "18211-25",
+   "titulo": "Modifica el Código Penal, con el objeto de tipificar el delito de ocultamiento de identidad en el contexto de eventos masivos y desórdenes públicos",
+   "sintesis": "Aumenta en un grado las penas de ciertos delitos cometidos con el rostro cubierto en reuniones en lugares públicos, y lo suma a las circunstancias agravantes. Está en el Senado, con discusión inmediata.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-12-27",
+   "url": "https://urgenciaskast.cl/p/18211-25.html"
+  },
+  {
+   "boletin": "18478-13",
+   "titulo": "Perfecciona los mecanismos de adaptabilidad de la jornada de trabajo y establece un régimen especial para el sector turismo y actividades conexas",
+   "sintesis": "Amplía los plazos para distribuir la jornada de trabajo y crea un régimen especial para el turismo. Está en primer trámite en la Cámara, con urgencia suma.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-12-27",
+   "url": "https://urgenciaskast.cl/p/18478-13.html"
+  },
+  {
+   "boletin": "18881-25",
+   "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
+   "sintesis": "Deroga la ley que permite reducir las condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal. Está en primer trámite en el Senado, con discusión inmediata.",
+   "urgencia": "Discusión inmediata",
+   "vence": "2026-12-28",
+   "url": "https://urgenciaskast.cl/p/18881-25.html"
+  },
+  {
+   "boletin": "17637-07",
+   "titulo": "Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales",
+   "sintesis": "Crea en el Código Penal el delito de reclutar a niños, niñas o adolescentes para bandas criminales. La Cámara lo aprobó; ahora lo revisa la comisión de Constitución del Senado.",
+   "urgencia": "Suma",
+   "vence": "2026-12-30",
+   "url": "https://urgenciaskast.cl/p/17637-07.html"
+  }
+ ],
  "agenda": [],
  "fichas_recientes": [
   {
