@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:44-03:00",
+ "actualizado": "2026-12-29T04:07-03:00",
  "senado_al": "2026-12-28T19:32-03:00",
  "muestra": false,
  "inicio_gobierno": "2026-03-11",
@@ -24,124 +24,6 @@
   }
  },
  "proyectos": [
-  {
-   "boletin": "18881-25",
-   "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
-   "fecha_ingreso": "2026-11-10",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "Discusión inmediata",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-11-11",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "460-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-11-24",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "482-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-12-01",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "507-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-12-15",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "532-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-12-22",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "561-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2026-11-10",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-10",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Seguridad Pública y a Comisión de Constitución, Legislación, Justicia y Reglamento",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-11",
-     "descripcion": "Cuenta del Mensaje 460-374 que hace presente la urgencia Discusión inmediata",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-24",
-     "descripcion": "Cuenta del Mensaje 482-374 que hace presente la urgencia Discusión inmediata",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-30",
-     "descripcion": "Primer informe de comisión de Seguridad Pública. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-01",
-     "descripcion": "Cuenta del Mensaje 507-374 que hace presente la urgencia Discusión inmediata",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Cuenta del Mensaje 532-374 que hace presente la urgencia Discusión inmediata",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-22",
-     "descripcion": "Cuenta del Mensaje 561-374 que hace presente la urgencia Discusión inmediata",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18881-25",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18881-25",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19549&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 4,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 5,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "Discusión inmediata",
-    "desde": "2026-12-22",
-    "vence": "2026-12-28",
-    "camara": "Senado",
-    "estado": "vigente",
-    "plazo_dias": 6,
-    "oficio": "561-374",
-    "mixta": false
-   },
-   "dias_tramite": 48
-  },
   {
    "boletin": "18956-21",
    "titulo": "Modifica la ley N° 18.892, General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, respecto de la movilidad de los pescadores artesanales propiamente tales",
@@ -206,7 +88,7 @@
     "oficio": "523-374",
     "mixta": false
    },
-   "dias_tramite": 14
+   "dias_tramite": 15
   },
   {
    "boletin": "17637-07",
@@ -640,7 +522,7 @@
     "oficio": "535-374",
     "mixta": false
    },
-   "dias_tramite": 559
+   "dias_tramite": 560
   },
   {
    "boletin": "18965-21",
@@ -706,7 +588,7 @@
     "oficio": "528-374",
     "mixta": false
    },
-   "dias_tramite": 13
+   "dias_tramite": 14
   },
   {
    "boletin": "11929-13",
@@ -895,7 +777,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 3084
+   "dias_tramite": 3085
   },
   {
    "boletin": "12213-07",
@@ -1423,7 +1305,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 2993
+   "dias_tramite": 2994
   },
   {
    "boletin": "12712-24",
@@ -2397,7 +2279,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 2751
+   "dias_tramite": 2752
   },
   {
    "boletin": "14767-03",
@@ -2634,7 +2516,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1832
+   "dias_tramite": 1833
   },
   {
    "boletin": "15261-25",
@@ -3084,7 +2966,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1606
+   "dias_tramite": 1607
   },
   {
    "boletin": "15850-11",
@@ -4072,7 +3954,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 1350
+   "dias_tramite": 1351
   },
   {
    "boletin": "16143-02",
@@ -5338,7 +5220,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1244
+   "dias_tramite": 1245
   },
   {
    "boletin": "16286-07",
@@ -5707,7 +5589,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1200
+   "dias_tramite": 1201
   },
   {
    "boletin": "16725-06",
@@ -6017,7 +5899,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1000
+   "dias_tramite": 1001
   },
   {
    "boletin": "16948-07",
@@ -6236,7 +6118,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 922
+   "dias_tramite": 923
   },
   {
    "boletin": "17111-07",
@@ -6446,7 +6328,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 846
+   "dias_tramite": 847
   },
   {
    "boletin": "17163-03",
@@ -6739,7 +6621,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 825
+   "dias_tramite": 826
   },
   {
    "boletin": "17170-07",
@@ -7099,7 +6981,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 810
+   "dias_tramite": 811
   },
   {
    "boletin": "17628-13",
@@ -7443,7 +7325,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 552
+   "dias_tramite": 553
   },
   {
    "boletin": "17914-13",
@@ -7702,7 +7584,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 444
+   "dias_tramite": 445
   },
   {
    "boletin": "18029-17",
@@ -7960,7 +7842,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 369
+   "dias_tramite": 370
   },
   {
    "boletin": "18072-02",
@@ -8071,7 +7953,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 339
+   "dias_tramite": 340
   },
   {
    "boletin": "18255-31",
@@ -8435,7 +8317,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 224
+   "dias_tramite": 225
   },
   {
    "boletin": "18282-07",
@@ -8711,7 +8593,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 227
+   "dias_tramite": 228
   },
   {
    "boletin": "18286-03",
@@ -9000,7 +8882,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 209
+   "dias_tramite": 210
   },
   {
    "boletin": "18314-07",
@@ -9345,7 +9227,7 @@
     "oficio": "552-374",
     "mixta": false
    },
-   "dias_tramite": 203
+   "dias_tramite": 204
   },
   {
    "boletin": "18331-17",
@@ -9482,7 +9364,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 206
+   "dias_tramite": 207
   },
   {
    "boletin": "18378-18",
@@ -9771,7 +9653,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 192
+   "dias_tramite": 193
   },
   {
    "boletin": "18389-04",
@@ -10110,7 +9992,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 188
+   "dias_tramite": 189
   },
   {
    "boletin": "18427-07",
@@ -10274,7 +10156,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 178
+   "dias_tramite": 179
   },
   {
    "boletin": "18464-14",
@@ -10586,7 +10468,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 166
+   "dias_tramite": 167
   },
   {
    "boletin": "18576-06",
@@ -10747,7 +10629,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 144
+   "dias_tramite": 145
   },
   {
    "boletin": "18584-25",
@@ -10998,7 +10880,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 133
+   "dias_tramite": 134
   },
   {
    "boletin": "18754-17",
@@ -11167,7 +11049,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 70
+   "dias_tramite": 71
   },
   {
    "boletin": "18803-13",
@@ -11316,7 +11198,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 62
+   "dias_tramite": 63
   },
   {
    "boletin": "18806-07",
@@ -11421,7 +11303,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 62
+   "dias_tramite": 63
   },
   {
    "boletin": "18819-03",
@@ -11558,7 +11440,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 61
+   "dias_tramite": 62
   },
   {
    "boletin": "18866-07",
@@ -11669,7 +11551,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 54
+   "dias_tramite": 55
   },
   {
    "boletin": "18903-07",
@@ -11774,7 +11656,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 35
+   "dias_tramite": 36
   },
   {
    "boletin": "8654-15",
@@ -12280,7 +12162,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 5172
+   "dias_tramite": 5173
   },
   {
    "boletin": "15047-11",
@@ -12626,7 +12508,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1693
+   "dias_tramite": 1694
   },
   {
    "boletin": "15767-29",
@@ -12900,7 +12782,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1377
+   "dias_tramite": 1378
   },
   {
    "boletin": "16248-29",
@@ -13152,7 +13034,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1216
+   "dias_tramite": 1217
   },
   {
    "boletin": "16391-01",
@@ -14283,7 +14165,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1152
+   "dias_tramite": 1153
   },
   {
    "boletin": "16553-12",
@@ -15238,7 +15120,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1083
+   "dias_tramite": 1084
   },
   {
    "boletin": "16708-11",
@@ -15493,7 +15375,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 999
+   "dias_tramite": 1000
   },
   {
    "boletin": "16709-11",
@@ -15761,7 +15643,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 999
+   "dias_tramite": 1000
   },
   {
    "boletin": "17088-12",
@@ -15864,7 +15746,7 @@
     "oficio": "557-374",
     "mixta": false
    },
-   "dias_tramite": 844
+   "dias_tramite": 845
   },
   {
    "boletin": "18258-07",
@@ -16193,7 +16075,7 @@
     "oficio": "566-374",
     "mixta": false
    },
-   "dias_tramite": 224
+   "dias_tramite": 225
   },
   {
    "boletin": "18644-14",
@@ -16428,7 +16310,7 @@
     "oficio": "566-374",
     "mixta": false
    },
-   "dias_tramite": 98
+   "dias_tramite": 99
   },
   {
    "boletin": "18957-06",
@@ -16525,7 +16407,7 @@
     "oficio": "554-374",
     "mixta": false
    },
-   "dias_tramite": 14
+   "dias_tramite": 15
   },
   {
    "boletin": "18208-25",
@@ -16922,7 +16804,7 @@
     "oficio": "571-374",
     "mixta": false
    },
-   "dias_tramite": 252
+   "dias_tramite": 253
   },
   {
    "boletin": "17567-11",
@@ -17246,7 +17128,7 @@
     "oficio": "1605-373",
     "mixta": false
    },
-   "dias_tramite": 574
+   "dias_tramite": 575
   },
   {
    "boletin": "17486-07",
@@ -17552,7 +17434,7 @@
     "oficio": "376-374",
     "mixta": false
    },
-   "dias_tramite": 627
+   "dias_tramite": 628
   },
   {
    "boletin": "17125-25",
@@ -17733,7 +17615,7 @@
     "oficio": "395-374",
     "mixta": false
    },
-   "dias_tramite": 838
+   "dias_tramite": 839
   },
   {
    "boletin": "14309-04",
@@ -18485,7 +18367,7 @@
     "oficio": "543-374",
     "mixta": true
    },
-   "dias_tramite": 2022
+   "dias_tramite": 2023
   },
   {
    "boletin": "16743-04",
@@ -19103,7 +18985,7 @@
     "oficio": "543-374",
     "mixta": true
    },
-   "dias_tramite": 993
+   "dias_tramite": 994
   },
   {
    "boletin": "16300-07",
@@ -19425,7 +19307,7 @@
     "oficio": "544-374",
     "mixta": false
    },
-   "dias_tramite": 1190
+   "dias_tramite": 1191
   },
   {
    "boletin": "17662-07",
@@ -19700,7 +19582,7 @@
     "oficio": "544-374",
     "mixta": false
    },
-   "dias_tramite": 546
+   "dias_tramite": 547
   },
   {
    "boletin": "18211-25",
@@ -20021,7 +19903,7 @@
     "oficio": "543-374",
     "mixta": false
    },
-   "dias_tramite": 250
+   "dias_tramite": 251
   },
   {
    "boletin": "18478-13",
@@ -20297,7 +20179,125 @@
     "oficio": "548-374",
     "mixta": false
    },
-   "dias_tramite": 160
+   "dias_tramite": 161
+  },
+  {
+   "boletin": "18881-25",
+   "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
+   "fecha_ingreso": "2026-11-10",
+   "iniciativa": "Moción",
+   "camara_origen": "Senado",
+   "urgencia_actual": "Discusión inmediata",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-11-11",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "460-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-11-24",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "482-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-01",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "507-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-15",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "532-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-22",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "561-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Seguridad Pública y a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-11",
+     "descripcion": "Cuenta del Mensaje 460-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-24",
+     "descripcion": "Cuenta del Mensaje 482-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-30",
+     "descripcion": "Primer informe de comisión de Seguridad Pública. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-01",
+     "descripcion": "Cuenta del Mensaje 507-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 532-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "descripcion": "Cuenta del Mensaje 561-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18881-25",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18881-25",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19549&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 4,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 5,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Discusión inmediata",
+    "desde": "2026-12-22",
+    "vence": "2026-12-28",
+    "camara": "Senado",
+    "estado": "vencida",
+    "plazo_dias": 6,
+    "oficio": "561-374",
+    "mixta": false
+   },
+   "dias_tramite": 49
   },
   {
    "boletin": "18315-07",
@@ -20534,7 +20534,7 @@
     "oficio": "326-374",
     "mixta": false
    },
-   "dias_tramite": 203
+   "dias_tramite": 204
   },
   {
    "boletin": "18590-07",
@@ -20717,7 +20717,7 @@
     "oficio": "437-374",
     "mixta": false
    },
-   "dias_tramite": 140
+   "dias_tramite": 141
   },
   {
    "boletin": "18643-05",
@@ -21142,7 +21142,7 @@
     "oficio": "556-374",
     "mixta": false
    },
-   "dias_tramite": 110
+   "dias_tramite": 111
   },
   {
    "boletin": "18436-15",
@@ -21422,7 +21422,7 @@
     "oficio": "517-374",
     "mixta": false
    },
-   "dias_tramite": 173
+   "dias_tramite": 174
   }
  ],
  "errores_de_consulta": 67,

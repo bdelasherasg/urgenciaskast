@@ -1,22 +1,14 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-28T19:44-03:00",
+ "actualizado": "2026-12-29T04:07-03:00",
  "conteos": {
-  "urgencias_vigentes": 51,
-  "discusion_inmediata": 1,
-  "vencen_7_dias": 4,
-  "citaciones_7_dias": 0
+  "urgencias_vigentes": 50,
+  "discusion_inmediata": 0,
+  "vencen_7_dias": 3,
+  "citaciones_7_dias": 9
  },
  "proximos_vencimientos": [
-  {
-   "boletin": "18881-25",
-   "titulo": "Deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal",
-   "sintesis": "Deroga la ley que permite reducir las condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal. Está en primer trámite en el Senado, con discusión inmediata.",
-   "urgencia": "Discusión inmediata",
-   "vence": "2026-12-28",
-   "url": "https://urgenciaskast.cl/p/18881-25.html"
-  },
   {
    "boletin": "18956-21",
    "titulo": "Modifica la ley N° 18.892, General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, respecto de la movilidad de los pescadores artesanales propiamente tales",
@@ -56,9 +48,162 @@
    "urgencia": "Suma",
    "vence": "2027-01-05",
    "url": "https://urgenciaskast.cl/p/12213-07.html"
+  },
+  {
+   "boletin": "12712-24",
+   "titulo": "Ley de Patrimonio Cultural",
+   "sintesis": "Cambia la Ley de Monumentos Nacionales por una Ley de Patrimonio Cultural, con un Consejo Nacional del Patrimonio Cultural. Está en segundo trámite en el Senado, en la Comisión de Cultura.",
+   "urgencia": "Suma",
+   "vence": "2027-01-05",
+   "url": "https://urgenciaskast.cl/p/12712-24.html"
   }
  ],
- "agenda": [],
+ "agenda": [
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+   "proyectos": [
+    {
+     "boletin": "18819-03",
+     "titulo": "Fomenta la industria de capital de riesgo, mediante la autorización a la Corporación de Fomento de la Producción para participar como aportante en fondos de fondos y en fondos de capital de riesgo",
+     "sintesis": "Autoriza a CORFO a aportar a fondos de capital de riesgo y fondos de fondos para movilizar inversión privada. Está en primer trámite en la Cámara, con urgencia Suma.",
+     "url": "https://urgenciaskast.cl/p/18819-03.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "12:00",
+   "camara": "Senado",
+   "organo": "Comisión de Gobierno, Descentralización y Regionalización",
+   "proyectos": [
+    {
+     "boletin": "17211-06",
+     "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de establecer los requisitos que indica, para las empresas que ofrecen el suministro de raciones alimenticias.",
+     "sintesis": "Exige a las empresas que venden raciones de comida al Estado acreditar patrimonio, dar una garantía para finiquitos y contratar un seguro de salud. Está en primer trámite en el Senado, refundido con otros tres proyectos.",
+     "url": "https://urgenciaskast.cl/p/17211-06.html"
+    },
+    {
+     "boletin": "17790-06",
+     "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección de las personas trabajadoras de empresas prestadoras de servicios de alimentación.",
+     "sintesis": "Busca proteger a las manipuladoras de alimentos en las licitaciones públicas: continuidad laboral, tope de raciones y retención de pagos para finiquitos. Está en primer trámite en el Senado, refundido con otros tres proyectos.",
+     "url": "https://urgenciaskast.cl/p/17790-06.html"
+    },
+    {
+     "boletin": "18020-06",
+     "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, en materia de condiciones laborales del personal que se desempeña en la manipulación de alimentos",
+     "sintesis": "Permite incluir en los contratos de alimentación pública condiciones de infraestructura, un tope de 50 raciones por manipuladora e informes financieros. Está en primer trámite en el Senado, refundido con otros tres proyectos.",
+     "url": "https://urgenciaskast.cl/p/18020-06.html"
+    },
+    {
+     "boletin": "18338-06",
+     "titulo": "Modifica la ley N° 19.886, Ley de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, con el objeto de fortalecer la protección laboral del personal que se desempeña en la manipulación de alimentos y asegurar la correcta prestación de dichos servicios",
+     "sintesis": "Permite sancionar a las empresas de alimentación pública que incumplan y excluye por cinco años a las que deban sueldos o finiquitos. Es el proyecto matriz de cuatro refundidos, en primer trámite en el Senado.",
+     "url": "https://urgenciaskast.cl/p/18338-06.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "14:50",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Cultura, Artes y Comunicaciones",
+   "proyectos": [
+    {
+     "boletin": "18151-24",
+     "titulo": "Modifica la ley N° 19.132, que crea empresa Televisión Nacional de Chile, con el objeto de modernizar su misión y estrategia de gobernanza",
+     "sintesis": "",
+     "url": "https://urgenciaskast.cl/p/18151-24.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "14:50",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Desarrollo Social, Superación de la Pobreza y Planificación",
+   "proyectos": [
+    {
+     "boletin": "17645-18",
+     "titulo": "Establece derecho de atención preferente para realizar trámites presenciales y de priorización en el otorgamiento de prestaciones y beneficios sociales, a personas que indica",
+     "sintesis": "Da atención preferente a las embarazadas en trámites ante el Estado y prioridad en beneficios a ellas y a niños en programas de protección. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/17645-18.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "14:50",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+   "proyectos": [
+    {
+     "boletin": "18507-04",
+     "titulo": "Incorpora la alfabetización en materias digitales y sobre inteligencia artificial en el curriculum educacional",
+     "sintesis": "Incorpora a los objetivos de la enseñanza básica y media aprender a programar y a entender la inteligencia artificial. Está en primer trámite en la Cámara.",
+     "url": "https://urgenciaskast.cl/p/18507-04.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "14:50",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Seguridad Ciudadana",
+   "proyectos": [
+    {
+     "boletin": "18957-06",
+     "titulo": "Establece un mecanismo excepcional de salida voluntaria para migrantes irregulares",
+     "sintesis": "",
+     "url": "https://urgenciaskast.cl/p/18957-06.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "14:50",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de la Familia",
+   "proyectos": [
+    {
+     "boletin": "18326-18",
+     "titulo": "Refuerza la protección integral de niños, niñas y adolescentes en procesos judiciales y establece medidas de prevención y sanción de falsos informes y denuncias",
+     "sintesis": "Busca prevenir y sancionar las denuncias falsas y los informes técnicos sin rigor en procesos judiciales de familia. Es una moción en primer trámite en la Cámara, sin urgencia.",
+     "url": "https://urgenciaskast.cl/p/18326-18.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "15:30",
+   "camara": "Senado",
+   "organo": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
+   "proyectos": [
+    {
+     "boletin": "12712-24",
+     "titulo": "Ley de Patrimonio Cultural",
+     "sintesis": "Cambia la Ley de Monumentos Nacionales por una Ley de Patrimonio Cultural, con un Consejo Nacional del Patrimonio Cultural. Está en segundo trámite en el Senado, en la Comisión de Cultura.",
+     "url": "https://urgenciaskast.cl/p/12712-24.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "17:15",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
+   "proyectos": [
+    {
+     "boletin": "18331-17",
+     "titulo": "Modifica la ley N° 20.405, del Instituto Nacional de Derechos Humanos, en materia de transparencia, responsabilidad institucional, gobierno corporativo y rendición de cuentas",
+     "sintesis": "Modifica la ley del Instituto Nacional de Derechos Humanos para cambiar su gobierno, su transparencia y su rendición de cuentas. Es una moción en primer trámite en la Cámara, con urgencia Suma.",
+     "url": "https://urgenciaskast.cl/p/18331-17.html"
+    }
+   ]
+  }
+ ],
  "fichas_recientes": [
   {
    "boletin": "13928-07",
