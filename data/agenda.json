@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-29T04:09-03:00",
+ "actualizado": "2026-12-29T07:44-03:00",
  "desde": "2026-12-29",
  "hasta": "2027-01-11",
  "fuentes": {
   "senado": {
    "estado": "ok",
-   "consultado": "2026-12-28T19:30",
+   "consultado": "2026-12-29T07:30",
    "citaciones": 14,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
    "estado": "asistida",
-   "consultado": "2026-12-28T19:31",
-   "citaciones": 27,
+   "consultado": "2026-12-29T07:31",
+   "citaciones": 28,
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-29T04:08",
+   "consultado": "2026-12-29T07:44",
    "sesiones": 5,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
    "estado": "ok",
-   "consultado": "2026-12-28T19:30",
+   "consultado": "2026-12-29T07:30",
    "sesiones": 4,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
@@ -35,23 +35,40 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-29T04:08",
+   "consultado": "2026-12-29T07:44",
    "grupos": 8
   },
   "resultados_senado": {
    "estado": "ok",
-   "consultado": "2026-12-28T19:31",
+   "consultado": "2026-12-29T07:30",
    "sesiones": 8,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones"
   },
   "plazos_indicaciones": {
    "estado": "ok",
-   "consultado": "2026-12-28T19:31",
+   "consultado": "2026-12-29T07:30",
    "plazos": 1,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
  },
  "sesiones": [
+  {
+   "fecha": "2026-12-29",
+   "hora": "10:30",
+   "horario": "10:30 a 12:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión Especial Investigadora (CEI 18) Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2022 y la actualidad, en relación con el incidente medioambiental provocado por el vertimi",
+   "lugar": "Sala de Lectura, primer nivel (Presencial)",
+   "materias": [
+    "recibir al Superintendente del Medio Ambiente, señor Emanuel Ibarra Soto, y al director nacional (S) del Servicio Nacional de Geología y Minería de Chile (SERNAGEOMIN), señor Mauricio Lorca Miranda."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Investigadora"
+  },
   {
    "fecha": "2027-01-04",
    "hora": "10:00",
@@ -569,7 +586,7 @@
    "lugar": "Sala Manuel Bustos Huerta, tercer nivel (Presencial)",
    "materias": [
     "La sesión tiene por objeto iniciar el estudio del proyecto de acuerdo, originado en mensaje de S.E. el Presidente de la República, en segundo trámite constitucional, que aprueba el “Acuerdo de Coproducción Audiovisual entre la República de Chile y la República Oriental del Uruguay”, suscrito en Santiago, Chile, el 11 de abril de 2025\". Boletín N° 18.628-10(S).",
-    "Para estos efectos, se encuentra invitado el señor Ministro de Relaciones Exteriores, don Francisco Pérez Mackenna."
+    "Para estos efectos, se encuentra invitado el señor Subsecretario de Relaciones Exteriores, don Patricio Torres Espinosa."
    ],
    "boletines": [
     "18628-10"
