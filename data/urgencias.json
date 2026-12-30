@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-30T14:01-03:00",
- "senado_al": "2026-12-29T07:31-03:00",
+ "actualizado": "2026-12-30T17:52-03:00",
+ "senado_al": "2026-12-30T20:38-03:00",
  "muestra": false,
  "inicio_gobierno": "2026-03-11",
  "niveles": [
@@ -9597,7 +9597,7 @@
    "camara_origen": "Cámara de Diputados",
    "urgencia_actual": "Suma",
    "etapa": "Segundo trámite constitucional (Senado)",
-   "subetapa": "Boletín de indicaciones de Educación",
+   "subetapa": "Segundo informe de comisión de Educación",
    "estado": "En tramitación",
    "urgencias": [
     {
@@ -9903,6 +9903,18 @@
     {
      "fecha": "2026-12-21",
      "descripcion": "Cuenta del Mensaje 542-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-30",
+     "descripcion": "Boletín de indicaciones .",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-30",
+     "descripcion": "Oficio N° IF 332/2. Informe Financiero",
      "etapa": "Segundo trámite constitucional",
      "camara": "Senado"
     }
@@ -15013,6 +15025,12 @@
     {
      "fecha": "2026-12-01",
      "descripcion": "Cuenta del Mensaje 509-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Oficio N° MA-47-2026 a la Corte Suprema",
      "etapa": "Segundo trámite constitucional",
      "camara": "Senado"
     },
@@ -21425,7 +21443,7 @@
    "dias_tramite": 175
   }
  ],
- "errores_de_consulta": 68,
+ "errores_de_consulta": 66,
  "conservados_sin_respuesta": 0,
  "cargados_a_mano": 0
 }

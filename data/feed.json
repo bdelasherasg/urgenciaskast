@@ -1,12 +1,12 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-30T14:01-03:00",
+ "actualizado": "2026-12-30T17:52-03:00",
  "conteos": {
   "urgencias_vigentes": 49,
   "discusion_inmediata": 0,
   "vencen_7_dias": 37,
-  "citaciones_7_dias": 19
+  "citaciones_7_dias": 27
  },
  "proximos_vencimientos": [
   {
@@ -107,6 +107,26 @@
   },
   {
    "fecha": "2027-01-04",
+   "hora": "13:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Seguridad Ciudadana",
+   "proyectos": [
+    {
+     "boletin": "18612-07",
+     "titulo": "Modifica diversos cuerpos legales para fortalecer la protección de redes de suministro de servicios públicos o domiciliarios",
+     "sintesis": "",
+     "url": "https://urgenciaskast.cl/p/18612-07.html"
+    },
+    {
+     "boletin": "18964-02",
+     "titulo": "Incorpora mecanismos de control destinados a prevenir, detectar y restringir la comercialización de armas por parte de los operadores de comercio electrónico y sus plataformas",
+     "sintesis": "",
+     "url": "https://urgenciaskast.cl/p/18964-02.html"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
    "hora": "14:50",
    "camara": "Cámara de Diputados",
    "organo": "Comisión de Cultura, Artes y Comunicaciones",
@@ -193,7 +213,7 @@
    "fecha": "2027-01-04",
    "hora": "17:15",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
+   "organo": "Comisión de Derechos Humanos y Pueblos Originarios Suspendida",
    "proyectos": [
     {
      "boletin": "18331-17",
@@ -205,43 +225,41 @@
   },
   {
    "fecha": "2027-01-05",
-   "hora": "10:30",
+   "hora": "09:30",
    "camara": "Senado",
-   "organo": "Comisión de Hacienda",
+   "organo": "Comisión de Economía",
    "proyectos": [
     {
-     "boletin": "16553-12",
-     "titulo": "Fortalece y mejora la eficacia de la fiscalización y el cumplimiento de la regulación ambiental a cargo de la Superintendencia del Medio Ambiente, y regula otras materias que indica",
-     "sintesis": "Da más facultades a la Superintendencia del Medio Ambiente para fiscalizar y sancionar, y fija reglas sobre ruidos. Está en segundo trámite en el Senado, con segundo informe de comisión y urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/16553-12.html"
+     "boletin": "18286-03",
+     "titulo": "Modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados",
+     "sintesis": "Permite reemplazar la autorización de firmas ante notario por firma electrónica avanzada con sellado de tiempo y admite pagarés electrónicos. La Cámara lo aprobó y ahora lo revisa el Senado.",
+     "url": "https://urgenciaskast.cl/p/18286-03.html"
     }
    ]
   },
   {
    "fecha": "2027-01-05",
-   "hora": "11:15",
+   "hora": "09:30",
    "camara": "Senado",
-   "organo": "Comisión de Familia, Infancia y Adolescencia",
+   "organo": "Comisión de Salud",
    "proyectos": [
     {
-     "boletin": "18255-31",
-     "titulo": "Establece un beneficio de compensación por la compra de pañales y de medicamentos",
-     "sintesis": "Crea un beneficio que devuelve el IVA de pañales y medicamentos de uso permanente a los hogares del 80 por ciento más vulnerable. La Cámara lo aprobó y está en el Senado, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/18255-31.html"
-    }
-   ]
-  },
-  {
-   "fecha": "2027-01-05",
-   "hora": "12:30",
-   "camara": "Senado",
-   "organo": "Comisión de Defensa Nacional",
-   "proyectos": [
+     "boletin": "11058-11",
+     "titulo": "Regula la venta de bebidas con aditivos energizantes y sustancias estimulantes a menores de edad.",
+     "sintesis": "Prohíbe vender bebidas con aditivos energizantes y estimulantes a menores de edad. Es una moción del Senado de 2016, refundida con otro proyecto en 2022. Espera el primer informe de la Comisión de Salud.",
+     "url": "https://urgenciaskast.cl/p/11058-11.html"
+    },
     {
-     "boletin": "16143-02",
-     "titulo": "Para la protección de la infraestructura crítica del país",
-     "sintesis": "Crea un régimen para proteger la infraestructura crítica del país, con catálogo, planes y deberes para sus operadores. Está en primer trámite en el Senado, con urgencia suma.",
-     "url": "https://urgenciaskast.cl/p/16143-02.html"
+     "boletin": "15241-11",
+     "titulo": "Prohíbe la venta a menores de edad de bebidas energéticas que contengan aditivos energizantes y sustancias estimulantes.",
+     "sintesis": "Prohíbe vender, ofrecer o entregar a menores de edad bebidas energéticas y similares que pongan en riesgo su salud. Moción de 2022, refundida con el boletín 11.058-11, en primer trámite en el Senado.",
+     "url": "https://urgenciaskast.cl/p/15241-11.html"
+    },
+    {
+     "boletin": "17678-11",
+     "titulo": "Modifica el periodo de carencia del subsidio de incapacidad laboral por accidente o enfermedad común, introduce modificaciones en su aplicación al sector público, fortalece las facultades de las Comisiones de Medicina Preventiva e Invalidez, y modifica las normas que indica",
+     "sintesis": "",
+     "url": "https://urgenciaskast.cl/p/17678-11.html"
     }
    ]
   }

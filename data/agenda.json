@@ -1,57 +1,75 @@
 {
- "actualizado": "2026-12-30T14:02-03:00",
+ "actualizado": "2026-12-30T17:53-03:00",
  "desde": "2026-12-30",
  "hasta": "2027-01-12",
  "fuentes": {
   "senado": {
    "estado": "ok",
-   "consultado": "2026-12-29T07:30",
-   "citaciones": 14,
+   "consultado": "2026-12-30T20:37",
+   "citaciones": 19,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
    "estado": "asistida",
-   "consultado": "2026-12-29T07:31",
-   "citaciones": 27,
+   "consultado": "2026-12-30T20:37",
+   "citaciones": 36,
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T14:01",
+   "consultado": "2026-12-30T17:52",
    "sesiones": 2,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
-   "estado": "sin_actualizar",
-   "detalle": "Sin sesiones de Sala reconocibles.",
-   "conservadas": 0,
+   "estado": "ok",
+   "consultado": "2026-12-30T20:37",
+   "sesiones": 1,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
   "tabla_sala": {
    "estado": "asistida",
    "tablas": 1,
    "creadas": 2,
-   "sin_tabla": 1
+   "sin_tabla": 2
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T14:01",
+   "consultado": "2026-12-30T17:52",
    "grupos": 5
   },
   "resultados_senado": {
    "estado": "ok",
-   "consultado": "2026-12-29T07:30",
+   "consultado": "2026-12-30T20:37",
    "sesiones": 8,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones"
   },
   "plazos_indicaciones": {
    "estado": "ok",
-   "consultado": "2026-12-29T07:30",
-   "plazos": 0,
+   "consultado": "2026-12-30T20:37",
+   "plazos": 1,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
  },
  "sesiones": [
+  {
+   "fecha": "2027-01-04",
+   "hora": "10:00",
+   "horario": "10:00 a 12:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión Especial Investigadora (CEI 18) Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2022 y la actualidad, en relación con el incidente medioambiental provocado por el vertimi",
+   "lugar": "Sala de Lectura, primer nivel (Presencial)",
+   "materias": [
+    "tratar las materias a que aluden los mandatos conferidos por la Sala.",
+    "A esta sesión han sido citados (a) el ministro del Interior, señor Claudio Alvarado Andrade; y la directora nacional del Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED), señora Alicia Cebrián López."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Investigadora"
+  },
   {
    "fecha": "2027-01-04",
    "hora": "10:00",
@@ -74,24 +92,6 @@
   },
   {
    "fecha": "2027-01-04",
-   "hora": "10:30",
-   "horario": "10:30 a 12:00",
-   "camara": "Senado",
-   "organo": "Comisión Especial de Zonas Extremas y Territorios Especiales",
-   "lugar": "Ministerio de Relaciones Exteriores.",
-   "materias": [
-    "1.- SE HA MODIFICADO HORARIO.",
-    "Tratar materias propias de su competencia.",
-    "A esta sesión se invitará al Ministro de Defensa Nacional."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Audiencia"
-  },
-  {
-   "fecha": "2027-01-04",
    "hora": "12:00",
    "horario": "12:00 a 13:30",
    "camara": "Senado",
@@ -111,6 +111,27 @@
    "fuente": "Senado, citaciones por fecha",
    "tipo": "comision",
    "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "12:30",
+   "horario": "12:30 a 14:00",
+   "camara": "Senado",
+   "organo": "Comisión de Agricultura",
+   "lugar": "Sala de Lectura, Pedro León Gallo Goyenechea",
+   "materias": [
+    "1.- Con el objeto de recibir a los representantes del Consejo Asesor Regional Metropolitano del Instituto de Desarrollo Agropecuario (INDAP), quienes expondrán sobre los problemas derivados de los derrames provenientes de la mina Los Bronces.",
+    "Invitados:",
+    "El Subsecretario de Agricultura, señor Francesco Venezian.",
+    "La Directora del Instituto de Desarrollo Agropecuario, INDAP, señora Antonella Pecchenino.",
+    "El Secretario Regional Ministerial, señor Fernando Rencoret.",
+    "Del Consejo Asesores de INDAP Región Metropolitana, el Presidente señor Juan Manzano y el Director Regional Área Norte, señor Julio Silva."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Audiencia"
   },
   {
    "fecha": "2027-01-04",
@@ -151,6 +172,32 @@
    "asistida": true,
    "tipo": "comision",
    "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "13:30",
+   "horario": "13:30 a 14:40",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Seguridad Ciudadana",
+   "lugar": "Sala de Conferencias Inés Enríquez, segundo nivel (Presencial)",
+   "materias": [
+    "Modifica diversos cuerpos legales para fortalecer la protección de redes de suministro de servicios públicos o domiciliarios. Boletín 18612-07.",
+    "Invitado:",
+    "EL fiscal nacional del Ministerio Público, señor Ángel Valencia Vásquez",
+    "Incorpora mecanismos de control destinados a prevenir, detectar y restringir la comercialización de armas por parte de los operadores de comercio electrónico y sus plataformas. Boletín 18964-02.",
+    "Invitados:",
+    "EL fiscal nacional del Ministerio Público, señor Ángel Valencia Vásquez",
+    "La Subsecretaria de Seguridad Pública, señora María del Pilar Giannini Bravo"
+   ],
+   "boletines": [
+    "18612-07",
+    "18964-02"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Discusión"
   },
   {
    "fecha": "2027-01-04",
@@ -357,7 +404,7 @@
    "hora": "17:15",
    "horario": "17:15 a 19:00",
    "camara": "Cámara de Diputados",
-   "organo": "Comisión de Derechos Humanos y Pueblos Originarios",
+   "organo": "Comisión de Derechos Humanos y Pueblos Originarios Suspendida",
    "lugar": "Sala Ramón Pérez Opazo, tercer nivel (Presencial)",
    "materias": [
     "continuar con la discusión y votación particular de los proyectos de ley refundidos relativos a la reforma del Instituto Nacional de Derechos Humanos (boletines N° 18574-17 y 18331-17).",
@@ -397,6 +444,26 @@
    "actividad": "Investigadora"
   },
   {
+   "fecha": "2027-01-04",
+   "hora": "19:30",
+   "horario": "19:30 a 21:15",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión Especial Investigadora (CEI 18) Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2022 y la actualidad, en relación con el incidente medioambiental provocado por el vertimi",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
+   "materias": [
+    "continuar abordando las materias propias de la competencia de la Comisión, en los siguientes horarios alternativos:",
+    "-De 19:30 a 21:00 horas",
+    "-De 19:45 a 21:15 horas",
+    "A esta sesión ha sido citado el director general de la Dirección General de Aguas, señor Gabriel Mancilla Escobar."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Investigadora"
+  },
+  {
    "fecha": "2027-01-05",
    "hora": "08:30",
    "horario": "08:30 a 09:50",
@@ -415,6 +482,65 @@
    "asistida": true,
    "tipo": "comision",
    "actividad": "Investigadora"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:30",
+   "horario": "09:30 a 11:00",
+   "camara": "Senado",
+   "organo": "Comisión de Economía",
+   "lugar": "Sala N° 3 de Comisiones, Valparaíso",
+   "materias": [
+    "1.- ( Bol.N° 18286-03 ) Continuar el estudio del proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, con urgencia calificada de \"suma\" (Boletín N° 18.286-03).",
+    "A esta sesión se encuentra especialmente invitado el Presidente (S) de la Asociación de Notarios, Conservadores y Archiveros Judiciales de Chile, señor Carlos Miranda.",
+    "Al término de las presentaciones, el Presidente anunció que pondrá en votación en general el proyecto."
+   ],
+   "boletines": [
+    "18286-03"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "09:30",
+   "horario": "09:30 a 11:00",
+   "camara": "Senado",
+   "organo": "Comisión de Salud",
+   "lugar": "Sala 11 Dr. Fernando Monckeberg, Valparaíso.",
+   "materias": [
+    "1.- ( Bol.N° 11058-11 ) Proyecto de ley que regula la venta de bebidas con aditivos energizantes y sustancias estimulantes a menores de edad (Boletines N°s. 11.058-11 y 15.241-11, refundidos).",
+    "A este asunto han sido invitadas la Subsecretaria de Salud Pública; la Directora del Instituto de Nutrición y Tecnología de los Alimentos (INTA), y la Dra. Mónica Manrique.",
+    "2.- ( Bol.N° 17678-11 ) Votar en general el proyecto de ley que modifica el periodo de carencia del subsidio de incapacidad laboral por accidente o enfermedad común, introduce modificaciones en su aplicación al sector público, fortalece las facultades de las Comisiones de Medicina Preventiva e Invalidez, y modifica las normas que indica.",
+    "A este punto ha sido invitada la Ministra de Salud."
+   ],
+   "boletines": [
+    "11058-11",
+    "15241-11",
+    "17678-11"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "10:00",
+   "horario": "10:00 a 12:00",
+   "camara": "Senado",
+   "organo": "Comisión de Vivienda y Urbanismo",
+   "lugar": "Sala N° 9 de Comisiones, tercer piso del Senado, Valparaíso.",
+   "materias": [
+    "1.- Recibir a representantes de la Corporación Déficit Cero, quienes expondrán acerca de los siguientes temas: a) Programa de Habitabilidad Rural (DS 10), y b) Sistema de acceso a subsidios."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Audiencia"
   },
   {
    "fecha": "2027-01-05",
@@ -476,6 +602,25 @@
    "hora": "12:30",
    "horario": "12:30 a 14:00",
    "camara": "Senado",
+   "organo": "Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales",
+   "lugar": "Sala N° 11 de Comisiones Senado Valparaíso",
+   "materias": [
+    "1.- ( Bol.N° 18464-14 ) Iniciar el estudio de las indicaciones presentadas al proyecto de ley, en segundo trámite constitucional, que modifica el decreto ley N° 2.695, de 1979, estableciendo un nuevo procedimiento para la regularización de la posesión de la pequeña propiedad raíz y la constitución del dominio sobre ella, en situaciones de emergencia.",
+    "A esta sesión ha sido invitada la Ministra de Bienes Nacionales, señora Catalina Parot Donoso."
+   ],
+   "boletines": [
+    "18464-14"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "12:30",
+   "horario": "12:30 a 14:00",
+   "camara": "Senado",
    "organo": "Comisión de Relaciones Exteriores",
    "lugar": "Sala 1, Valparaíso",
    "materias": [
@@ -505,6 +650,51 @@
    "boletines": [
     "17006-01",
     "18720-01"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
+   "materias": [
+    "Iniciar la discusión particular y fijar plazo para presentar indicaciones respecto del proyecto de ley que modifica la Constitución Política de la República en materia de admisibilidad y efectos de las acusaciones constitucionales (boletín N° 18.413-07), con urgencia simple.",
+    "Ha sido invitado el Presidente de la Asociación de Gobernadores y Gobernadoras Regionales de Chile (AGORECHI), don Alejandro Santana.",
+    "Continuar la discusión general del proyecto de ley que modifica la Constitución Política para incorporar una causal de cesación e incompatibilidad por detección de sustancias estupefacientes o sicotrópicas ilícitas (boletines refundidos Nos 18.521-07, 18.562-07 y 18.566-07), con urgencia simple.",
+    "Ha sido invitado el Profesor Adjunto del Departamento de Química Farmacológica y Toxicológica de la Facultad de Ciencias Químicas y Famacéuticas de la Universidad de Chile, don Rodrigo Camargo."
+   ],
+   "boletines": [
+    "18413-07",
+    "18521-07",
+    "18562-07",
+    "18566-07"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Deportes y Recreación",
+   "lugar": "Sala Octavio Jara Wolff, tercer nivel (Presencial)",
+   "materias": [
+    "Continuar con la discusión general del proyecto de ley, iniciado en moción de los diputados Jorge Guzmán, Roberto Arroyo, Patricio Briones, Carlos Carvajal, Carlos Chandía, Tomás Kast, Cristian Mella, Marco Antonio Sulantay y Cristián Tapia, y de la diputada Marisela Santibáñez, que establece un régimen especial de nacionalización para deportistas de alto rendimiento y proyección internacional, correspondiente al boletín N° 18325-06.",
+    "Para estos efectos, se recibirá a representantes de la Biblioteca del Congreso Nacional, con el objeto de que expongan los informes que han elaborado en materia de nacionalización de deportistas y a la ex diputada señora Erika Olivera De la Fuente"
+   ],
+   "boletines": [
+    "18325-06"
    ],
    "estado": "citada",
    "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
@@ -565,6 +755,31 @@
    "hora": "15:00",
    "horario": "15:00 a 17:00",
    "camara": "Cámara de Diputados",
+   "organo": "Comisión de Hacienda",
+   "lugar": "Sala de Conferencias Juan Bustos Ramírez, segundo nivel (Presencial)",
+   "materias": [
+    "Iniciar el estudio del proyecto de acuerdo, iniciado en Mensaje de S.E. el Presidente de la República, que aprueba el “Acuerdo de alcance parcial entre la República de Chile y la República de Trinidad y Tobago, adoptado mediante suscripción virtual, el 25 de abril de 2025” Boletín N°18501-10, en primer trámite constitucional y reglamentario.",
+    "A su término, y en su caso, se procederá a su votación.",
+    "Ministro de Hacienda, señor Jorge Quiroz Castro.",
+    "Subsecretario de Hacienda, señor Sebastián Vallebona Espinosa.",
+    "Ministro de Relaciones Exteriores, señor Francisco Pérez Mackenna.",
+    "Subsecretaria de Relaciones Económicas Internacionales, señora Paula Estévez Weinstein.",
+    "Subsecretario de Relaciones Exteriores, señor Patricio Torres Espinosa."
+   ],
+   "boletines": [
+    "18501-10"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
    "organo": "Comisión de Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana",
    "lugar": "Sala Manuel Bustos Huerta, tercer nivel (Presencial)",
    "materias": [
@@ -579,6 +794,50 @@
    "asistida": true,
    "tipo": "comision",
    "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "15:00",
+   "horario": "15:00 a 16:00",
+   "camara": "Senado",
+   "organo": "Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
+   "lugar": "Sala 7. tercer piso de Comisiones, Valparaíso",
+   "materias": [
+    "1.- ( Bol.N° 17852-17 ) Votar las indicaciones presentadas al proyecto de ley que regula las modalidades de financiamiento de los sitios de memoria y modifica la ley N°17.288, sobre Monumentos Nacionales, del modo que indica.",
+    "Invitado:",
+    "El Subsecretario de Derechos Humanos, señor Pablo Mira.",
+    "2.- Conocer el estado actual de los protocolos vigentes para la planificación, actuación, comunicación y evaluación de movilizaciones y otros actos públicos ?con especial énfasis en los ocurridos durante los últimos días?, así como el avance en los procesos de adecuación o modificación de sus respectivos reglamentos.",
+    "Invitados:",
+    "El Ministro de Seguridad Pública, señor Martín Arrau.",
+    "El Delegado Presidencial de la región Metropolitana, señor Germán Codina.",
+    "El General Director de Carabineros de Chile, señor Marcelo Araya.",
+    "El Director del Instituto Nacional de Derechos Humanos, señor Yerko Ljubetic."
+   ],
+   "boletines": [
+    "17852-17"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "16:00",
+   "horario": "16:00 a 20:00",
+   "camara": "Senado",
+   "organo": "Sala del Senado",
+   "lugar": "",
+   "materias": [],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
+   "tipo": "sala",
+   "numero": 103,
+   "clase": "Ordinaria",
+   "tabla": "por_confirmar",
+   "id_senado": "10373",
+   "actividad": "Sala"
   },
   {
    "fecha": "2027-01-05",
@@ -736,25 +995,6 @@
    "hora": "12:30",
    "horario": "12:30 a 14:00",
    "camara": "Senado",
-   "organo": "Comisión de Obras Públicas",
-   "lugar": "Sala N° 4 de Comisiones, tercer piso, Valparaíso.",
-   "materias": [
-    "1.- ( Bol.N° 18631-09 ) Comenzar el estudio del proyecto de ley, iniciado en moción de los Honorables Senadores señoras Gatica y Órdenes, y señor De Urresti, que establece una rebaja temporal de la tarifa de peaje por reducción significativa del nivel de servicio.",
-    "A esta sesión ha sido invitado el Ministro de Obras Públicas y de Transportes y Telecomunicaciones."
-   ],
-   "boletines": [
-    "18631-09"
-   ],
-   "estado": "citada",
-   "fuente": "Senado, citaciones por fecha",
-   "tipo": "comision",
-   "actividad": "Discusión"
-  },
-  {
-   "fecha": "2027-01-06",
-   "hora": "12:30",
-   "horario": "12:30 a 14:00",
-   "camara": "Senado",
    "organo": "Comisión del Adulto Mayor y Discapacidad",
    "lugar": "Sala N° 2, Valparaíso",
    "materias": [
@@ -766,6 +1006,26 @@
    ],
    "estado": "citada",
    "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "15:00",
+   "horario": "15:00 a 17:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala Francisco Bulnes Sanfuentes, tercer nivel (Presencial)",
+   "materias": [
+    "Iniciar la discusión general del proyecto de ley que modifica el Código Penal para sancionar el falso anuncio de atentados o explosivos en establecimientos educacionales (boletín N° 18.295-07), con urgencia simple.",
+    "Han sido invitados los autores de la moción."
+   ],
+   "boletines": [
+    "18295-07"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
    "tipo": "comision",
    "actividad": "Discusión"
   },
@@ -892,11 +1152,7 @@
    "lugar": "Sala 11, Valparaíso.",
    "materias": [
     "1.- Proseguir el análisis de los altos índices de TBC en la zona norte del país.",
-    "A esta sesión se invitará a la Subsecretaria de Salud Pública.",
-    "Avenida Pedro Montt s/n, Valparaíso. Teléfono: (56-32) 250 4000 / Morandé 441, Santiago. Teléfono: (56-2) 2519 6700",
-    "Contacto",
-    "Conéctate con el Senado",
-    "Click acá para ir directamente al principio de la página"
+    "A esta sesión se invitará a la Subsecretaria de Salud Pública."
    ],
    "boletines": [],
    "estado": "citada",
@@ -919,6 +1175,78 @@
    "fuente": "Senado, citaciones por fecha",
    "tipo": "comision",
    "actividad": "Otra"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "17:30",
+   "horario": "17:30 a 19:00",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Seguridad Ciudadana",
+   "lugar": "Sala de Conferencias Inés Enríquez, segundo nivel (Presencial)",
+   "materias": [
+    "Tratar y votar las indicaciones presentadas al proyecto de ley que Modifica el Código Penal para sancionar el ejercicio ilegal del oficio de acomodador o cuidador de vehículos, boletínes 17.539-07 y 17.405-07, refundidos.",
+    "Invitado:",
+    "El Alcalde de la Municipalidad de Ñuñoa, señor Sebastián Sichel Ramírez"
+   ],
+   "boletines": [
+    "17405-07",
+    "17539-07"
+   ],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Votación"
+  },
+  {
+   "fecha": "2027-01-07",
+   "hora": "10:30",
+   "horario": "10:30 a 13:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión de Zonas Extremas y Antártica Chilena",
+   "lugar": "Otros, (Presencial)",
+   "materias": [
+    "La Comisión celebrará sesión especial en las dependencias de la Universidad de Tarapacá, Campus Velásquez, ubicadas en General Velásquez N° 1775, Arica, Región de Arica y Parinacota, con el objeto de abocarse a la siguiente tabla:",
+    "1.- Recibir a la señora Ministra de Economía, Fomento y Turismo, a fin de que informe acerca del decreto de emergencia para la pesca artesanal y sus implicancias para la Región de Arica y Parinacota.",
+    "- La señora Ministra de Economía, Fomento y Turismo, doña Ximena Rincón González.",
+    "2.- Recibir al señor Subsecretario de Desarrollo Regional y Administrativo, don Sebastián Figueroa Melo, con el objeto de dar continuidad al reporte de las audiencias territoriales y analizar el PEDZE correspondiente a los años 2026 y 2027.",
+    "Además, han sido invitados:",
+    "- Gobernador Regional de Arica y Parinacota, don Diego Paco Mamani.",
+    "- Consejeros Regionales de Arica y Parinacota.",
+    "- Alcalde de la comuna de Arica, don Orlando Vargas Pizarro.",
+    "- Alcalde de la comuna de Putre, don Javier Tito Huaylla.",
+    "- Alcalde de la comuna de Camarones, don Cristian Zavala Soto."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Audiencia"
+  },
+  {
+   "fecha": "2027-01-11",
+   "hora": "15:30",
+   "horario": "15:30 a 18:00",
+   "camara": "Senado",
+   "organo": "Comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación",
+   "lugar": "Sala N° 1 de Comisiones, Ex Congreso Nacional, Santiago",
+   "materias": [
+    "1.- ( Bol.N° 15869-19 ) Objeto de iniciar el estudio de las indicaciones ingresadas al proyecto de ley que regula los sistemas de inteligencia artificial (Boletines Nos 15.869-19 y 16.821-19, refundidos).",
+    "Hago presente que el plazo fijado por el Senado para presentar tales indicaciones vence a las 12:00 horas del día viernes 8 de enero de 2027.",
+    "Avenida Pedro Montt s/n, Valparaíso. Teléfono: (56-32) 250 4000 / Morandé 441, Santiago. Teléfono: (56-2) 2519 6700",
+    "Contacto",
+    "Conéctate con el Senado",
+    "Click acá para ir directamente al principio de la página"
+   ],
+   "boletines": [
+    "15869-19",
+    "16821-19"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
   }
  ],
  "pasadas": [
@@ -1151,12 +1479,6 @@
    "camara": "Senado"
   },
   {
-   "boletin": "18286-03",
-   "vence": "2027-01-05",
-   "tipo": "Suma",
-   "camara": "Senado"
-  },
-  {
    "boletin": "18314-07",
    "vence": "2027-01-05",
    "tipo": "Suma",
@@ -1176,12 +1498,6 @@
   },
   {
    "boletin": "18427-07",
-   "vence": "2027-01-05",
-   "tipo": "Suma",
-   "camara": "Senado"
-  },
-  {
-   "boletin": "18464-14",
    "vence": "2027-01-05",
    "tipo": "Suma",
    "camara": "Senado"
@@ -1283,8 +1599,554 @@
    "camara": "Cámara de Diputados"
   }
  ],
- "plazos_indicaciones": [],
+ "plazos_indicaciones": [
+  {
+   "boletin": "15869-19",
+   "materia": "Regula los sistemas de inteligencia artificial, la robótica y las tecnologías conexas, en sus distintos ámbitos de aplicación",
+   "fecha": "2027-01-08",
+   "hora": "12:00",
+   "donde": "Para presentar en secretaría"
+  }
+ ],
  "proyectos": {
+  "11058-11": {
+   "boletin": "11058-11",
+   "titulo": "Regula la venta de bebidas con aditivos energizantes y sustancias estimulantes a menores de edad.",
+   "fecha_ingreso": "2016-12-21",
+   "iniciativa": "Moción",
+   "camara_origen": "Senado",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Salud",
+   "estado": "Archivado",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2016-12-21",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2017-01-03",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Salud",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2019-03-06",
+     "descripcion": "Archivado Artículo 36, inc. 2º, del Reglamento del Senado. Oficio Nº 19-S de la Comisión de Salud, 04.03.2019.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2022-08-09",
+     "descripcion": "Desarchivado Legislatura N° 370, sesión 43. A solicitud del Honorable Senador señor Chahuán.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2022-08-09",
+     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondientes a los boletines N° 11.058-11 y N° 15.241-11.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-14",
+     "descripcion": "Las Honorables Senadoras señoras Cariola y Órdenes adhieren al presente proyecto de ley",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=11058-11",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=11058-11",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=11572&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 3661
+  },
+  "15241-11": {
+   "boletin": "15241-11",
+   "titulo": "Prohíbe la venta a menores de edad de bebidas energéticas que contengan aditivos energizantes y sustancias estimulantes.",
+   "fecha_ingreso": "2022-08-02",
+   "iniciativa": "Moción",
+   "camara_origen": "Senado",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Salud",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2022-08-02",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2022-08-03",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Salud",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2022-08-09",
+     "descripcion": "La Sala acuerda refundir los proyectos de ley correspondientes a los boletines N° 11.058-11 y N° 15.241-11.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-14",
+     "descripcion": "Las Honorables Senadoras señoras Cariola y Órdenes adhieren al presente proyecto de ley",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=15241-11",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=15241-11",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=15753&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 1611
+  },
+  "15869-19": {
+   "boletin": "15869-19",
+   "titulo": "Regula los sistemas de inteligencia artificial, la robótica y las tecnologías conexas, en sus distintos ámbitos de aplicación",
+   "fecha_ingreso": "2023-04-24",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Discusión inmediata",
+   "etapa": "Segundo trámite constitucional (Senado)",
+   "subetapa": "Boletín de indicaciones de Desafíos del Futuro, Ciencia, Tecnología e Innovación",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-06-12",
+     "retiro": "2024-07-10",
+     "camara": "Cámara de Diputados",
+     "oficio": "729-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-07-10",
+     "retiro": "2024-08-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "976-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-08-07",
+     "retiro": "2024-09-04",
+     "camara": "Cámara de Diputados",
+     "oficio": "1183-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-09-04",
+     "retiro": "2024-10-02",
+     "camara": "Cámara de Diputados",
+     "oficio": "1442-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-10-02",
+     "retiro": "2024-10-30",
+     "camara": "Cámara de Diputados",
+     "oficio": "1680-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-10-30",
+     "retiro": "2024-11-27",
+     "camara": "Cámara de Diputados",
+     "oficio": "1920-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-11-27",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2163-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-01-06",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2450-372"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-01-22",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2667-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-03-03",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2750-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-03-11",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2764-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-04-07",
+     "retiro": "2025-04-22",
+     "camara": "Cámara de Diputados",
+     "oficio": "82-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-04-22",
+     "retiro": "2025-05-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "194-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-05-07",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "305-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-06-09",
+     "retiro": "2025-06-18",
+     "camara": "Cámara de Diputados",
+     "oficio": "618-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-06-18",
+     "retiro": "2025-06-30",
+     "camara": "Cámara de Diputados",
+     "oficio": "677-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-06-30",
+     "retiro": "2025-07-02",
+     "camara": "Cámara de Diputados",
+     "oficio": "718-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-07-21",
+     "retiro": "2025-08-05",
+     "camara": "Cámara de Diputados",
+     "oficio": "829-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-08-11",
+     "retiro": "2025-08-19",
+     "camara": "Cámara de Diputados",
+     "oficio": "929-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-08-19",
+     "retiro": "2025-09-03",
+     "camara": "Cámara de Diputados",
+     "oficio": "962-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-03",
+     "retiro": "2025-09-17",
+     "camara": "Cámara de Diputados",
+     "oficio": "1016-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-17",
+     "retiro": "2025-10-01",
+     "camara": "Cámara de Diputados",
+     "oficio": "1081-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-10-01",
+     "retiro": "2025-10-06",
+     "camara": "Cámara de Diputados",
+     "oficio": "1099-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-10-06",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "1119-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-10-13",
+     "retiro": "2025-10-14",
+     "camara": "Cámara de Diputados",
+     "oficio": "1151-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-10-14",
+     "retiro": "2025-11-05",
+     "camara": "Senado",
+     "oficio": "1163-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-11-05",
+     "retiro": "2025-12-03",
+     "camara": "Senado",
+     "oficio": "1236-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-12-03",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1323-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-06",
+     "retiro": "2026-01-20",
+     "camara": "Senado",
+     "oficio": "1462-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-20",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1548-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-05-12",
+     "retiro": "2026-06-09",
+     "camara": "Senado",
+     "oficio": "88-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-06-09",
+     "retiro": "2026-07-07",
+     "camara": "Senado",
+     "oficio": "134-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-07-07",
+     "retiro": "2026-08-04",
+     "camara": "Senado",
+     "oficio": "185-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-09-01",
+     "camara": "Senado",
+     "oficio": "233-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-09-01",
+     "retiro": "2026-12-15",
+     "camara": "Senado",
+     "oficio": "288-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-15",
+     "retiro": "2026-12-16",
+     "camara": "Senado",
+     "oficio": "536-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-16",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "539-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Discusión particular . Aprobado .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Cuenta del Mensaje 1151-373 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Oficio de ley a Cámara Revisora .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-14",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación, y a la Comisión de Hacienda, en su caso.",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-10-14",
+     "descripcion": "Cuenta del Mensaje 1163-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-11-05",
+     "descripcion": "Cuenta del Mensaje 1236-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-12-03",
+     "descripcion": "Cuenta del Mensaje 1323-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-06",
+     "descripcion": "Cuenta del Mensaje 1462-373 que hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-20",
+     "descripcion": "Cuenta del Mensaje 1548-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-05-12",
+     "descripcion": "Cuenta del Mensaje 88-374 que hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-09",
+     "descripcion": "Cuenta del Mensaje 134-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-07",
+     "descripcion": "Cuenta del Mensaje 185-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 233-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-01",
+     "descripcion": "Cuenta del Mensaje 288-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Primer informe de comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación.",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-11",
+     "descripcion": "Cuenta de primer informe de comisión .",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 536-374 que retira y hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 536-374 que hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "descripcion": "Cuenta del Mensaje 539-374 que retira y hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "descripcion": "Discusión general . Aprobado en general Se fija como plazo para presentar indicaciones el 08/01/2027 a las 12:00",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=15869-19",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=15869-19",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=16416&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 5,
+   "cambios_tipo": 1,
+   "urgencias_gobierno": 7,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Discusión inmediata",
+    "desde": "2026-12-16",
+    "vence": "2026-12-22",
+    "camara": "Senado",
+    "estado": "vencida",
+    "plazo_dias": 6,
+    "oficio": "539-374",
+    "mixta": false
+   },
+   "dias_tramite": 1346
+  },
   "16035-03": {
    "boletin": "16035-03",
    "titulo": "Mejora la competencia y perfecciona el mercado del gas licuado",
@@ -2202,6 +3064,427 @@
    },
    "dias_tramite": 1184
   },
+  "16821-19": {
+   "boletin": "16821-19",
+   "titulo": "Regula los sistemas de inteligencia artificial",
+   "fecha_ingreso": "2024-05-07",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Discusión inmediata",
+   "etapa": "Segundo trámite constitucional (Senado)",
+   "subetapa": "Boletín de indicaciones de Desafíos del Futuro, Ciencia, Tecnología e Innovación",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-05-13",
+     "retiro": "2024-06-12",
+     "camara": "Cámara de Diputados",
+     "oficio": "513-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-06-12",
+     "retiro": "2024-07-10",
+     "camara": "Cámara de Diputados",
+     "oficio": "729-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-07-10",
+     "retiro": "2024-08-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "976-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-08-07",
+     "retiro": "2024-09-04",
+     "camara": "Cámara de Diputados",
+     "oficio": "1183-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-09-04",
+     "retiro": "2024-10-02",
+     "camara": "Cámara de Diputados",
+     "oficio": "1442-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-10-02",
+     "retiro": "2024-10-30",
+     "camara": "Cámara de Diputados",
+     "oficio": "1680-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-10-30",
+     "retiro": "2024-11-27",
+     "camara": "Cámara de Diputados",
+     "oficio": "1920-372"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2024-11-27",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2163-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-01-06",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2450-372"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-01-22",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2667-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-03-03",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2750-372"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-03-11",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "2764-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-04-07",
+     "retiro": "2025-04-22",
+     "camara": "Cámara de Diputados",
+     "oficio": "82-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-04-22",
+     "retiro": "2025-05-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "194-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-05-07",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "305-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-06-09",
+     "retiro": "2025-06-18",
+     "camara": "Cámara de Diputados",
+     "oficio": "618-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-06-18",
+     "retiro": "2025-06-30",
+     "camara": "Cámara de Diputados",
+     "oficio": "677-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-06-30",
+     "retiro": "2025-07-02",
+     "camara": "Cámara de Diputados",
+     "oficio": "718-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-07-21",
+     "retiro": "2025-08-05",
+     "camara": "Cámara de Diputados",
+     "oficio": "829-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-08-11",
+     "retiro": "2025-08-19",
+     "camara": "Cámara de Diputados",
+     "oficio": "929-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-08-19",
+     "retiro": "2025-09-03",
+     "camara": "Cámara de Diputados",
+     "oficio": "962-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-03",
+     "retiro": "2025-09-17",
+     "camara": "Cámara de Diputados",
+     "oficio": "1016-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-17",
+     "retiro": "2025-10-01",
+     "camara": "Cámara de Diputados",
+     "oficio": "1081-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-10-01",
+     "retiro": "2025-10-06",
+     "camara": "Cámara de Diputados",
+     "oficio": "1099-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-10-06",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "1119-373"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2025-10-13",
+     "retiro": "2025-10-14",
+     "camara": "Cámara de Diputados",
+     "oficio": "1151-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-10-14",
+     "retiro": "2025-11-05",
+     "camara": "Senado",
+     "oficio": "1163-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-11-05",
+     "retiro": "2025-12-03",
+     "camara": "Senado",
+     "oficio": "1236-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-12-03",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1323-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-06",
+     "retiro": "2026-01-20",
+     "camara": "Senado",
+     "oficio": "1462-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-20",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1548-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-05-12",
+     "retiro": "2026-06-09",
+     "camara": "Senado",
+     "oficio": "88-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-06-09",
+     "retiro": "2026-07-07",
+     "camara": "Senado",
+     "oficio": "134-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-07-07",
+     "retiro": "2026-08-04",
+     "camara": "Senado",
+     "oficio": "185-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-09-01",
+     "camara": "Senado",
+     "oficio": "233-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-09-01",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "288-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-12-15",
+     "retiro": "2026-12-15",
+     "camara": "Senado",
+     "oficio": "534-374"
+    },
+    {
+     "tipo": "Discusión inmediata",
+     "ingreso": "2026-12-15",
+     "retiro": "2026-12-16",
+     "camara": "Senado",
+     "oficio": "536-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Discusión particular . Aprobado",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Oficio de ley a Cámara Revisora .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-13",
+     "descripcion": "Oficio de ley a Cámara Revisora .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-14",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-10-14",
+     "descripcion": "Cuenta del Mensaje 1163-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-11-05",
+     "descripcion": "Cuenta del Mensaje 1236-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-12-03",
+     "descripcion": "Cuenta del Mensaje 1323-373 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-06",
+     "descripcion": "Cuenta del Mensaje 1462-373 que hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-20",
+     "descripcion": "Cuenta del Mensaje 1548-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-05-12",
+     "descripcion": "Cuenta del Mensaje 88-374 que hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-09",
+     "descripcion": "Cuenta del Mensaje 134-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-07",
+     "descripcion": "Cuenta del Mensaje 185-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 233-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-01",
+     "descripcion": "Cuenta del Mensaje 288-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Primer informe de comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación.",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-11",
+     "descripcion": "Cuenta de primer informe de comisión .",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 536-374 que retira y hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 536-374 que retira y hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "descripcion": "Cuenta del Mensaje 539-374 que retira y hace presente la urgencia Discusión inmediata",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "descripcion": "Discusión general . Aprobado en general Se fija como plazo para presentar indicaciones el 08/01/2027 a las 12:00",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=16821-19",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=16821-19",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=17429&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 4,
+   "cambios_tipo": 2,
+   "urgencias_gobierno": 7,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Discusión inmediata",
+    "desde": "2025-10-06",
+    "vence": "2025-10-12",
+    "camara": "Cámara de Diputados",
+    "estado": "en_espera",
+    "plazo_dias": 6,
+    "oficio": "1119-373",
+    "mixta": false
+   },
+   "dias_tramite": 967
+  },
   "17006-01": {
    "boletin": "17006-01",
    "titulo": "Modifica la Ley General de Urbanismo y Construcciones, y otros cuerpos legales, para regular el desarrollo de zonas residenciales en el medio rural",
@@ -2589,6 +3872,202 @@
    },
    "dias_tramite": 792
   },
+  "17405-07": {
+   "boletin": "17405-07",
+   "titulo": "Regula la prestación de servicios de cuidado de vehículos y limpieza de parabrisas en la vía pública, y sanciona el ejercicio no autorizado de dichas actividades",
+   "fecha_ingreso": "2025-03-10",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Segundo informe de comisión de Seguridad Ciudadana",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2025-03-10",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-03-18",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-09",
+     "descripcion": "Cuenta, Oficio de la Comisión de Seguridad Ciudadana (N° 508/25/2025), por el cual solicita recabar el acuerdo de la Sala para que le sea remitido el proyecto. ACORDADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-09",
+     "descripcion": "Oficio N° 20629. Comunica a la Comisión de Seguridad Ciudadana que la Sala accedió a su solicitud en orden a remitirle el proyecto de ley, radicado actualmente en la Comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-09",
+     "descripcion": "Oficio N° 20630. Comunica a la Comisión de Constitución, Legislación, Justicia y Reglamento que la Sala acordó remitirle el proyecto de ley a la Comisión de Seguridad Ciudadana.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-14",
+     "descripcion": "Cuenta, Oficio de la Comisión de Seguridad Ciudadana (N° 510/25/2025), por el cual solicita recabar el acuerdo de la Sala para refundir los proyectos, iniciados en moción, contenidos en los boletines N°s 17405-07 y 17539-07. ACORDADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-08",
+     "descripcion": "Primer informe de comisión de Seguridad Ciudadana.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-08",
+     "descripcion": "Cuenta de primer informe de comisión .  Queda para tabla.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-04-22",
+     "descripcion": "Discusión general . Queda pendiente .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Discusión general . Aprobado en general .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Remite las indicaciones presentadas durante la discusión general en Sala.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17405-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17405-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18040&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 660
+  },
+  "17539-07": {
+   "boletin": "17539-07",
+   "titulo": "Modifica el Código Penal para sancionar el ejercicio ilegal del oficio de acomodador o cuidador de vehículos",
+   "fecha_ingreso": "2025-05-12",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Segundo informe de comisión de Seguridad Ciudadana",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2025-05-12",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-05-14",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-05-14",
+     "descripcion": "A petición del diputado señor Cristián Araya, la Sala acordó radicar el proyecto en la Comisión de Seguridad Ciudadana.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-14",
+     "descripcion": "Cuenta, Oficio de la Comisión de Seguridad Ciudadana (N° 510/25/2025), por el cual solicita recabar el acuerdo de la Sala para refundir los proyectos, iniciados en moción, contenidos en los boletines N°s 17405-07 y 17539-07. ACORDADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-08",
+     "descripcion": "Primer informe de comisión de Seguridad Ciudadana.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-08",
+     "descripcion": "Cuenta de primer informe de comisión .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-04-22",
+     "descripcion": "Discusión general . Queda pendiente",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Discusión general . Aprobado en general",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Oficio N° 21.208. Remite las indicaciones presentadas durante la discusión general en Sala.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Oficio N°21.208. Remite las indicaciones presentadas durante la discusión general en Sala.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-05-05",
+     "descripcion": "Oficio N° 21.208. Oficio N°21.208. Remite las indicaciones presentadas durante la discusión general en Sala.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17539-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17539-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18179&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 597
+  },
   "17645-18": {
    "boletin": "17645-18",
    "titulo": "Establece derecho de atención preferente para realizar trámites presenciales y de priorización en el otorgamiento de prestaciones y beneficios sociales, a personas que indica",
@@ -2704,6 +4183,273 @@
     "mixta": false
    },
    "dias_tramite": 561
+  },
+  "17678-11": {
+   "boletin": "17678-11",
+   "titulo": "Modifica el periodo de carencia del subsidio de incapacidad laboral por accidente o enfermedad común, introduce modificaciones en su aplicación al sector público, fortalece las facultades de las Comisiones de Medicina Preventiva e Invalidez, y modifica las normas que indica",
+   "fecha_ingreso": "2025-07-09",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Senado",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Salud",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-07-15",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "808-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-03-17",
+     "retiro": "2026-04-14",
+     "camara": "Senado",
+     "oficio": "3-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-04-14",
+     "retiro": "2026-05-12",
+     "camara": "Senado",
+     "oficio": "41-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-05-12",
+     "retiro": "2026-06-09",
+     "camara": "Senado",
+     "oficio": "89-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-06-09",
+     "retiro": "2026-07-07",
+     "camara": "Senado",
+     "oficio": "134-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-07-07",
+     "retiro": "2026-07-21",
+     "camara": "Senado",
+     "oficio": "185-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-07-21",
+     "retiro": "2026-08-04",
+     "camara": "Senado",
+     "oficio": "214-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-08-18",
+     "camara": "Senado",
+     "oficio": "232-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-18",
+     "retiro": "2026-09-01",
+     "camara": "Senado",
+     "oficio": "268-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-01",
+     "retiro": "2026-09-08",
+     "camara": "Senado",
+     "oficio": "284-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-08",
+     "retiro": "2026-09-22",
+     "camara": "Senado",
+     "oficio": "309-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-22",
+     "retiro": "2026-10-06",
+     "camara": "Senado",
+     "oficio": "334-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-10-06",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "374-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-10",
+     "retiro": "2026-12-01",
+     "camara": "Senado",
+     "oficio": "456-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-01",
+     "retiro": "2026-12-22",
+     "camara": "Senado",
+     "oficio": "508-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-22",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "563-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2025-07-09",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-07-09",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Salud, y a la Comisión de Hacienda, en su caso.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-07-15",
+     "descripcion": "Cuenta del Mensaje 808-373 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-03-17",
+     "descripcion": "Cuenta del Mensaje 3-374 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-04-14",
+     "descripcion": "Cuenta del Mensaje 41-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-05-12",
+     "descripcion": "Cuenta del Mensaje 89-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-05-12",
+     "descripcion": "La Sala, a solicitud de la Comisión de Salud, acuerda remitir el proyecto de ley a la Comisión de Constitución, Legislación, Justicia y Reglamento con el objeto de que se pronuncie, dentro del plazo de dos semanas, sobre cuestiones de constitucionalidad planteadas durante la discusión de la iniciativa,. Lo anterior, de conformidad con lo dispuesto en el inciso final del artículo 27 del Reglamento del Senado",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-09",
+     "descripcion": "Cuenta del Mensaje 134-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-07",
+     "descripcion": "Cuenta del Mensaje 185-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-21",
+     "descripcion": "Cuenta del Mensaje 214-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 232-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento. Pasa a Comisión de Salud",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-18",
+     "descripcion": "Cuenta del Mensaje 268-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-01",
+     "descripcion": "Cuenta del Mensaje 284-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-08",
+     "descripcion": "Cuenta del Mensaje 309-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-22",
+     "descripcion": "Cuenta del Mensaje 334-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-10-06",
+     "descripcion": "Cuenta del Mensaje 374-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Cuenta del Mensaje 456-374 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-01",
+     "descripcion": "Cuenta del Mensaje 508-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "descripcion": "Cuenta del Mensaje 563-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17678-11",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17678-11",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18323&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 12,
+   "cambios_tipo": 2,
+   "urgencias_gobierno": 15,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-22",
+    "vence": "2027-01-21",
+    "camara": "Senado",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "563-374",
+    "mixta": false
+   },
+   "dias_tramite": 539
   },
   "17718-35": {
    "boletin": "17718-35",
@@ -3078,6 +4824,247 @@
     "mixta": false
    },
    "dias_tramite": 484
+  },
+  "17852-17": {
+   "boletin": "17852-17",
+   "titulo": "Regula las modalidades de financiamiento de los sitios de memoria y modifica la ley N° 17.288, sobre Monumentos Nacionales, del modo que indica",
+   "fecha_ingreso": "2025-09-16",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Senado",
+   "urgencia_actual": "Suma",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2025-12-02",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1305-373"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-01-06",
+     "retiro": "2026-01-20",
+     "camara": "Senado",
+     "oficio": "1465-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-20",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1548-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-03-03",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1605-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-05-12",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "87-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-02",
+     "retiro": "2026-06-16",
+     "camara": "Senado",
+     "oficio": "124-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-16",
+     "retiro": "2026-06-23",
+     "camara": "Senado",
+     "oficio": "152-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-23",
+     "retiro": "2026-07-07",
+     "camara": "Senado",
+     "oficio": "169-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-07-07",
+     "retiro": "2026-07-21",
+     "camara": "Senado",
+     "oficio": "187-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-07-21",
+     "retiro": "2026-08-04",
+     "camara": "Senado",
+     "oficio": "214-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-08-18",
+     "camara": "Senado",
+     "oficio": "232-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-18",
+     "retiro": "2026-09-01",
+     "camara": "Senado",
+     "oficio": "268-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-01",
+     "retiro": "2026-09-08",
+     "camara": "Senado",
+     "oficio": "284-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-08",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "309-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2025-09-16",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-09-30",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Derechos Humanos, Nacionalidad y Ciudadanía, y a la Comisión de Hacienda, en su caso.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-12-02",
+     "descripcion": "Cuenta del Mensaje 1305-373 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-06",
+     "descripcion": "Cuenta del Mensaje 1465-373 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-06",
+     "descripcion": "La Sala acuerda autorizar a la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía para discutir en general y en particular este proyecto de ley, con ocasión del trámite reglamentario de primer informe",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-20",
+     "descripcion": "Cuenta del Mensaje 1548-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-03-03",
+     "descripcion": "Cuenta del Mensaje 1605-373 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-05-12",
+     "descripcion": "Cuenta del Mensaje 87-374 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-02",
+     "descripcion": "Cuenta del Mensaje 124-374 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-16",
+     "descripcion": "Cuenta del Mensaje 152-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-23",
+     "descripcion": "Cuenta del Mensaje 169-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-07",
+     "descripcion": "Cuenta del Mensaje 187-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-21",
+     "descripcion": "Cuenta del Mensaje 214-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 232-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-18",
+     "descripcion": "Cuenta del Mensaje 268-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-01",
+     "descripcion": "Cuenta del Mensaje 284-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-02",
+     "descripcion": "Primer informe de comisión de Derechos Humanos, Nacionalidad y Ciudadanía.  DOCUMENTO DE TRABAJO",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-08",
+     "descripcion": "Cuenta del Mensaje 309-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17852-17",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17852-17",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18509&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 9,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 10,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Suma",
+    "desde": "2026-09-08",
+    "vence": "2026-09-23",
+    "camara": "Senado",
+    "estado": "vencida",
+    "plazo_dias": 15,
+    "oficio": "309-374",
+    "mixta": false
+   },
+   "dias_tramite": 470
   },
   "17877-33": {
    "boletin": "17877-33",
@@ -3577,6 +5564,84 @@
    },
    "dias_tramite": 231
   },
+  "18295-07": {
+   "boletin": "18295-07",
+   "titulo": "Modifica el Código Penal para sancionar el falso anuncio de atentados o explosivos en establecimientos educacionales",
+   "fecha_ingreso": "2026-05-28",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-22",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "558-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-05-28",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-03",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-17",
+     "descripcion": "Cuenta, Oficio de la Comisión de Seguridad Ciudadana, por el cual solicita recabar el acuerdo de la Sala para que le sea remitido el proyecto (58/21/2026). RECHAZADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-17",
+     "descripcion": "Oficio N°21.323. Comunica que la Cámara de Diputados rechazó la solicitud de la Comisión de Seguridad Ciudadana para que se le remita el proyecto de ley.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-07-13",
+     "descripcion": "Cuenta, Oficio de la Comisión de Seguridad Ciudadana por el cual solicita, por segunda vez, recabar el acuerdo de la Sala para que le sea remitido el proyecto (69/21/2026). RECHAZADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-22",
+     "descripcion": "Cuenta del Mensaje 558-374 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18295-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18295-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18966&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 1,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-22",
+    "vence": "2027-01-21",
+    "camara": "Cámara de Diputados",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "558-374",
+    "mixta": false
+   },
+   "dias_tramite": 216
+  },
   "18302-11": {
    "boletin": "18302-11",
    "titulo": "Modifica la ley N° 20.606, sobre composición nutricional de los alimentos y su publicidad, con el objeto de facilitar el acceso a alimentos libres de gluten en establecimientos de comercio y garantizar su inocuidad",
@@ -3781,6 +5846,62 @@
    },
    "dias_tramite": 210
   },
+  "18325-06": {
+   "boletin": "18325-06",
+   "titulo": "Establece un régimen especial de nacionalización para deportistas de alto rendimiento y proyección internacional",
+   "fecha_ingreso": "2026-06-04",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2026-06-04",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-10",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-10",
+     "descripcion": "A solicitud del diputado Guzmán, el proyecto se radicará en la Comisión de Deportes y Recreación como comisión técnica. ACORDADO",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-06-10",
+     "descripcion": "Oficio N° 21301. Comunica a la Comisión de Deportes y Recreación el acuerdo de la Sala, en orden a remitirle el proyecto de ley, asignado inicialmente a la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18325-06",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18325-06",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19003&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 209
+  },
   "18326-18": {
    "boletin": "18326-18",
    "titulo": "Refuerza la protección integral de niños, niñas y adolescentes en procesos judiciales y establece medidas de prevención y sanción de falsos informes y denuncias",
@@ -3899,6 +6020,167 @@
    },
    "dias_tramite": 203
   },
+  "18413-07": {
+   "boletin": "18413-07",
+   "titulo": "Modifica la Constitución Política de la República en materia de admisibilidad y efectos de las acusaciones constitucionales",
+   "fecha_ingreso": "2026-06-22",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-09-28",
+     "retiro": "2026-10-26",
+     "camara": "Cámara de Diputados",
+     "oficio": "347-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-10-26",
+     "retiro": "2026-11-23",
+     "camara": "Cámara de Diputados",
+     "oficio": "406-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-23",
+     "retiro": "2026-12-21",
+     "camara": "Cámara de Diputados",
+     "oficio": "478-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-21",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "549-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-06-22",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-07-06",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-28",
+     "descripcion": "Cuenta del Mensaje 347-374 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-26",
+     "descripcion": "Cuenta del Mensaje 406-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-23",
+     "descripcion": "Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-21",
+     "descripcion": "Cuenta del Mensaje 549-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18413-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18413-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19103&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 3,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 4,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-21",
+    "vence": "2027-01-20",
+    "camara": "Cámara de Diputados",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "549-374",
+    "mixta": false
+   },
+   "dias_tramite": 191
+  },
+  "18501-10": {
+   "boletin": "18501-10",
+   "titulo": "Aprueba el Acuerdo de alcance parcial entre la República de Chile y la República de Trinidad y Tobago, adoptado mediante suscripción virtual, el 25 de abril de 2025",
+   "fecha_ingreso": "2026-07-27",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Discusión general",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2026-07-27",
+     "descripcion": "Ingreso de proyecto .  Incluye IF N° 149/03.06.2026.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-07-27",
+     "descripcion": "Texto del Mensaje.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-03",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana, y a la Comisión de Hacienda en lo que corresponda.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-18",
+     "descripcion": "Primer informe de comisión de Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana. Pasa a Comisión de Hacienda",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-21",
+     "descripcion": "Cuenta de primer informe de comisión .  (RR.EE.). Pasa a Hacienda.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18501-10",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18501-10",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19194&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 156
+  },
   "18507-04": {
    "boletin": "18507-04",
    "titulo": "Incorpora la alfabetización en materias digitales y sobre inteligencia artificial en el curriculum educacional",
@@ -3960,6 +6242,194 @@
     "plazo_dias": null
    },
    "dias_tramite": 162
+  },
+  "18521-07": {
+   "boletin": "18521-07",
+   "titulo": "Modifica la Constitución Política para incorporar una causal de cesación e incompatibilidad por detección de sustancias estupefacientes o sicotrópicas ilícitas",
+   "fecha_ingreso": "2026-08-03",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-08-31",
+     "camara": "Cámara de Diputados",
+     "oficio": "228-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-31",
+     "retiro": "2026-09-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "281-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-07",
+     "retiro": "2026-09-21",
+     "camara": "Cámara de Diputados",
+     "oficio": "303-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-21",
+     "retiro": "2026-10-05",
+     "camara": "Cámara de Diputados",
+     "oficio": "326-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-10-05",
+     "retiro": "2026-10-19",
+     "camara": "Cámara de Diputados",
+     "oficio": "369-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-10-19",
+     "retiro": "2026-11-16",
+     "camara": "Cámara de Diputados",
+     "oficio": "388-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-16",
+     "retiro": "2026-11-23",
+     "camara": "Cámara de Diputados",
+     "oficio": "465-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-23",
+     "retiro": "2026-12-14",
+     "camara": "Cámara de Diputados",
+     "oficio": "478-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-14",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "526-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-08-03",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-03",
+     "descripcion": "Texto del Mensaje.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 228-374 que hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Cuenta, Oficio de la Comisión de Constitución, Legislación, Justicia y Reglamento mediante el cual solicita recabar el acuerdo de la Sala para refundir los proyectos de reforma constitucional contenidos en los boletines 18521-07 (mensaje), 18562-07 y 18566-07 (mociones). (34/3/2026). ACORDADO, con consulta al Ejecutivo.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Oficio N°21.502. Solicita el parecer del Presidente de la República para refundir el proyecto de reforma constitucional, iniciado en mensaje correspondiente al boletín N°  18.521-07, con los  proyectos de reforma constitucional, iniciados en mociones,  correspondientes a los boletines Nos 18.562-07 y 18.566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-31",
+     "descripcion": "Cuenta del Mensaje 281-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-02",
+     "descripcion": "Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de ley, iniciados en moción, correspondientes a los boletines 18562-07 y 18566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-07",
+     "descripcion": "Cuenta del Mensaje 303-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-21",
+     "descripcion": "Cuenta del Mensaje 326-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-05",
+     "descripcion": "Cuenta del Mensaje 369-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-19",
+     "descripcion": "Cuenta del Mensaje 388-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-16",
+     "descripcion": "Cuenta del Mensaje 465-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-23",
+     "descripcion": "Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-14",
+     "descripcion": "Cuenta del Mensaje 526-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18521-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18521-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19202&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 6,
+   "cambios_tipo": 2,
+   "urgencias_gobierno": 9,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-14",
+    "vence": "2027-01-13",
+    "camara": "Cámara de Diputados",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "526-374",
+    "mixta": false
+   },
+   "dias_tramite": 149
   },
   "18537-06": {
    "boletin": "18537-06",
@@ -4200,6 +6670,344 @@
    },
    "dias_tramite": 148
   },
+  "18562-07": {
+   "boletin": "18562-07",
+   "titulo": "Establece controles obligatorios sobre consumo de drogas y una causal de cesación en el cargo de las autoridades y directivos superiores que indica",
+   "fecha_ingreso": "2026-08-05",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-31",
+     "retiro": "2026-09-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "281-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-07",
+     "retiro": "2026-09-21",
+     "camara": "Cámara de Diputados",
+     "oficio": "303-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-21",
+     "retiro": "2026-10-05",
+     "camara": "Cámara de Diputados",
+     "oficio": "326-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-10-05",
+     "retiro": "2026-10-19",
+     "camara": "Cámara de Diputados",
+     "oficio": "369-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-10-19",
+     "retiro": "2026-11-16",
+     "camara": "Cámara de Diputados",
+     "oficio": "388-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-16",
+     "retiro": "2026-11-23",
+     "camara": "Cámara de Diputados",
+     "oficio": "465-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-23",
+     "retiro": "2026-12-14",
+     "camara": "Cámara de Diputados",
+     "oficio": "478-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-14",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "526-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-08-05",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-10",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Oficio N°21.205. Solicita el parecer del Presidente de la República para refundir el proyecto de reforma constitucional, iniciado en mensaje correspondiente al boletín N°  18.521-07, con los  proyectos de reforma constitucional, iniciados en mociones,  correspondientes a los boletines Nos 18.562-07 y 18.566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Cuenta, Oficio de la Comisión de Constitución, Legislación, Justicia y Reglamento mediante el cual solicita recabar el acuerdo de la Sala para refundir los proyectos de reforma constitucional contenidos en los boletines 18521-07 (mensaje), 18562-07 y 18566-07 (mociones). (34/3/2026). ACORDADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-31",
+     "descripcion": "Cuenta del Mensaje 281-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-02",
+     "descripcion": "Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de ley, iniciados en moción, correspondientes a los boletines 18562-07 y 18566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-07",
+     "descripcion": "Cuenta del Mensaje 303-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-21",
+     "descripcion": "Cuenta del Mensaje 326-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-05",
+     "descripcion": "Cuenta del Mensaje 369-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-19",
+     "descripcion": "Cuenta del Mensaje 388-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-16",
+     "descripcion": "Cuenta del Mensaje 465-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-23",
+     "descripcion": "Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-14",
+     "descripcion": "Cuenta del Mensaje 526-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18562-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18562-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19248&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 6,
+   "cambios_tipo": 1,
+   "urgencias_gobierno": 8,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-14",
+    "vence": "2027-01-13",
+    "camara": "Cámara de Diputados",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "526-374",
+    "mixta": false
+   },
+   "dias_tramite": 147
+  },
+  "18566-07": {
+   "boletin": "18566-07",
+   "titulo": "Dispone un sistema general de control de consumo de drogas en las autoridades que indica",
+   "fecha_ingreso": "2026-08-05",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Simple",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-31",
+     "retiro": "2026-09-07",
+     "camara": "Cámara de Diputados",
+     "oficio": "281-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-07",
+     "retiro": "2026-09-21",
+     "camara": "Cámara de Diputados",
+     "oficio": "303-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-21",
+     "retiro": "2026-10-05",
+     "camara": "Cámara de Diputados",
+     "oficio": "326-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-10-05",
+     "retiro": "2026-10-19",
+     "camara": "Cámara de Diputados",
+     "oficio": "369-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-10-19",
+     "retiro": "2026-11-16",
+     "camara": "Cámara de Diputados",
+     "oficio": "388-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-16",
+     "retiro": "2026-11-23",
+     "camara": "Cámara de Diputados",
+     "oficio": "465-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-23",
+     "retiro": "2026-12-14",
+     "camara": "Cámara de Diputados",
+     "oficio": "478-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-12-14",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "526-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-08-05",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-10",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Oficio N°21.205. Solicita el parecer del Presidente de la República para refundir el proyecto de reforma constitucional, iniciado en mensaje correspondiente al boletín N°  18.521-07, con los  proyectos de reforma constitucional, iniciados en mociones,  correspondientes a los boletines Nos 18.562-07 y 18.566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-17",
+     "descripcion": "Cuenta, Oficio de la Comisión de Constitución, Legislación, Justicia y Reglamento mediante el cual solicita recabar el acuerdo de la Sala para refundir los proyectos de reforma constitucional contenidos en los boletines 18521-07 (mensaje), 18562-07 y 18566-07 (mociones). (34/3/2026). ACORDADO.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-31",
+     "descripcion": "Cuenta del Mensaje 281-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-02",
+     "descripcion": "Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de ley, iniciados en moción, correspondientes a los boletines 18562-07 y 18566-07.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-07",
+     "descripcion": "Cuenta del Mensaje 303-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-09-21",
+     "descripcion": "Cuenta del Mensaje 326-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-05",
+     "descripcion": "Cuenta del Mensaje 369-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-10-19",
+     "descripcion": "Cuenta del Mensaje 388-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-16",
+     "descripcion": "Cuenta del Mensaje 465-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-11-23",
+     "descripcion": "Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-14",
+     "descripcion": "Cuenta del Mensaje 526-374 que retira y hace presente la urgencia Simple",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18566-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18566-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19245&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 6,
+   "cambios_tipo": 1,
+   "urgencias_gobierno": 8,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "Simple",
+    "desde": "2026-12-14",
+    "vence": "2027-01-13",
+    "camara": "Cámara de Diputados",
+    "estado": "vigente",
+    "plazo_dias": 30,
+    "oficio": "526-374",
+    "mixta": false
+   },
+   "dias_tramite": 147
+  },
   "18574-25": {
    "boletin": "18574-25",
    "titulo": "Modifica el Código Penal para tipificar supuestos de tenencia de armas cortantes o punzantes en establecimientos penitenciarios",
@@ -4356,6 +7164,62 @@
     "mixta": false
    },
    "dias_tramite": 141
+  },
+  "18612-07": {
+   "boletin": "18612-07",
+   "titulo": "Modifica diversos cuerpos legales para fortalecer la protección de redes de suministro de servicios públicos o domiciliarios",
+   "fecha_ingreso": "2026-08-14",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2026-08-14",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-19",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-19",
+     "descripcion": "A solicitud del diputado Cristián Araya el proyecto quedó radicado en la comisión de Seguridad Ciudadana",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-08-19",
+     "descripcion": "Oficio N° 21523. Comunica a la Comisión de Seguridad Ciudadana el acuerdo de la Sala, en orden a asignarle el proyecto de ley, radicado inicialmente en la Comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18612-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18612-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19283&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 138
   },
   "18621-34": {
    "boletin": "18621-34",
@@ -4566,50 +7430,6 @@
     "plazo_dias": null
    },
    "dias_tramite": 119
-  },
-  "18631-09": {
-   "boletin": "18631-09",
-   "titulo": "Establece una rebaja temporal de la tarifa de peaje por reducción significativa del nivel de servicio",
-   "fecha_ingreso": "2026-09-07",
-   "iniciativa": "Moción",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Obras Públicas",
-   "estado": "En tramitación",
-   "urgencias": [],
-   "tramites": [
-    {
-     "fecha": "2026-09-07",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-09-08",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Obras Públicas",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18631-09",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18631-09",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19315&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 0,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "",
-    "desde": null,
-    "vence": null,
-    "camara": "",
-    "estado": "sin_dato",
-    "plazo_dias": null
-   },
-   "dias_tramite": 114
   },
   "18656-01": {
    "boletin": "18656-01",
@@ -5625,6 +8445,62 @@
     "plazo_dias": null
    },
    "dias_tramite": 44
+  },
+  "18964-02": {
+   "boletin": "18964-02",
+   "titulo": "Incorpora mecanismos de control destinados a prevenir, detectar y restringir la comercialización de armas por parte de los operadores de comercio electrónico y sus plataformas",
+   "fecha_ingreso": "2026-12-09",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Primer trámite constitucional (C.Diputados)",
+   "subetapa": "Primer informe de comisión de Defensa Nacional",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2026-12-09",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Defensa Nacional.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "A petición del diputado Daniel Valenzuela, la Sala acordó radicar el proyecto en la Comisión de Seguridad Ciudadana.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Oficio N° 21839. Comunica a la Comisión de Seguridad Ciudadana el acuerdo de la Sala, en orden a remitirle el proyecto de ley asignado inicialmente a la Comisión de Defensa Nacional.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18964-02",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18964-02",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19648&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Cámara de Diputados",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 21
   },
   "4728-08": {
    "boletin": "4728-08",
