@@ -7,7 +7,7 @@
                     <camara_origen>C.Diputados</camara_origen>
                     <urgencia_actual>Suma</urgencia_actual>
                     <etapa>Segundo trámite constitucional (Senado)</etapa>
-                    <subetapa>Boletín de indicaciones de Educación</subetapa>
+                    <subetapa>Segundo informe de comisión de Educación</subetapa>
                     <leynro></leynro>
                     <diariooficial></diariooficial>
                     <estado>En tramitación </estado>
@@ -46,6 +46,8 @@
 <tramite><SESION>94/374</SESION><FECHA>15/12/2026</FECHA><DESCRIPCIONTRAMITE>La Honorable Senadora señora Provoste hace reserva de constitucionalidad</DESCRIPCIONTRAMITE><ETAPDESCRIPCION>Segundo trámite constitucional</ETAPDESCRIPCION><CAMARATRAMITE>Senado</CAMARATRAMITE></tramite>
 <tramite><SESION>94/374</SESION><FECHA>15/12/2026</FECHA><DESCRIPCIONTRAMITE>Discusión general . Aprobado en general Se fija como plazo para presentar indicaciones el 29/12/2026 a las 12:00</DESCRIPCIONTRAMITE><ETAPDESCRIPCION>Segundo trámite constitucional</ETAPDESCRIPCION><CAMARATRAMITE>Senado</CAMARATRAMITE></tramite>
 <tramite><SESION>98/374</SESION><FECHA>21/12/2026</FECHA><DESCRIPCIONTRAMITE>Cuenta del Mensaje 542-374 que retira y hace presente la urgencia Suma</DESCRIPCIONTRAMITE><ETAPDESCRIPCION>Segundo trámite constitucional</ETAPDESCRIPCION><CAMARATRAMITE>Senado</CAMARATRAMITE></tramite>
+<tramite><SESION>/</SESION><FECHA>30/12/2026</FECHA><DESCRIPCIONTRAMITE>Boletín de indicaciones .  </DESCRIPCIONTRAMITE><ETAPDESCRIPCION>Segundo trámite constitucional</ETAPDESCRIPCION><CAMARATRAMITE>Senado</CAMARATRAMITE></tramite>
+<tramite><SESION>/</SESION><FECHA>30/12/2026</FECHA><DESCRIPCIONTRAMITE>Oficio N° IF 332/2. Informe Financiero</DESCRIPCIONTRAMITE><ETAPDESCRIPCION>Segundo trámite constitucional</ETAPDESCRIPCION><CAMARATRAMITE>Senado</CAMARATRAMITE></tramite>
 </tramitacion>
 <votaciones></votaciones>
 <urgencias><urgencia><TIPO>Suma</TIPO><FECHAINGRESO>23/06/2026</FECHAINGRESO><MENSAJEINGRESO>166-374</MENSAJEINGRESO><CAMARAINGRESO>C. Diputados</CAMARAINGRESO><FECHARETIRO>07/07/2026</FECHARETIRO><MENSAJERETIRO>183-374</MENSAJERETIRO><CAMARARETIRO>C. Diputados</CAMARARETIRO></urgencia>
@@ -73,8 +75,10 @@
 </comparados>
 <oficios><oficio><FECHA>23/06/2026</FECHA><TRAMITE>Cuenta de proyecto</TRAMITE><ETAPA>Primer trámite constitucional</ETAPA><TIPO>Otros oficios</TIPO><CAMARA>C. Diputados</CAMARA><DESCRIPCION>Texto del proyecto</DESCRIPCION><LINK_OFICIO>http://www.senado.cl/appsenado/index.php?mo=tramitacion&amp;ac=getDocto&amp;iddocto=36766&amp;tipodoc=ofic</LINK_OFICIO></oficio>
 <oficio><NUMERO>21.462</NUMERO><FECHA>05/08/2026</FECHA><TRAMITE>Oficio de ley a Cámara Revisora</TRAMITE><ETAPA>Primer trámite constitucional</ETAPA><TIPO>Ley</TIPO><CAMARA>C. Diputados</CAMARA><LINK_OFICIO>http://www.senado.cl/appsenado/index.php?mo=tramitacion&amp;ac=getDocto&amp;iddocto=36960&amp;tipodoc=ofic</LINK_OFICIO></oficio>
+<oficio><NUMERO>IF 332/2</NUMERO><FECHA>30/12/2026</FECHA><TRAMITE>Segundo informe de comisión</TRAMITE><ETAPA>Segundo trámite constitucional</ETAPA><TIPO>Otros oficios</TIPO><CAMARA>Senado</CAMARA><DESCRIPCION>Informe Financiero</DESCRIPCION><LINK_OFICIO>http://www.senado.cl/appsenado/index.php?mo=tramitacion&amp;ac=getDocto&amp;iddocto=37695&amp;tipodoc=ofic</LINK_OFICIO></oficio>
 </oficios>
-<indicaciones></indicaciones>
+<indicaciones><indicacion><FECHA>30/12/2026</FECHA><TRAMITE>Boletin de Indicaciones</TRAMITE><ETAPA>Segundo trámite constitucional</ETAPA><LINK_INDICACION>http://www.senado.cl/appsenado/index.php?mo=tramitacion&amp;ac=getDocto&amp;iddocto=3304&amp;tipodoc=indi</LINK_INDICACION></indicacion>
+</indicaciones>
 <observaciones></observaciones>
 <materias></materias>
 </proyecto>
