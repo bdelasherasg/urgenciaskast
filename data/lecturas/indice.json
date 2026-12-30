@@ -1,51 +1,55 @@
 {
  "https://portallegislativo.senado.cl/urgencias": {
   "archivo": "portal-urgencias.json",
-  "leido": "2026-12-30T20:36-03:00"
+  "leido": "2026-12-30T19:30-03:00"
  },
  "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1": {
   "archivo": "senado-citaciones.html.txt",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:30-03:00"
  },
  "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones": {
   "archivo": "senado-ultimas-sesiones.html.txt",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:30-03:00"
  },
  "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones": {
   "archivo": "senado-plazos.html.txt",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:30-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374": {
   "archivo": "senado-sesiones.xml",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:30-03:00"
+ },
+ "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=10511": {
+  "archivo": "ficha-10511.xml",
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=11058": {
   "archivo": "ficha-11058.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=11929": {
   "archivo": "ficha-11929.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=12213": {
   "archivo": "ficha-12213.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=12712": {
   "archivo": "ficha-12712.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=14077": {
   "archivo": "ficha-14077.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=14309": {
   "archivo": "ficha-14309.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=14767": {
   "archivo": "ficha-14767.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15025": {
   "archivo": "ficha-15025.xml",
@@ -53,15 +57,15 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15047": {
   "archivo": "ficha-15047.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15241": {
   "archivo": "ficha-15241.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15261": {
   "archivo": "ficha-15261.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15589": {
   "archivo": "ficha-15589.xml",
@@ -69,43 +73,43 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15767": {
   "archivo": "ficha-15767.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15850": {
   "archivo": "ficha-15850.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=15869": {
   "archivo": "ficha-15869.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16035": {
   "archivo": "ficha-16035.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16143": {
   "archivo": "ficha-16143.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16248": {
   "archivo": "ficha-16248.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16286": {
   "archivo": "ficha-16286.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16300": {
   "archivo": "ficha-16300.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16335": {
   "archivo": "ficha-16335.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16391": {
   "archivo": "ficha-16391.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16552": {
   "archivo": "ficha-16552.xml",
@@ -113,7 +117,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16553": {
   "archivo": "ficha-16553.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16593": {
   "archivo": "ficha-16593.xml",
@@ -121,23 +125,23 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16708": {
   "archivo": "ficha-16708.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16709": {
   "archivo": "ficha-16709.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16725": {
   "archivo": "ficha-16725.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16743": {
   "archivo": "ficha-16743.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821": {
   "archivo": "ficha-16821.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16858": {
   "archivo": "ficha-16858.xml",
@@ -149,7 +153,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16948": {
   "archivo": "ficha-16948.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16988": {
   "archivo": "ficha-16988.xml",
@@ -157,67 +161,67 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17006": {
   "archivo": "ficha-17006.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17088": {
   "archivo": "ficha-17088.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17111": {
   "archivo": "ficha-17111.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17125": {
   "archivo": "ficha-17125.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17163": {
   "archivo": "ficha-17163.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17170": {
   "archivo": "ficha-17170.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17211": {
   "archivo": "ficha-17211.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17405": {
   "archivo": "ficha-17405.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17486": {
   "archivo": "ficha-17486.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17539": {
   "archivo": "ficha-17539.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17567": {
   "archivo": "ficha-17567.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17628": {
   "archivo": "ficha-17628.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:32-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17637": {
   "archivo": "ficha-17637.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17645": {
   "archivo": "ficha-17645.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17662": {
   "archivo": "ficha-17662.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17678": {
   "archivo": "ficha-17678.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17710": {
   "archivo": "ficha-17710.xml",
@@ -225,7 +229,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17718": {
   "archivo": "ficha-17718.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17737": {
   "archivo": "ficha-17737.xml",
@@ -233,7 +237,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17790": {
   "archivo": "ficha-17790.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17795": {
   "archivo": "ficha-17795.xml",
@@ -241,39 +245,39 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17800": {
   "archivo": "ficha-17800.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17820": {
   "archivo": "ficha-17820.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17852": {
   "archivo": "ficha-17852.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17877": {
   "archivo": "ficha-17877.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=17914": {
   "archivo": "ficha-17914.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18020": {
   "archivo": "ficha-18020.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18029": {
   "archivo": "ficha-18029.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18072": {
   "archivo": "ficha-18072.xml",
-  "leido": "2026-12-30T20:39-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18151": {
   "archivo": "ficha-18151.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18189": {
   "archivo": "ficha-18189.xml",
@@ -281,11 +285,11 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18208": {
   "archivo": "ficha-18208.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18211": {
   "archivo": "ficha-18211.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18224": {
   "archivo": "ficha-18224.xml",
@@ -297,39 +301,39 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18255": {
   "archivo": "ficha-18255.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18258": {
   "archivo": "ficha-18258.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18271": {
   "archivo": "ficha-18271.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18282": {
   "archivo": "ficha-18282.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18286": {
   "archivo": "ficha-18286.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18295": {
   "archivo": "ficha-18295.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18302": {
   "archivo": "ficha-18302.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18314": {
   "archivo": "ficha-18314.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18315": {
   "archivo": "ficha-18315.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18318": {
   "archivo": "ficha-18318.xml",
@@ -337,11 +341,11 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18325": {
   "archivo": "ficha-18325.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18326": {
   "archivo": "ficha-18326.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18329": {
   "archivo": "ficha-18329.xml",
@@ -349,7 +353,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18331": {
   "archivo": "ficha-18331.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18334": {
   "archivo": "ficha-18334.xml",
@@ -357,7 +361,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18338": {
   "archivo": "ficha-18338.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18341": {
   "archivo": "ficha-18341.xml",
@@ -373,7 +377,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18378": {
   "archivo": "ficha-18378.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18381": {
   "archivo": "ficha-18381.xml",
@@ -381,7 +385,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18389": {
   "archivo": "ficha-18389.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18403": {
   "archivo": "ficha-18403.xml",
@@ -389,7 +393,7 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18413": {
   "archivo": "ficha-18413.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18415": {
   "archivo": "ficha-18415.xml",
@@ -397,63 +401,63 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18427": {
   "archivo": "ficha-18427.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:33-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18436": {
   "archivo": "ficha-18436.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18464": {
   "archivo": "ficha-18464.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18478": {
   "archivo": "ficha-18478.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18501": {
   "archivo": "ficha-18501.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18507": {
   "archivo": "ficha-18507.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18521": {
   "archivo": "ficha-18521.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18537": {
   "archivo": "ficha-18537.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18544": {
   "archivo": "ficha-18544.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18547": {
   "archivo": "ficha-18547.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18562": {
   "archivo": "ficha-18562.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18566": {
   "archivo": "ficha-18566.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18574": {
   "archivo": "ficha-18574.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18576": {
   "archivo": "ficha-18576.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18584": {
   "archivo": "ficha-18584.xml",
-  "leido": "2026-12-30T20:40-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18585": {
   "archivo": "ficha-18585.xml",
@@ -461,19 +465,19 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18590": {
   "archivo": "ficha-18590.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18594": {
   "archivo": "ficha-18594.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:43-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18612": {
   "archivo": "ficha-18612.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18621": {
   "archivo": "ficha-18621.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18622": {
   "archivo": "ficha-18622.xml",
@@ -481,51 +485,51 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18628": {
   "archivo": "ficha-18628.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18631": {
   "archivo": "ficha-18631.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18643": {
   "archivo": "ficha-18643.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18644": {
   "archivo": "ficha-18644.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18656": {
   "archivo": "ficha-18656.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:43-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18680": {
   "archivo": "ficha-18680.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18682": {
   "archivo": "ficha-18682.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18702": {
   "archivo": "ficha-18702.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18713": {
   "archivo": "ficha-18713.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18720": {
   "archivo": "ficha-18720.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18721": {
   "archivo": "ficha-18721.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18729": {
   "archivo": "ficha-18729.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18730": {
   "archivo": "ficha-18730.xml",
@@ -537,31 +541,31 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18744": {
   "archivo": "ficha-18744.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18754": {
   "archivo": "ficha-18754.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18769": {
   "archivo": "ficha-18769.xml",
-  "leido": "2026-12-30T20:47-03:00"
+  "leido": "2026-12-30T19:40-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18803": {
   "archivo": "ficha-18803.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18806": {
   "archivo": "ficha-18806.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18819": {
   "archivo": "ficha-18819.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18860": {
   "archivo": "ficha-18860.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18863": {
   "archivo": "ficha-18863.xml",
@@ -569,23 +573,23 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18866": {
   "archivo": "ficha-18866.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18881": {
   "archivo": "ficha-18881.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18888": {
   "archivo": "ficha-18888.xml",
-  "leido": "2026-12-30T20:45-03:00"
+  "leido": "2026-12-30T19:38-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18895": {
   "archivo": "ficha-18895.xml",
-  "leido": "2026-12-30T20:48-03:00"
+  "leido": "2026-12-30T19:41-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18903": {
   "archivo": "ficha-18903.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18940": {
   "archivo": "ficha-18940.xml",
@@ -597,19 +601,19 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18956": {
   "archivo": "ficha-18956.xml",
-  "leido": "2026-12-30T20:43-03:00"
+  "leido": "2026-12-30T19:36-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18957": {
   "archivo": "ficha-18957.xml",
-  "leido": "2026-12-30T20:42-03:00"
+  "leido": "2026-12-30T19:35-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18964": {
   "archivo": "ficha-18964.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18965": {
   "archivo": "ficha-18965.xml",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18989": {
   "archivo": "ficha-18989.xml",
@@ -617,31 +621,31 @@
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=2012": {
   "archivo": "ficha-2012.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=2018": {
   "archivo": "ficha-2018.xml",
-  "leido": "2026-12-30T20:44-03:00"
+  "leido": "2026-12-30T19:37-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=2026": {
   "archivo": "ficha-2026.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=2027": {
   "archivo": "ficha-2027.xml",
-  "leido": "2026-12-30T20:46-03:00"
+  "leido": "2026-12-30T19:39-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=4728": {
   "archivo": "ficha-4728.xml",
-  "leido": "2026-12-30T20:49-03:00"
+  "leido": "2026-12-30T19:42-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=8654": {
   "archivo": "ficha-8654.xml",
-  "leido": "2026-12-30T20:41-03:00"
+  "leido": "2026-12-30T19:34-03:00"
  },
  "https://tramitacion.senado.cl/wspublico/tramitacion.php?fecha=30/12/2026": {
   "archivo": "senado-movimientos.xml",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:30-03:00"
  },
  "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-52": {
   "archivo": "camara-citaciones-2026-52.html.txt",
@@ -649,11 +653,11 @@
  },
  "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-53": {
   "archivo": "camara-citaciones-2026-53.html.txt",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2027-01": {
   "archivo": "camara-citaciones-2027-01.html.txt",
-  "leido": "2026-12-30T20:37-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-51": {
   "archivo": "camara-resultados-2026-51.html.txt",
@@ -661,10 +665,10 @@
  },
  "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52": {
   "archivo": "camara-resultados-2026-52.html.txt",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  },
  "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-53": {
   "archivo": "camara-resultados-2026-53.html.txt",
-  "leido": "2026-12-30T20:38-03:00"
+  "leido": "2026-12-30T19:31-03:00"
  }
 }
