@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-30T17:53-03:00",
+ "actualizado": "2026-12-30T19:46-03:00",
  "desde": "2026-12-30",
  "hasta": "2027-01-12",
  "fuentes": {
   "senado": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:37",
-   "citaciones": 19,
+   "consultado": "2026-12-30T19:30",
+   "citaciones": 21,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
@@ -17,13 +17,13 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T17:52",
+   "consultado": "2026-12-30T19:45",
    "sesiones": 2,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:37",
+   "consultado": "2026-12-30T19:30",
    "sesiones": 1,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
@@ -35,18 +35,18 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T17:52",
+   "consultado": "2026-12-30T19:45",
    "grupos": 5
   },
   "resultados_senado": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:37",
+   "consultado": "2026-12-30T19:30",
    "sesiones": 8,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones"
   },
   "plazos_indicaciones": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:37",
+   "consultado": "2026-12-30T19:30",
    "plazos": 1,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
@@ -583,6 +583,26 @@
    "hora": "12:30",
    "horario": "12:30 a 14:00",
    "camara": "Senado",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala N° 10 de Comisiones - Valparaíso",
+   "materias": [
+    "1.- ( Bol.N° 17637-07 ) Revisión del texto del proyecto que modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales.",
+    "2.- ( Bol.N° 18881-25 ) Continuar con el estudio del proyecto de ley que deroga el sistema de reducción de condenas por buena conducta y establece una circunstancia agravante de responsabilidad penal."
+   ],
+   "boletines": [
+    "17637-07",
+    "18881-25"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "12:30",
+   "horario": "12:30 a 14:00",
+   "camara": "Senado",
    "organo": "Comisión de Defensa Nacional",
    "lugar": "Sala N° 4 de Comisiones, tercer piso, Valparaíso.",
    "materias": [
@@ -992,6 +1012,28 @@
   },
   {
    "fecha": "2027-01-06",
+   "hora": "10:30",
+   "horario": "10:30 a 12:30",
+   "camara": "Senado",
+   "organo": "Comisión de Constitución, Legislación, Justicia y Reglamento",
+   "lugar": "Sala N° 10 de Comisiones - Valparaíso",
+   "materias": [
+    "1.- ( Bol.N° 10511-07 ) Modifica la ley N° 19.296, que Establece normas sobre asociaciones de funcionarios de la Administración del Estado, con el objeto de hacerla aplicable a los fiscales del Ministerio Público.",
+    "2.- ( Bol.N° 18258-07 ) Modifica la ley N°18.415, orgánica constitucional de los estados de excepción, en materia de control de identidad y otros.",
+    "3.- ( Bol.N° 18315-07 ) Amplía las hipótesis de tráfico de migrantes y modifica los textos legales que indica."
+   ],
+   "boletines": [
+    "10511-07",
+    "18258-07",
+    "18315-07"
+   ],
+   "estado": "citada",
+   "fuente": "Senado, citaciones por fecha",
+   "tipo": "comision",
+   "actividad": "Discusión"
+  },
+  {
+   "fecha": "2027-01-06",
    "hora": "12:30",
    "horario": "12:30 a 14:00",
    "camara": "Senado",
@@ -1377,12 +1419,6 @@
  ],
  "probables": [
   {
-   "boletin": "17637-07",
-   "vence": "2026-12-30",
-   "tipo": "Suma",
-   "camara": "Senado"
-  },
-  {
    "boletin": "18965-21",
    "vence": "2026-12-30",
    "tipo": "Suma",
@@ -1581,12 +1617,6 @@
    "camara": "Senado"
   },
   {
-   "boletin": "18258-07",
-   "vence": "2027-01-06",
-   "tipo": "Suma",
-   "camara": "Senado"
-  },
-  {
    "boletin": "18644-14",
    "vence": "2027-01-06",
    "tipo": "Suma",
@@ -1609,6 +1639,80 @@
   }
  ],
  "proyectos": {
+  "10511-07": {
+   "boletin": "10511-07",
+   "titulo": "Modifica la ley N° 19.296, que Establece normas sobre asociaciones de funcionarios de la Administración del Estado, con el objeto de hacerla aplicable a los fiscales del Ministerio Público",
+   "fecha_ingreso": "2016-01-12",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "",
+   "etapa": "Segundo trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [],
+   "tramites": [
+    {
+     "fecha": "2016-01-13",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-01-13",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-07-19",
+     "descripcion": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-07-21",
+     "descripcion": "Cuenta de primer informe de comisión .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-08-09",
+     "descripcion": "Discusión general . Aprobado en general y particular a la vez .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-08-09",
+     "descripcion": "Oficio de ley a Cámara Revisora .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2016-08-10",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=10511-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=10511-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=10932&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 0,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "",
+    "desde": null,
+    "vence": null,
+    "camara": "",
+    "estado": "sin_dato",
+    "plazo_dias": null
+   },
+   "dias_tramite": 4005
+  },
   "11058-11": {
    "boletin": "11058-11",
    "titulo": "Regula la venta de bebidas con aditivos energizantes y sustancias estimulantes a menores de edad.",
