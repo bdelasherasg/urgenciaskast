@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29T20:40-03:00",
- "desde": "2026-12-29",
- "hasta": "2027-01-11",
+ "actualizado": "2026-12-30T03:28-03:00",
+ "desde": "2026-12-30",
+ "hasta": "2027-01-12",
  "fuentes": {
   "senado": {
    "estado": "ok",
@@ -12,31 +12,31 @@
   "camara": {
    "estado": "asistida",
    "consultado": "2026-12-29T07:31",
-   "citaciones": 28,
+   "citaciones": 27,
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-29T20:40",
-   "sesiones": 5,
+   "consultado": "2026-12-30T03:27",
+   "sesiones": 2,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
-   "estado": "ok",
-   "consultado": "2026-12-29T07:30",
-   "sesiones": 4,
+   "estado": "sin_actualizar",
+   "detalle": "Sin sesiones de Sala reconocibles.",
+   "conservadas": 0,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
   "tabla_sala": {
    "estado": "asistida",
-   "tablas": 2,
+   "tablas": 1,
    "creadas": 2,
    "sin_tabla": 1
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-29T20:40",
-   "grupos": 8
+   "consultado": "2026-12-30T03:27",
+   "grupos": 5
   },
   "resultados_senado": {
    "estado": "ok",
@@ -47,28 +47,11 @@
   "plazos_indicaciones": {
    "estado": "ok",
    "consultado": "2026-12-29T07:30",
-   "plazos": 1,
+   "plazos": 0,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
  },
  "sesiones": [
-  {
-   "fecha": "2026-12-29",
-   "hora": "10:30",
-   "horario": "10:30 a 12:30",
-   "camara": "Cámara de Diputados",
-   "organo": "Comisión Especial Investigadora (CEI 18) Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2022 y la actualidad, en relación con el incidente medioambiental provocado por el vertimi",
-   "lugar": "Sala de Lectura, primer nivel (Presencial)",
-   "materias": [
-    "recibir al Superintendente del Medio Ambiente, señor Emanuel Ibarra Soto, y al director nacional (S) del Servicio Nacional de Geología y Minería de Chile (SERNAGEOMIN), señor Mauricio Lorca Miranda."
-   ],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
-   "asistida": true,
-   "tipo": "comision",
-   "actividad": "Investigadora"
-  },
   {
    "fecha": "2027-01-04",
    "hora": "10:00",
@@ -940,207 +923,6 @@
  ],
  "pasadas": [
   {
-   "fecha": "2026-12-22",
-   "hora": "10:02",
-   "horario": "10:02 a 13:25",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 108,
-   "clase": "Ordinaria",
-   "tabla": "por_confirmar",
-   "id_camara": "4868",
-   "celebrada": true,
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "12:23",
-   "horario": "12:23 a 13:22",
-   "camara": "Senado",
-   "organo": "Sala del Senado",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 99,
-   "clase": "Especial",
-   "tabla": "por_confirmar",
-   "id_senado": "10363",
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "13:25",
-   "horario": "13:25 a 15:28",
-   "camara": "Senado",
-   "organo": "Sala del Senado",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 100,
-   "clase": "Especial",
-   "tabla": "por_confirmar",
-   "id_senado": "10367",
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "15:32",
-   "horario": "15:32 a 16:08",
-   "camara": "Senado",
-   "organo": "Sala del Senado",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 101,
-   "clase": "Extraordinaria",
-   "tabla": "por_confirmar",
-   "id_senado": "10365",
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "16:16",
-   "horario": "16:16 a 19:26",
-   "camara": "Senado",
-   "organo": "Sala del Senado",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Senado, servicio público de tramitación (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 102,
-   "clase": "Ordinaria",
-   "tabla": "por_confirmar",
-   "id_senado": "10366",
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "16:32",
-   "horario": "16:32 a 17:41",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 109,
-   "clase": "Especial",
-   "tabla": "por_confirmar",
-   "id_camara": "4871",
-   "celebrada": true,
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "19:00",
-   "horario": "19:00 a 21:32",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [],
-   "boletines": [],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 110,
-   "clase": "Especial",
-   "tabla": "por_confirmar",
-   "id_camara": "4870",
-   "celebrada": true,
-   "actividad": "Sala"
-  },
-  {
-   "fecha": "2026-12-22",
-   "hora": "",
-   "horario": "",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [
-    "Sesión ordinaria de 10:00 a 1 (Sin Acuerdos, Resoluciones ni",
-    "Reforma al mercado de capitales y financiamiento de la casa propia. Boletín N° 18643-05.",
-    "Modifica el Código Procesal Penal, para regular la continuidad del juicio oral y permitir la dictación de sentencia definitiva ante la incomparecencia injustificada del acusado. Boletín Nº 18208-25(S).",
-    "Modifica diversos cuerpos legales, con el objeto de fortalecer la institucionalidad ambiental y mejorar su eficiencia. Boletín N° 16552-12."
-   ],
-   "boletines": [
-    "18643-05",
-    "18208-25",
-    "16552-12"
-   ],
-   "estado": "citada",
-   "fuente": "Tabla cargada por el equipo desde camara.cl",
-   "tipo": "sala",
-   "numero": null,
-   "clase": "",
-   "tabla": "cargada",
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de 10:00 a 1 (Sin Acuerdos, Resoluciones ni",
-     "boletines": [],
-     "detalle": "3:00 horas · Incidentes)"
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del Día",
-     "texto": "Reforma al mercado de capitales y financiamiento de la casa propia. Boletín N° 18643-05.",
-     "boletines": [
-      "18643-05"
-     ],
-     "detalle": "Pendiente en Sala del Senado · Mensaje · Modificaciones del Senado · SUMA · LOC/QC"
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Procesal Penal, para regular la continuidad del juicio oral y permitir la dictación de sentencia definitiva ante la incomparecencia injustificada del acusado. Boletín Nº 18208-25(S).",
-     "boletines": [
-      "18208-25"
-     ],
-     "detalle": "Mensaje · 2º trámite constitucional · SUMA (31.12.2026) · Informante: Sra. Naveillán (S. Ciudadana) · En tabla: 09.11.2026",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-31"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del Día",
-     "texto": "Modifica diversos cuerpos legales, con el objeto de fortalecer la institucionalidad ambiental y mejorar su eficiencia. Boletín N° 16552-12.",
-     "boletines": [
-      "16552-12"
-     ],
-     "detalle": "Para cuenta · Mensaje · 2ª trámite constitucional · SUMA (31.12.2026) · LOC · Informantes: Sr. Kunstmann (Medio Ambiente) y Sra. · Castillo (Hacienda)",
-     "urgencia": {
-      "tipo": "Suma",
-      "vence": "2026-12-31"
-     }
-    }
-   ],
-   "tabla_leida": "2026-12-23T15:07",
-   "asistida": true,
-   "actividad": "Discusión"
-  },
-  {
    "fecha": "2026-12-23",
    "hora": "10:02",
    "horario": "10:02 a 12:37",
@@ -1239,6 +1021,23 @@
    "materias": [
     "tratar las materias a que aluden los mandatos conferidos por la Sala, que en copia se adjuntan.",
     "A esta sesión han sido invitados (as) los ministros de Agricultura, señor Jaime Campos Quiroga; y de Salud, señora May Chomalí Garib."
+   ],
+   "boletines": [],
+   "estado": "citada",
+   "fuente": "Cámara, citaciones leídas en camara.cl (confirme en camara.cl)",
+   "asistida": true,
+   "tipo": "comision",
+   "actividad": "Investigadora"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "10:30",
+   "horario": "10:30 a 12:30",
+   "camara": "Cámara de Diputados",
+   "organo": "Comisión Especial Investigadora (CEI 18) Fiscalización respecto de actos de Gobierno, entre el 11 de marzo de 2022 y la actualidad, en relación con el incidente medioambiental provocado por el vertimi",
+   "lugar": "Sala de Lectura, primer nivel (Presencial)",
+   "materias": [
+    "recibir al Superintendente del Medio Ambiente, señor Emanuel Ibarra Soto, y al director nacional (S) del Servicio Nacional de Geología y Minería de Chile (SERNAGEOMIN), señor Mauricio Lorca Miranda."
    ],
    "boletines": [],
    "estado": "citada",
@@ -1484,15 +1283,7 @@
    "camara": "Cámara de Diputados"
   }
  ],
- "plazos_indicaciones": [
-  {
-   "boletin": "18389-04",
-   "materia": "Faculta a los establecimientos educacionales a implementar un mecanismo de elección mutua en el proceso de admisión escolar",
-   "fecha": "2026-12-29",
-   "hora": "12:00",
-   "donde": "Para presentar en secretaría"
-  }
- ],
+ "plazos_indicaciones": [],
  "proyectos": {
   "16035-03": {
    "boletin": "16035-03",
@@ -1743,7 +1534,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 1289
+   "dias_tramite": 1290
   },
   "16335-14": {
    "boletin": "16335-14",
@@ -2409,519 +2200,7 @@
     "oficio": "530-374",
     "mixta": false
    },
-   "dias_tramite": 1183
-  },
-  "16552-12": {
-   "boletin": "16552-12",
-   "titulo": "Modifica diversos cuerpos legales, con el objeto de fortalecer la institucionalidad ambiental y mejorar su eficiencia",
-   "fecha_ingreso": "2024-01-10",
-   "iniciativa": "Mensaje",
-   "camara_origen": "Senado",
-   "urgencia_actual": "",
-   "etapa": "Segundo trámite constitucional (C.Diputados)",
-   "subetapa": "Discusión general",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-01-16",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1864-371"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-03-06",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "2062-371"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-03-12",
-     "retiro": "2024-04-10",
-     "camara": "Senado",
-     "oficio": "83-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-04-10",
-     "retiro": "2024-05-08",
-     "camara": "Senado",
-     "oficio": "273-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-05-08",
-     "retiro": "2024-05-29",
-     "camara": "Senado",
-     "oficio": "487-372"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2024-05-30",
-     "retiro": "2024-05-31",
-     "camara": "Senado",
-     "oficio": "570-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-05-31",
-     "retiro": "2024-06-19",
-     "camara": "Senado",
-     "oficio": "646-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-06-19",
-     "retiro": "2024-07-10",
-     "camara": "Senado",
-     "oficio": "832-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-07-10",
-     "retiro": "2024-08-07",
-     "camara": "Senado",
-     "oficio": "1015-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-08-07",
-     "retiro": "2024-09-04",
-     "camara": "Senado",
-     "oficio": "1219-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-09-04",
-     "retiro": "2024-10-02",
-     "camara": "Senado",
-     "oficio": "1458-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-10-02",
-     "retiro": "2024-10-30",
-     "camara": "Senado",
-     "oficio": "1692-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-10-30",
-     "retiro": "2024-11-27",
-     "camara": "Senado",
-     "oficio": "1963-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2024-11-27",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "2227-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-01-08",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "2540-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-03-04",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "2756-372"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-03-11",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "3-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-04-15",
-     "retiro": "2025-05-13",
-     "camara": "Senado",
-     "oficio": "168-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-05-13",
-     "retiro": "2025-06-11",
-     "camara": "Senado",
-     "oficio": "400-373"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2025-06-11",
-     "retiro": "2025-07-01",
-     "camara": "Senado",
-     "oficio": "647-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-07-01",
-     "retiro": "2025-07-15",
-     "camara": "Senado",
-     "oficio": "706-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-07-15",
-     "retiro": "2025-07-23",
-     "camara": "Senado",
-     "oficio": "826-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-07-23",
-     "retiro": "2025-08-06",
-     "camara": "Senado",
-     "oficio": "884-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-08-06",
-     "retiro": "2025-08-19",
-     "camara": "Senado",
-     "oficio": "919-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-08-19",
-     "retiro": "2025-08-20",
-     "camara": "Senado",
-     "oficio": "971-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-08-20",
-     "retiro": "2025-09-03",
-     "camara": "Senado",
-     "oficio": "983-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-09-03",
-     "retiro": "2025-09-16",
-     "camara": "Senado",
-     "oficio": "1031-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-09-16",
-     "retiro": "2025-10-01",
-     "camara": "Senado",
-     "oficio": "1074-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-01",
-     "retiro": "2025-10-15",
-     "camara": "Senado",
-     "oficio": "1103-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-15",
-     "retiro": "2025-10-27",
-     "camara": "Senado",
-     "oficio": "1175-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-27",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1178-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-11-25",
-     "retiro": "2025-12-10",
-     "camara": "Senado",
-     "oficio": "1269-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-12-10",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1362-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-01-06",
-     "retiro": "2026-01-20",
-     "camara": "Senado",
-     "oficio": "1462-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-01-20",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1548-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-03-03",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1605-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-03-17",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "2-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-04-07",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "25-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-04-14",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "38-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-04-20",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "47-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-05-04",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "69-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-06-02",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "121-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-06-22",
-     "retiro": "2026-07-20",
-     "camara": "Cámara de Diputados",
-     "oficio": "163-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-07-20",
-     "retiro": "2026-08-17",
-     "camara": "Cámara de Diputados",
-     "oficio": "211-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-08-17",
-     "retiro": "2026-09-07",
-     "camara": "Cámara de Diputados",
-     "oficio": "262-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-09-07",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "302-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-10-27",
-     "retiro": "2026-11-24",
-     "camara": "Cámara de Diputados",
-     "oficio": "410-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-11-24",
-     "retiro": "2026-11-30",
-     "camara": "Cámara de Diputados",
-     "oficio": "480-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-11-30",
-     "retiro": "2026-12-14",
-     "camara": "Cámara de Diputados",
-     "oficio": "505-374"
-    },
-    {
-     "tipo": "Discusión inmediata",
-     "ingreso": "2026-12-14",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "524-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-12-21",
-     "retiro": "2026-12-22",
-     "camara": "Cámara de Diputados",
-     "oficio": "541-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2026-06-22",
-     "descripcion": "Cuenta del Mensaje 163-374 que hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-20",
-     "descripcion": "Cuenta del Mensaje 211-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-07-22",
-     "descripcion": "S.E. el Presidente de la República retira y formula indicaciones al proyecto. (114-374). Incluye informe financiero complementario N° 170/22.07.2026.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-08-05",
-     "descripcion": "S.E. el Presidente de la República retira indicación 068-374, de 08.06.2026. (128-374).",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-08-12",
-     "descripcion": "S.E. el Presidente de la República retira y formula indicación al proyecto. (137-374). Incluye informe financiero complementario N° 196/12.08.2026.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-08-17",
-     "descripcion": "Cuenta del Mensaje 262-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-07",
-     "descripcion": "Cuenta del Mensaje 302-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-09",
-     "descripcion": "S.E. el Presidente de la República retira la urgencia \"simple\", hecha presente para el despacho de proyecto. (320-374).",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-10-27",
-     "descripcion": "Cuenta del Mensaje 410-374 que hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-18",
-     "descripcion": "S.E. el Presidente de la República retira y formula indicación al proyecto. (441-374). Incluye informe financiero complementario N° 272/17.11.2026.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-24",
-     "descripcion": "Cuenta del Mensaje 480-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-30",
-     "descripcion": "Cuenta del Mensaje 505-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-01",
-     "descripcion": "Primer informe de comisión Medio Ambiente y Recursos Naturales. Pasa a Comisión de Hacienda",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-02",
-     "descripcion": "Cuenta de primer informe de comisión .  (Medio Ambiente). Pasa a Hacienda.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-14",
-     "descripcion": "Cuenta del Mensaje 524-374 que retira y hace presente la urgencia Discusión inmediata",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Informe Financiero Sustitutivo N° 315/14.12.2026.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-16",
-     "descripcion": "Primer informe de comisión de Hacienda.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-21",
-     "descripcion": "Cuenta de primer informe de comisión .  (Hacienda). Queda para tabla.",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-21",
-     "descripcion": "Cuenta del Mensaje 541-374 que hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-22",
-     "descripcion": "Cuenta del Mensaje 565-374 que retira la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Cámara de Diputados"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=16552-12",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=16552-12",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=17120&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 8,
-   "cambios_tipo": 6,
-   "urgencias_gobierno": 15,
-   "camara_actual": "Cámara de Diputados",
-   "urgencia_vigente": {
-    "tipo": "Suma",
-    "desde": "2026-12-21",
-    "vence": "2027-01-05",
-    "camara": "Cámara de Diputados",
-    "estado": "vigente",
-    "plazo_dias": 15,
-    "oficio": "541-374",
-    "mixta": false
-   },
-   "dias_tramite": 1084
+   "dias_tramite": 1184
   },
   "17006-01": {
    "boletin": "17006-01",
@@ -3258,7 +2537,7 @@
     "oficio": "1601-373",
     "mixta": false
    },
-   "dias_tramite": 882
+   "dias_tramite": 883
   },
   "17211-06": {
    "boletin": "17211-06",
@@ -3308,7 +2587,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 791
+   "dias_tramite": 792
   },
   "17645-18": {
    "boletin": "17645-18",
@@ -3424,7 +2703,7 @@
     "oficio": "100-374",
     "mixta": false
    },
-   "dias_tramite": 560
+   "dias_tramite": 561
   },
   "17718-35": {
    "boletin": "17718-35",
@@ -3468,7 +2747,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 526
+   "dias_tramite": 527
   },
   "17790-06": {
    "boletin": "17790-06",
@@ -3518,7 +2797,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 496
+   "dias_tramite": 497
   },
   "17800-11": {
    "boletin": "17800-11",
@@ -3680,7 +2959,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 496
+   "dias_tramite": 497
   },
   "17820-09": {
    "boletin": "17820-09",
@@ -3798,7 +3077,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 483
+   "dias_tramite": 484
   },
   "17877-33": {
    "boletin": "17877-33",
@@ -4037,7 +3316,7 @@
     "oficio": "545-374",
     "mixta": false
    },
-   "dias_tramite": 454
+   "dias_tramite": 455
   },
   "18020-06": {
    "boletin": "18020-06",
@@ -4087,7 +3366,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 378
+   "dias_tramite": 379
   },
   "18151-24": {
    "boletin": "18151-24",
@@ -4143,7 +3422,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 287
+   "dias_tramite": 288
   },
   "18271-07": {
    "boletin": "18271-07",
@@ -4296,7 +3575,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 230
+   "dias_tramite": 231
   },
   "18302-11": {
    "boletin": "18302-11",
@@ -4500,7 +3779,7 @@
     "oficio": "558-374",
     "mixta": false
    },
-   "dias_tramite": 209
+   "dias_tramite": 210
   },
   "18326-18": {
    "boletin": "18326-18",
@@ -4556,7 +3835,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 210
+   "dias_tramite": 211
   },
   "18338-06": {
    "boletin": "18338-06",
@@ -4618,7 +3897,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 202
+   "dias_tramite": 203
   },
   "18507-04": {
    "boletin": "18507-04",
@@ -4680,7 +3959,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 161
+   "dias_tramite": 162
   },
   "18537-06": {
    "boletin": "18537-06",
@@ -4771,7 +4050,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 151
+   "dias_tramite": 152
   },
   "18544-06": {
    "boletin": "18544-06",
@@ -4875,7 +4154,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 147
+   "dias_tramite": 148
   },
   "18547-35": {
    "boletin": "18547-35",
@@ -4919,7 +4198,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 147
+   "dias_tramite": 148
   },
   "18574-25": {
    "boletin": "18574-25",
@@ -4979,7 +4258,7 @@
     "oficio": "439-374",
     "mixta": false
    },
-   "dias_tramite": 144
+   "dias_tramite": 145
   },
   "18594-25": {
    "boletin": "18594-25",
@@ -5076,7 +4355,7 @@
     "oficio": "538-374",
     "mixta": false
    },
-   "dias_tramite": 140
+   "dias_tramite": 141
   },
   "18621-34": {
    "boletin": "18621-34",
@@ -5206,7 +4485,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 120
+   "dias_tramite": 121
   },
   "18628-10": {
    "boletin": "18628-10",
@@ -5286,7 +4565,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 118
+   "dias_tramite": 119
   },
   "18631-09": {
    "boletin": "18631-09",
@@ -5330,7 +4609,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 113
+   "dias_tramite": 114
   },
   "18656-01": {
    "boletin": "18656-01",
@@ -5428,7 +4707,7 @@
     "oficio": "478-374",
     "mixta": false
    },
-   "dias_tramite": 127
+   "dias_tramite": 128
   },
   "18680-15": {
    "boletin": "18680-15",
@@ -5539,7 +4818,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 117
+   "dias_tramite": 118
   },
   "18682-34": {
    "boletin": "18682-34",
@@ -5611,7 +4890,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 113
+   "dias_tramite": 114
   },
   "18702-05": {
    "boletin": "18702-05",
@@ -5763,7 +5042,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 90
+   "dias_tramite": 91
   },
   "18713-11": {
    "boletin": "18713-11",
@@ -5819,7 +5098,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 104
+   "dias_tramite": 105
   },
   "18720-01": {
    "boletin": "18720-01",
@@ -5863,7 +5142,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 99
+   "dias_tramite": 100
   },
   "18721-06": {
    "boletin": "18721-06",
@@ -5907,7 +5186,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 84
+   "dias_tramite": 85
   },
   "18729-15": {
    "boletin": "18729-15",
@@ -6005,7 +5284,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 97
+   "dias_tramite": 98
   },
   "18744-15": {
    "boletin": "18744-15",
@@ -6103,7 +5382,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 92
+   "dias_tramite": 93
   },
   "18769-06": {
    "boletin": "18769-06",
@@ -6147,7 +5426,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 84
+   "dias_tramite": 85
   },
   "18860-15": {
    "boletin": "18860-15",
@@ -6227,7 +5506,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 53
+   "dias_tramite": 54
   },
   "18888-03": {
    "boletin": "18888-03",
@@ -6301,7 +5580,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 46
+   "dias_tramite": 47
   },
   "18895-35": {
    "boletin": "18895-35",
@@ -6345,7 +5624,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 43
+   "dias_tramite": 44
   },
   "4728-08": {
    "boletin": "4728-08",
@@ -6505,7 +5784,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 7315
+   "dias_tramite": 7316
   }
  },
  "seguidos": [
