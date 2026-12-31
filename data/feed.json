@@ -1,30 +1,14 @@
 {
  "sitio": "https://urgenciaskast.cl",
  "descripcion": "Resumen de Urgencias Kast para otros sitios de Lo Común. Se actualiza cada tres horas.",
- "actualizado": "2026-12-30T20:39-03:00",
+ "actualizado": "2026-12-31T03:22-03:00",
  "conteos": {
-  "urgencias_vigentes": 49,
+  "urgencias_vigentes": 47,
   "discusion_inmediata": 0,
-  "vencen_7_dias": 37,
-  "citaciones_7_dias": 28
+  "vencen_7_dias": 46,
+  "citaciones_7_dias": 39
  },
  "proximos_vencimientos": [
-  {
-   "boletin": "17637-07",
-   "titulo": "Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales",
-   "sintesis": "Crea en el Código Penal el delito de reclutar a niños, niñas o adolescentes para bandas criminales. La Cámara lo aprobó; ahora lo revisa la comisión de Constitución del Senado.",
-   "urgencia": "Suma",
-   "vence": "2026-12-30",
-   "url": "https://urgenciaskast.cl/p/17637-07.html"
-  },
-  {
-   "boletin": "18965-21",
-   "titulo": "Modifica el artículo 55 de la ley N° 18.892, ley general de pesca y acuicultura, en materia de caducidad de las inscripciones en las listas de espera del registro pesquero artesanal.",
-   "sintesis": "",
-   "urgencia": "Suma",
-   "vence": "2026-12-30",
-   "url": "https://urgenciaskast.cl/p/18965-21.html"
-  },
   {
    "boletin": "11929-13",
    "titulo": "Modifica el Código del Trabajo para crear el contrato por horas.",
@@ -56,6 +40,22 @@
    "urgencia": "Suma",
    "vence": "2027-01-05",
    "url": "https://urgenciaskast.cl/p/14767-03.html"
+  },
+  {
+   "boletin": "15261-25",
+   "titulo": "Modifica la ley N°21.325, de migración y extranjería, para tipificar el delito de ingreso clandestino al territorio nacional",
+   "sintesis": "Castiga con cárcel o multa el ingreso clandestino al país por pasos no habilitados. La Cámara lo aprobó en 2024. Está en el Senado, que lo aprobó en general en mayo de 2026.",
+   "urgencia": "Suma",
+   "vence": "2027-01-05",
+   "url": "https://urgenciaskast.cl/p/15261-25.html"
+  },
+  {
+   "boletin": "15850-11",
+   "titulo": "Modifica diversos cuerpos legales para regular la comercialización de productos farmacéuticos y sancionar su venta ilegal",
+   "sintesis": "Fija la venta de medicamentos al detalle, prohíbe que las farmacias los distribuyan y castiga su venta ilegal o falsificada. El Senado lo aprobó y ahora lo revisa la Cámara.",
+   "urgencia": "Suma",
+   "vence": "2027-01-05",
+   "url": "https://urgenciaskast.cl/p/15850-11.html"
   }
  ],
  "agenda": [

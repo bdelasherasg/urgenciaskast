@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:39-03:00",
+ "actualizado": "2026-12-31T03:22-03:00",
  "senado_al": "2026-12-30T20:38-03:00",
  "muestra": false,
  "inicio_gobierno": "2026-03-11",
@@ -24,506 +24,6 @@
   }
  },
  "proyectos": [
-  {
-   "boletin": "17637-07",
-   "titulo": "Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales",
-   "fecha_ingreso": "2025-06-17",
-   "iniciativa": "Moción",
-   "camara_origen": "Cámara de Diputados",
-   "urgencia_actual": "Suma",
-   "etapa": "Segundo trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-09-01",
-     "retiro": "2025-09-17",
-     "camara": "Cámara de Diputados",
-     "oficio": "994-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-09-17",
-     "retiro": "2025-10-01",
-     "camara": "Cámara de Diputados",
-     "oficio": "1081-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-01",
-     "retiro": "2025-10-15",
-     "camara": "Cámara de Diputados",
-     "oficio": "1099-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-15",
-     "retiro": "2025-10-29",
-     "camara": "Cámara de Diputados",
-     "oficio": "1172-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-10-29",
-     "retiro": "2025-11-04",
-     "camara": "Cámara de Diputados",
-     "oficio": "1197-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-11-04",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "1225-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-11-24",
-     "retiro": "2025-12-10",
-     "camara": "Cámara de Diputados",
-     "oficio": "1259-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2025-12-10",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1362-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-01-06",
-     "retiro": "2026-01-20",
-     "camara": "Senado",
-     "oficio": "1462-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-01-20",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1548-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-03-03",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "1605-373"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-06-02",
-     "retiro": "2026-06-16",
-     "camara": "Senado",
-     "oficio": "124-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-06-16",
-     "retiro": "2026-06-23",
-     "camara": "Senado",
-     "oficio": "152-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-06-23",
-     "retiro": "2026-07-07",
-     "camara": "Senado",
-     "oficio": "169-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-07-07",
-     "retiro": "2026-07-21",
-     "camara": "Senado",
-     "oficio": "187-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-07-21",
-     "retiro": "2026-08-04",
-     "camara": "Senado",
-     "oficio": "214-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-08-04",
-     "retiro": "2026-08-18",
-     "camara": "Senado",
-     "oficio": "232-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-08-18",
-     "retiro": "2026-09-01",
-     "camara": "Senado",
-     "oficio": "268-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-09-01",
-     "retiro": "2026-09-08",
-     "camara": "Senado",
-     "oficio": "284-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-09-08",
-     "retiro": "2026-09-22",
-     "camara": "Senado",
-     "oficio": "309-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-09-22",
-     "retiro": "2026-10-06",
-     "camara": "Senado",
-     "oficio": "334-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-10-06",
-     "retiro": "2026-10-20",
-     "camara": "Senado",
-     "oficio": "376-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-10-20",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "394-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-11-10",
-     "retiro": "2026-11-24",
-     "camara": "Senado",
-     "oficio": "456-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-11-24",
-     "retiro": "2026-12-01",
-     "camara": "Senado",
-     "oficio": "489-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-12-01",
-     "retiro": "2026-12-15",
-     "camara": "Senado",
-     "oficio": "509-374"
-    },
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-12-15",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "535-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2025-06-17",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-07-01",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-09-01",
-     "descripcion": "Cuenta del Mensaje 994-373 que hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-09-17",
-     "descripcion": "Cuenta del Mensaje 1081-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-10-01",
-     "descripcion": "Cuenta del Mensaje 1099-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-10-14",
-     "descripcion": "Oficio del Presidente de la República (N°222-373), por el cual formula indicación sustitutiva al proyecto. Se adjunta informe financiero N° 301/14.10.2025.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-10-15",
-     "descripcion": "Cuenta del Mensaje 1172-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-10-29",
-     "descripcion": "Cuenta del Mensaje 1197-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-04",
-     "descripcion": "Cuenta del Mensaje 1225-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-17",
-     "descripcion": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-18",
-     "descripcion": "Cuenta de primer informe de comisión .  Queda para tabla.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-24",
-     "descripcion": "Cuenta del Mensaje 1259-373 que hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-25",
-     "descripcion": "Discusión general . Aprobado en general y particular a la vez",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-25",
-     "descripcion": "Oficio de ley a Cámara Revisora .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2025-11-25",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2025-12-10",
-     "descripcion": "Cuenta del Mensaje 1362-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-01-06",
-     "descripcion": "Cuenta del Mensaje 1462-373 que hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-01-20",
-     "descripcion": "Cuenta del Mensaje 1548-373 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-03-03",
-     "descripcion": "Cuenta del Mensaje 1605-373 que hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-02",
-     "descripcion": "Cuenta del Mensaje 124-374 que hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-16",
-     "descripcion": "Cuenta del Mensaje 152-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-06-23",
-     "descripcion": "Cuenta del Mensaje 169-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-07-07",
-     "descripcion": "Cuenta del Mensaje 187-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-07-21",
-     "descripcion": "Cuenta del Mensaje 214-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-04",
-     "descripcion": "Cuenta del Mensaje 232-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-08-18",
-     "descripcion": "Cuenta del Mensaje 268-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-09-01",
-     "descripcion": "Cuenta del Mensaje 284-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-09-08",
-     "descripcion": "Cuenta del Mensaje 309-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-09-22",
-     "descripcion": "Cuenta del Mensaje 334-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-10-06",
-     "descripcion": "Cuenta del Mensaje 376-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-10-20",
-     "descripcion": "Cuenta del Mensaje 394-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-10",
-     "descripcion": "Cuenta del Mensaje 456-374 que hace presente la urgencia Simple",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-11-24",
-     "descripcion": "Cuenta del Mensaje 489-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-01",
-     "descripcion": "Cuenta del Mensaje 509-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Cuenta del Mensaje 535-374 que retira y hace presente la urgencia Suma",
-     "etapa": "Segundo trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17637-07",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17637-07",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18281&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 13,
-   "cambios_tipo": 2,
-   "urgencias_gobierno": 16,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "Suma",
-    "desde": "2026-12-15",
-    "vence": "2026-12-30",
-    "camara": "Senado",
-    "estado": "vigente",
-    "plazo_dias": 15,
-    "oficio": "535-374",
-    "mixta": false
-   },
-   "dias_tramite": 561
-  },
-  {
-   "boletin": "18965-21",
-   "titulo": "Modifica el artículo 55 de la ley N° 18.892, ley general de pesca y acuicultura, en materia de caducidad de las inscripciones en las listas de espera del registro pesquero artesanal.",
-   "fecha_ingreso": "2026-12-15",
-   "iniciativa": "Mensaje",
-   "camara_origen": "Senado",
-   "urgencia_actual": "Suma",
-   "etapa": "Primer trámite constitucional (Senado)",
-   "subetapa": "Primer informe de comisión de Intereses Marítimos, Pesca y Acuicultura",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Suma",
-     "ingreso": "2026-12-15",
-     "retiro": null,
-     "camara": "Senado",
-     "oficio": "528-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Intereses Marítimos, Pesca y Acuicultura",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-15",
-     "descripcion": "Cuenta del Mensaje 528-374 que hace presente la urgencia Suma",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    },
-    {
-     "fecha": "2026-12-16",
-     "descripcion": "IF 305. Informe Financiero",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Senado"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18965-21",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18965-21",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19641&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 0,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 1,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "Suma",
-    "desde": "2026-12-15",
-    "vence": "2026-12-30",
-    "camara": "Senado",
-    "estado": "vigente",
-    "plazo_dias": 15,
-    "oficio": "528-374",
-    "mixta": false
-   },
-   "dias_tramite": 15
-  },
   {
    "boletin": "11929-13",
    "titulo": "Modifica el Código del Trabajo para crear el contrato por horas.",
@@ -711,7 +211,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 3086
+   "dias_tramite": 3087
   },
   {
    "boletin": "12213-07",
@@ -1239,7 +739,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 2995
+   "dias_tramite": 2996
   },
   {
    "boletin": "12712-24",
@@ -2213,7 +1713,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 2753
+   "dias_tramite": 2754
   },
   {
    "boletin": "14767-03",
@@ -2450,7 +1950,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1834
+   "dias_tramite": 1835
   },
   {
    "boletin": "15261-25",
@@ -2900,7 +2400,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1608
+   "dias_tramite": 1609
   },
   {
    "boletin": "15850-11",
@@ -3888,7 +3388,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 1352
+   "dias_tramite": 1353
   },
   {
    "boletin": "16143-02",
@@ -5154,7 +4654,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1246
+   "dias_tramite": 1247
   },
   {
    "boletin": "16286-07",
@@ -5523,7 +5023,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1202
+   "dias_tramite": 1203
   },
   {
    "boletin": "16725-06",
@@ -5833,7 +5333,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 1002
+   "dias_tramite": 1003
   },
   {
    "boletin": "16948-07",
@@ -6052,7 +5552,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 924
+   "dias_tramite": 925
   },
   {
    "boletin": "17111-07",
@@ -6262,7 +5762,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 848
+   "dias_tramite": 849
   },
   {
    "boletin": "17163-03",
@@ -6555,7 +6055,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 827
+   "dias_tramite": 828
   },
   {
    "boletin": "17170-07",
@@ -6915,7 +6415,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 812
+   "dias_tramite": 813
   },
   {
    "boletin": "17628-13",
@@ -7259,7 +6759,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 554
+   "dias_tramite": 555
   },
   {
    "boletin": "17914-13",
@@ -7518,7 +7018,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 446
+   "dias_tramite": 447
   },
   {
    "boletin": "18029-17",
@@ -7776,7 +7276,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 371
+   "dias_tramite": 372
   },
   {
    "boletin": "18072-02",
@@ -7887,7 +7387,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 341
+   "dias_tramite": 342
   },
   {
    "boletin": "18255-31",
@@ -8251,7 +7751,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 226
+   "dias_tramite": 227
   },
   {
    "boletin": "18282-07",
@@ -8527,7 +8027,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 229
+   "dias_tramite": 230
   },
   {
    "boletin": "18286-03",
@@ -8816,7 +8316,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 211
+   "dias_tramite": 212
   },
   {
    "boletin": "18314-07",
@@ -9161,7 +8661,7 @@
     "oficio": "552-374",
     "mixta": false
    },
-   "dias_tramite": 205
+   "dias_tramite": 206
   },
   {
    "boletin": "18331-17",
@@ -9298,7 +8798,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 208
+   "dias_tramite": 209
   },
   {
    "boletin": "18378-18",
@@ -9587,7 +9087,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 194
+   "dias_tramite": 195
   },
   {
    "boletin": "18389-04",
@@ -9938,7 +9438,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 190
+   "dias_tramite": 191
   },
   {
    "boletin": "18427-07",
@@ -10102,7 +9602,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 180
+   "dias_tramite": 181
   },
   {
    "boletin": "18464-14",
@@ -10414,7 +9914,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 168
+   "dias_tramite": 169
   },
   {
    "boletin": "18576-06",
@@ -10575,7 +10075,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 146
+   "dias_tramite": 147
   },
   {
    "boletin": "18584-25",
@@ -10826,7 +10326,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 135
+   "dias_tramite": 136
   },
   {
    "boletin": "18754-17",
@@ -10995,7 +10495,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 72
+   "dias_tramite": 73
   },
   {
    "boletin": "18803-13",
@@ -11144,7 +10644,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 64
+   "dias_tramite": 65
   },
   {
    "boletin": "18806-07",
@@ -11249,7 +10749,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 64
+   "dias_tramite": 65
   },
   {
    "boletin": "18819-03",
@@ -11386,7 +10886,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 63
+   "dias_tramite": 64
   },
   {
    "boletin": "18866-07",
@@ -11497,7 +10997,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 56
+   "dias_tramite": 57
   },
   {
    "boletin": "18903-07",
@@ -11602,7 +11102,7 @@
     "oficio": "550-374",
     "mixta": false
    },
-   "dias_tramite": 37
+   "dias_tramite": 38
   },
   {
    "boletin": "8654-15",
@@ -12108,7 +11608,7 @@
     "oficio": "542-374",
     "mixta": false
    },
-   "dias_tramite": 5174
+   "dias_tramite": 5175
   },
   {
    "boletin": "15047-11",
@@ -12454,7 +11954,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1695
+   "dias_tramite": 1696
   },
   {
    "boletin": "15767-29",
@@ -12728,7 +12228,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1379
+   "dias_tramite": 1380
   },
   {
    "boletin": "16248-29",
@@ -12980,7 +12480,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1218
+   "dias_tramite": 1219
   },
   {
    "boletin": "16391-01",
@@ -14111,7 +13611,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1154
+   "dias_tramite": 1155
   },
   {
    "boletin": "16553-12",
@@ -15072,7 +14572,7 @@
     "oficio": "562-374",
     "mixta": false
    },
-   "dias_tramite": 1085
+   "dias_tramite": 1086
   },
   {
    "boletin": "16708-11",
@@ -15327,7 +14827,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1001
+   "dias_tramite": 1002
   },
   {
    "boletin": "16709-11",
@@ -15595,7 +15095,7 @@
     "oficio": "560-374",
     "mixta": false
    },
-   "dias_tramite": 1001
+   "dias_tramite": 1002
   },
   {
    "boletin": "17088-12",
@@ -15698,7 +15198,7 @@
     "oficio": "557-374",
     "mixta": false
    },
-   "dias_tramite": 846
+   "dias_tramite": 847
   },
   {
    "boletin": "18258-07",
@@ -16027,7 +15527,7 @@
     "oficio": "566-374",
     "mixta": false
    },
-   "dias_tramite": 226
+   "dias_tramite": 227
   },
   {
    "boletin": "18644-14",
@@ -16262,7 +15762,7 @@
     "oficio": "566-374",
     "mixta": false
    },
-   "dias_tramite": 100
+   "dias_tramite": 101
   },
   {
    "boletin": "18957-06",
@@ -16359,7 +15859,7 @@
     "oficio": "554-374",
     "mixta": false
    },
-   "dias_tramite": 16
+   "dias_tramite": 17
   },
   {
    "boletin": "18208-25",
@@ -16756,7 +16256,7 @@
     "oficio": "571-374",
     "mixta": false
    },
-   "dias_tramite": 254
+   "dias_tramite": 255
   },
   {
    "boletin": "17567-11",
@@ -17080,7 +16580,7 @@
     "oficio": "1605-373",
     "mixta": false
    },
-   "dias_tramite": 576
+   "dias_tramite": 577
   },
   {
    "boletin": "17486-07",
@@ -17386,7 +16886,7 @@
     "oficio": "376-374",
     "mixta": false
    },
-   "dias_tramite": 629
+   "dias_tramite": 630
   },
   {
    "boletin": "17125-25",
@@ -17567,7 +17067,7 @@
     "oficio": "395-374",
     "mixta": false
    },
-   "dias_tramite": 840
+   "dias_tramite": 841
   },
   {
    "boletin": "14309-04",
@@ -18319,7 +17819,7 @@
     "oficio": "543-374",
     "mixta": true
    },
-   "dias_tramite": 2024
+   "dias_tramite": 2025
   },
   {
    "boletin": "16743-04",
@@ -18937,7 +18437,7 @@
     "oficio": "543-374",
     "mixta": true
    },
-   "dias_tramite": 995
+   "dias_tramite": 996
   },
   {
    "boletin": "16300-07",
@@ -19259,7 +18759,7 @@
     "oficio": "544-374",
     "mixta": false
    },
-   "dias_tramite": 1192
+   "dias_tramite": 1193
   },
   {
    "boletin": "17662-07",
@@ -19534,7 +19034,7 @@
     "oficio": "544-374",
     "mixta": false
    },
-   "dias_tramite": 548
+   "dias_tramite": 549
   },
   {
    "boletin": "18211-25",
@@ -19855,7 +19355,7 @@
     "oficio": "543-374",
     "mixta": false
    },
-   "dias_tramite": 252
+   "dias_tramite": 253
   },
   {
    "boletin": "18478-13",
@@ -20131,7 +19631,7 @@
     "oficio": "548-374",
     "mixta": false
    },
-   "dias_tramite": 162
+   "dias_tramite": 163
   },
   {
    "boletin": "18881-25",
@@ -20249,7 +19749,7 @@
     "oficio": "561-374",
     "mixta": false
    },
-   "dias_tramite": 50
+   "dias_tramite": 51
   },
   {
    "boletin": "18956-21",
@@ -20313,6 +19813,506 @@
     "estado": "vencida",
     "plazo_dias": 15,
     "oficio": "523-374",
+    "mixta": false
+   },
+   "dias_tramite": 17
+  },
+  {
+   "boletin": "17637-07",
+   "titulo": "Modifica el Código Penal con el objeto de tipificar el delito de reclutamiento de niños, niñas o adolescentes para cometer ilícitos, por parte de asociaciones delictivas o criminales",
+   "fecha_ingreso": "2025-06-17",
+   "iniciativa": "Moción",
+   "camara_origen": "Cámara de Diputados",
+   "urgencia_actual": "Suma",
+   "etapa": "Segundo trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-01",
+     "retiro": "2025-09-17",
+     "camara": "Cámara de Diputados",
+     "oficio": "994-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-09-17",
+     "retiro": "2025-10-01",
+     "camara": "Cámara de Diputados",
+     "oficio": "1081-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-10-01",
+     "retiro": "2025-10-15",
+     "camara": "Cámara de Diputados",
+     "oficio": "1099-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-10-15",
+     "retiro": "2025-10-29",
+     "camara": "Cámara de Diputados",
+     "oficio": "1172-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-10-29",
+     "retiro": "2025-11-04",
+     "camara": "Cámara de Diputados",
+     "oficio": "1197-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-11-04",
+     "retiro": null,
+     "camara": "Cámara de Diputados",
+     "oficio": "1225-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-11-24",
+     "retiro": "2025-12-10",
+     "camara": "Cámara de Diputados",
+     "oficio": "1259-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2025-12-10",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1362-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-06",
+     "retiro": "2026-01-20",
+     "camara": "Senado",
+     "oficio": "1462-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-01-20",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1548-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-03-03",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "1605-373"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-02",
+     "retiro": "2026-06-16",
+     "camara": "Senado",
+     "oficio": "124-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-16",
+     "retiro": "2026-06-23",
+     "camara": "Senado",
+     "oficio": "152-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-06-23",
+     "retiro": "2026-07-07",
+     "camara": "Senado",
+     "oficio": "169-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-07-07",
+     "retiro": "2026-07-21",
+     "camara": "Senado",
+     "oficio": "187-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-07-21",
+     "retiro": "2026-08-04",
+     "camara": "Senado",
+     "oficio": "214-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-04",
+     "retiro": "2026-08-18",
+     "camara": "Senado",
+     "oficio": "232-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-08-18",
+     "retiro": "2026-09-01",
+     "camara": "Senado",
+     "oficio": "268-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-01",
+     "retiro": "2026-09-08",
+     "camara": "Senado",
+     "oficio": "284-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-08",
+     "retiro": "2026-09-22",
+     "camara": "Senado",
+     "oficio": "309-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-09-22",
+     "retiro": "2026-10-06",
+     "camara": "Senado",
+     "oficio": "334-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-10-06",
+     "retiro": "2026-10-20",
+     "camara": "Senado",
+     "oficio": "376-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-10-20",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "394-374"
+    },
+    {
+     "tipo": "Simple",
+     "ingreso": "2026-11-10",
+     "retiro": "2026-11-24",
+     "camara": "Senado",
+     "oficio": "456-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-11-24",
+     "retiro": "2026-12-01",
+     "camara": "Senado",
+     "oficio": "489-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-12-01",
+     "retiro": "2026-12-15",
+     "camara": "Senado",
+     "oficio": "509-374"
+    },
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-12-15",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "535-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2025-06-17",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-07-01",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-01",
+     "descripcion": "Cuenta del Mensaje 994-373 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-09-17",
+     "descripcion": "Cuenta del Mensaje 1081-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-01",
+     "descripcion": "Cuenta del Mensaje 1099-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-14",
+     "descripcion": "Oficio del Presidente de la República (N°222-373), por el cual formula indicación sustitutiva al proyecto. Se adjunta informe financiero N° 301/14.10.2025.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-15",
+     "descripcion": "Cuenta del Mensaje 1172-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-10-29",
+     "descripcion": "Cuenta del Mensaje 1197-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-04",
+     "descripcion": "Cuenta del Mensaje 1225-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-17",
+     "descripcion": "Primer informe de comisión de Constitución, Legislación, Justicia y Reglamento.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-18",
+     "descripcion": "Cuenta de primer informe de comisión .  Queda para tabla.",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-24",
+     "descripcion": "Cuenta del Mensaje 1259-373 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-25",
+     "descripcion": "Discusión general . Aprobado en general y particular a la vez",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-25",
+     "descripcion": "Oficio de ley a Cámara Revisora .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Cámara de Diputados"
+    },
+    {
+     "fecha": "2025-11-25",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2025-12-10",
+     "descripcion": "Cuenta del Mensaje 1362-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-06",
+     "descripcion": "Cuenta del Mensaje 1462-373 que hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-01-20",
+     "descripcion": "Cuenta del Mensaje 1548-373 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-03-03",
+     "descripcion": "Cuenta del Mensaje 1605-373 que hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-02",
+     "descripcion": "Cuenta del Mensaje 124-374 que hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-16",
+     "descripcion": "Cuenta del Mensaje 152-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-06-23",
+     "descripcion": "Cuenta del Mensaje 169-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-07",
+     "descripcion": "Cuenta del Mensaje 187-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-07-21",
+     "descripcion": "Cuenta del Mensaje 214-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-04",
+     "descripcion": "Cuenta del Mensaje 232-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-08-18",
+     "descripcion": "Cuenta del Mensaje 268-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-01",
+     "descripcion": "Cuenta del Mensaje 284-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-08",
+     "descripcion": "Cuenta del Mensaje 309-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-09-22",
+     "descripcion": "Cuenta del Mensaje 334-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-10-06",
+     "descripcion": "Cuenta del Mensaje 376-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-10-20",
+     "descripcion": "Cuenta del Mensaje 394-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-10",
+     "descripcion": "Cuenta del Mensaje 456-374 que hace presente la urgencia Simple",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-11-24",
+     "descripcion": "Cuenta del Mensaje 489-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-01",
+     "descripcion": "Cuenta del Mensaje 509-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 535-374 que retira y hace presente la urgencia Suma",
+     "etapa": "Segundo trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=17637-07",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17637-07",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=18281&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 13,
+   "cambios_tipo": 2,
+   "urgencias_gobierno": 16,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Suma",
+    "desde": "2026-12-15",
+    "vence": "2026-12-30",
+    "camara": "Senado",
+    "estado": "vencida",
+    "plazo_dias": 15,
+    "oficio": "535-374",
+    "mixta": false
+   },
+   "dias_tramite": 562
+  },
+  {
+   "boletin": "18965-21",
+   "titulo": "Modifica el artículo 55 de la ley N° 18.892, ley general de pesca y acuicultura, en materia de caducidad de las inscripciones en las listas de espera del registro pesquero artesanal.",
+   "fecha_ingreso": "2026-12-15",
+   "iniciativa": "Mensaje",
+   "camara_origen": "Senado",
+   "urgencia_actual": "Suma",
+   "etapa": "Primer trámite constitucional (Senado)",
+   "subetapa": "Primer informe de comisión de Intereses Marítimos, Pesca y Acuicultura",
+   "estado": "En tramitación",
+   "urgencias": [
+    {
+     "tipo": "Suma",
+     "ingreso": "2026-12-15",
+     "retiro": null,
+     "camara": "Senado",
+     "oficio": "528-374"
+    }
+   ],
+   "tramites": [
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Ingreso de proyecto .",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Intereses Marítimos, Pesca y Acuicultura",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-15",
+     "descripcion": "Cuenta del Mensaje 528-374 que hace presente la urgencia Suma",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "descripcion": "IF 305. Informe Financiero",
+     "etapa": "Primer trámite constitucional",
+     "camara": "Senado"
+    }
+   ],
+   "enlaces": {
+    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18965-21",
+    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18965-21",
+    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19641&tipodoc=mensaje_mocion"
+   },
+   "renovaciones": 0,
+   "cambios_tipo": 0,
+   "urgencias_gobierno": 1,
+   "camara_actual": "Senado",
+   "urgencia_vigente": {
+    "tipo": "Suma",
+    "desde": "2026-12-15",
+    "vence": "2026-12-30",
+    "camara": "Senado",
+    "estado": "vencida",
+    "plazo_dias": 15,
+    "oficio": "528-374",
     "mixta": false
    },
    "dias_tramite": 16
@@ -20552,7 +20552,7 @@
     "oficio": "326-374",
     "mixta": false
    },
-   "dias_tramite": 205
+   "dias_tramite": 206
   },
   {
    "boletin": "18590-07",
@@ -20735,7 +20735,7 @@
     "oficio": "437-374",
     "mixta": false
    },
-   "dias_tramite": 142
+   "dias_tramite": 143
   },
   {
    "boletin": "18643-05",
@@ -21160,7 +21160,7 @@
     "oficio": "556-374",
     "mixta": false
    },
-   "dias_tramite": 112
+   "dias_tramite": 113
   },
   {
    "boletin": "18436-15",
@@ -21440,7 +21440,7 @@
     "oficio": "517-374",
     "mixta": false
    },
-   "dias_tramite": 175
+   "dias_tramite": 176
   }
  ],
  "errores_de_consulta": 66,

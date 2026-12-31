@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-30T20:41-03:00",
- "desde": "2026-12-30",
- "hasta": "2027-01-12",
+ "actualizado": "2026-12-31T03:23-03:00",
+ "desde": "2026-12-31",
+ "hasta": "2027-01-13",
  "fuentes": {
   "senado": {
    "estado": "ok",
@@ -17,8 +17,8 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:40",
-   "sesiones": 2,
+   "consultado": "2026-12-31T03:22",
+   "sesiones": 1,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2026"
   },
   "sala_senado": {
@@ -29,14 +29,14 @@
   },
   "tabla_sala": {
    "estado": "asistida",
-   "tablas": 1,
-   "creadas": 2,
+   "tablas": 0,
+   "creadas": 3,
    "sin_tabla": 2
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2026-12-30T20:40",
-   "grupos": 5
+   "consultado": "2026-12-31T03:22",
+   "grupos": 4
   },
   "resultados_senado": {
    "estado": "ok",
@@ -1293,77 +1293,6 @@
  ],
  "pasadas": [
   {
-   "fecha": "2026-12-23",
-   "hora": "10:02",
-   "horario": "10:02 a 12:37",
-   "camara": "Cámara de Diputados",
-   "organo": "Sala de la Cámara",
-   "lugar": "",
-   "materias": [
-    "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
-    "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
-    "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-    "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01."
-   ],
-   "boletines": [
-    "18594-25",
-    "18656-01"
-   ],
-   "estado": "citada",
-   "fuente": "Cámara, datos abiertos (sesiones de Sala)",
-   "tipo": "sala",
-   "numero": 111,
-   "clase": "Ordinaria",
-   "tabla": "cargada",
-   "id_camara": "4869",
-   "celebrada": true,
-   "puntos": [
-    {
-     "orden": 1,
-     "seccion": "Orden del Día",
-     "texto": "Sesión ordinaria de 10 (Sin Acuerdos, Resoluciones ni",
-     "boletines": [],
-     "detalle": ":00 a 12:30 · Incidentes)"
-    },
-    {
-     "orden": 2,
-     "seccion": "Orden del Día",
-     "texto": "Cuenta pública de la Ministra del Medio Ambiente sobre el Reporte de Acción Nacional de Cambio Climático.",
-     "boletines": [],
-     "detalle": "Artículo 10 de la ley N°21.455, Ley Marco de Cambio Climático · 30 minutos"
-    },
-    {
-     "orden": 3,
-     "seccion": "Orden del Día",
-     "texto": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección. Boletín Nº 18594-25.",
-     "boletines": [
-      "18594-25"
-     ],
-     "detalle": "Moción · 1er. trámite constitucional · SIMPLE (15.01.2027) · Informante: Sr. Salinas (S. Ciudadana) · En tabla: 10.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2027-01-15"
-     }
-    },
-    {
-     "orden": 4,
-     "seccion": "Orden del Día",
-     "texto": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad. Boletín Nº 18656-01.",
-     "boletines": [
-      "18656-01"
-     ],
-     "detalle": "Moción · 1er. Trámite constitucional · LOC · SIMPLE (23.12.2026) · Informante: Sra. Nuyado (Agricultura) · En tabla: 30.11.2026",
-     "urgencia": {
-      "tipo": "Simple",
-      "vence": "2026-12-23"
-     }
-    }
-   ],
-   "tabla_leida": "2026-12-23T15:07",
-   "asistida": true,
-   "actividad": "Discusión"
-  },
-  {
    "fecha": "2026-12-28",
    "hora": "13:00",
    "horario": "13:00 a 16:00",
@@ -1418,12 +1347,6 @@
   }
  ],
  "probables": [
-  {
-   "boletin": "18965-21",
-   "vence": "2026-12-30",
-   "tipo": "Suma",
-   "camara": "Senado"
-  },
   {
    "boletin": "11929-13",
    "vence": "2027-01-05",
@@ -1711,7 +1634,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 4005
+   "dias_tramite": 4006
   },
   "11058-11": {
    "boletin": "11058-11",
@@ -1779,7 +1702,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 3661
+   "dias_tramite": 3662
   },
   "15241-11": {
    "boletin": "15241-11",
@@ -1835,7 +1758,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 1611
+   "dias_tramite": 1612
   },
   "15869-19": {
    "boletin": "15869-19",
@@ -2249,7 +2172,7 @@
     "oficio": "539-374",
     "mixta": false
    },
-   "dias_tramite": 1346
+   "dias_tramite": 1347
   },
   "16035-03": {
    "boletin": "16035-03",
@@ -2500,7 +2423,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 1290
+   "dias_tramite": 1291
   },
   "16335-14": {
    "boletin": "16335-14",
@@ -3166,7 +3089,7 @@
     "oficio": "530-374",
     "mixta": false
    },
-   "dias_tramite": 1184
+   "dias_tramite": 1185
   },
   "16821-19": {
    "boletin": "16821-19",
@@ -3587,7 +3510,7 @@
     "oficio": "1119-373",
     "mixta": false
    },
-   "dias_tramite": 967
+   "dias_tramite": 968
   },
   "17006-01": {
    "boletin": "17006-01",
@@ -3924,7 +3847,7 @@
     "oficio": "1601-373",
     "mixta": false
    },
-   "dias_tramite": 883
+   "dias_tramite": 884
   },
   "17211-06": {
    "boletin": "17211-06",
@@ -3974,7 +3897,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 792
+   "dias_tramite": 793
   },
   "17405-07": {
    "boletin": "17405-07",
@@ -4072,7 +3995,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 660
+   "dias_tramite": 661
   },
   "17539-07": {
    "boletin": "17539-07",
@@ -4170,7 +4093,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 597
+   "dias_tramite": 598
   },
   "17645-18": {
    "boletin": "17645-18",
@@ -4286,7 +4209,7 @@
     "oficio": "100-374",
     "mixta": false
    },
-   "dias_tramite": 561
+   "dias_tramite": 562
   },
   "17678-11": {
    "boletin": "17678-11",
@@ -4553,7 +4476,7 @@
     "oficio": "563-374",
     "mixta": false
    },
-   "dias_tramite": 539
+   "dias_tramite": 540
   },
   "17718-35": {
    "boletin": "17718-35",
@@ -4597,7 +4520,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 527
+   "dias_tramite": 528
   },
   "17790-06": {
    "boletin": "17790-06",
@@ -4647,7 +4570,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 497
+   "dias_tramite": 498
   },
   "17800-11": {
    "boletin": "17800-11",
@@ -4809,7 +4732,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 497
+   "dias_tramite": 498
   },
   "17820-09": {
    "boletin": "17820-09",
@@ -4927,7 +4850,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 484
+   "dias_tramite": 485
   },
   "17852-17": {
    "boletin": "17852-17",
@@ -5168,7 +5091,7 @@
     "oficio": "309-374",
     "mixta": false
    },
-   "dias_tramite": 470
+   "dias_tramite": 471
   },
   "17877-33": {
    "boletin": "17877-33",
@@ -5407,7 +5330,7 @@
     "oficio": "545-374",
     "mixta": false
    },
-   "dias_tramite": 455
+   "dias_tramite": 456
   },
   "18020-06": {
    "boletin": "18020-06",
@@ -5457,7 +5380,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 379
+   "dias_tramite": 380
   },
   "18151-24": {
    "boletin": "18151-24",
@@ -5513,7 +5436,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 288
+   "dias_tramite": 289
   },
   "18271-07": {
    "boletin": "18271-07",
@@ -5666,7 +5589,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 231
+   "dias_tramite": 232
   },
   "18295-07": {
    "boletin": "18295-07",
@@ -5744,7 +5667,7 @@
     "oficio": "558-374",
     "mixta": false
    },
-   "dias_tramite": 216
+   "dias_tramite": 217
   },
   "18302-11": {
    "boletin": "18302-11",
@@ -5948,7 +5871,7 @@
     "oficio": "558-374",
     "mixta": false
    },
-   "dias_tramite": 210
+   "dias_tramite": 211
   },
   "18325-06": {
    "boletin": "18325-06",
@@ -6004,7 +5927,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 209
+   "dias_tramite": 210
   },
   "18326-18": {
    "boletin": "18326-18",
@@ -6060,7 +5983,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 211
+   "dias_tramite": 212
   },
   "18338-06": {
    "boletin": "18338-06",
@@ -6122,7 +6045,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 203
+   "dias_tramite": 204
   },
   "18413-07": {
    "boletin": "18413-07",
@@ -6221,7 +6144,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 191
+   "dias_tramite": 192
   },
   "18501-10": {
    "boletin": "18501-10",
@@ -6283,7 +6206,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 156
+   "dias_tramite": 157
   },
   "18507-04": {
    "boletin": "18507-04",
@@ -6345,7 +6268,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 162
+   "dias_tramite": 163
   },
   "18521-07": {
    "boletin": "18521-07",
@@ -6533,7 +6456,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 149
+   "dias_tramite": 150
   },
   "18537-06": {
    "boletin": "18537-06",
@@ -6624,7 +6547,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 152
+   "dias_tramite": 153
   },
   "18544-06": {
    "boletin": "18544-06",
@@ -6728,7 +6651,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 148
+   "dias_tramite": 149
   },
   "18547-35": {
    "boletin": "18547-35",
@@ -6772,7 +6695,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 148
+   "dias_tramite": 149
   },
   "18562-07": {
    "boletin": "18562-07",
@@ -6941,7 +6864,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 147
+   "dias_tramite": 148
   },
   "18566-07": {
    "boletin": "18566-07",
@@ -7110,7 +7033,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 147
+   "dias_tramite": 148
   },
   "18574-25": {
    "boletin": "18574-25",
@@ -7170,104 +7093,7 @@
     "oficio": "439-374",
     "mixta": false
    },
-   "dias_tramite": 145
-  },
-  "18594-25": {
-   "boletin": "18594-25",
-   "titulo": "Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección",
-   "fecha_ingreso": "2026-08-11",
-   "iniciativa": "Moción",
-   "camara_origen": "Cámara de Diputados",
-   "urgencia_actual": "Simple",
-   "etapa": "Segundo trámite constitucional (Senado)",
-   "subetapa": "Cuenta de proyecto",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-10-19",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "387-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-12-16",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "538-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2023-12-23",
-     "descripcion": "Discusión general . Aprobado en general y particular a la vez .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-08-11",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-08-18",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Seguridad Ciudadana",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-10-19",
-     "descripcion": "Cuenta del Mensaje 387-374 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-02",
-     "descripcion": "Primer informe de comisión de Seguridad Ciudadana.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-10",
-     "descripcion": "Cuenta de primer informe de comisión .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-16",
-     "descripcion": "Cuenta del Mensaje 538-374 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-12-23",
-     "descripcion": "Oficio de ley a Cámara Revisora .",
-     "etapa": "Primer trámite constitucional insistido",
-     "camara": "Cámara de Diputados"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18594-25",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18594-25",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19277&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 1,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 2,
-   "camara_actual": "Senado",
-   "urgencia_vigente": {
-    "tipo": "Simple",
-    "desde": "2026-12-16",
-    "vence": "2027-01-15",
-    "camara": "Cámara de Diputados",
-    "estado": "en_espera",
-    "plazo_dias": 30,
-    "oficio": "538-374",
-    "mixta": false
-   },
-   "dias_tramite": 141
+   "dias_tramite": 146
   },
   "18612-07": {
    "boletin": "18612-07",
@@ -7323,7 +7149,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 138
+   "dias_tramite": 139
   },
   "18621-34": {
    "boletin": "18621-34",
@@ -7453,7 +7279,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 121
+   "dias_tramite": 122
   },
   "18628-10": {
    "boletin": "18628-10",
@@ -7533,105 +7359,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 119
-  },
-  "18656-01": {
-   "boletin": "18656-01",
-   "titulo": "Establece un sistema especial de trazabilidad aplicable a frutos secos, con el propósito de acreditar su origen legal con fines de seguridad",
-   "fecha_ingreso": "2026-08-24",
-   "iniciativa": "Moción",
-   "camara_origen": "Cámara de Diputados",
-   "urgencia_actual": "Simple",
-   "etapa": "Primer trámite constitucional (C.Diputados)",
-   "subetapa": "Discusión general",
-   "estado": "En tramitación",
-   "urgencias": [
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-09-28",
-     "retiro": "2026-10-26",
-     "camara": "Cámara de Diputados",
-     "oficio": "341-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-10-26",
-     "retiro": "2026-11-23",
-     "camara": "Cámara de Diputados",
-     "oficio": "406-374"
-    },
-    {
-     "tipo": "Simple",
-     "ingreso": "2026-11-23",
-     "retiro": null,
-     "camara": "Cámara de Diputados",
-     "oficio": "478-374"
-    }
-   ],
-   "tramites": [
-    {
-     "fecha": "2026-08-24",
-     "descripcion": "Ingreso de proyecto .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-22",
-     "descripcion": "Cuenta de proyecto . Pasa a Comisión de Agricultura, Silvicultura y Desarrollo Rural",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-09-28",
-     "descripcion": "Cuenta del Mensaje 341-374 que hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-10-26",
-     "descripcion": "Cuenta del Mensaje 406-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-23",
-     "descripcion": "Cuenta del Mensaje 478-374 que retira y hace presente la urgencia Simple",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-30",
-     "descripcion": "Primer informe de comisión de Agricultura, Silvicultura y Desarrollo Rural.",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    },
-    {
-     "fecha": "2026-11-30",
-     "descripcion": "Cuenta de primer informe de comisión .",
-     "etapa": "Primer trámite constitucional",
-     "camara": "Cámara de Diputados"
-    }
-   ],
-   "enlaces": {
-    "senado": "https://portallegislativo.senado.cl/proyectos-ley?boletin=18656-01",
-    "camara": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18656-01",
-    "mensaje": "http://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19339&tipodoc=mensaje_mocion"
-   },
-   "renovaciones": 2,
-   "cambios_tipo": 0,
-   "urgencias_gobierno": 3,
-   "camara_actual": "Cámara de Diputados",
-   "urgencia_vigente": {
-    "tipo": "Simple",
-    "desde": "2026-11-23",
-    "vence": "2026-12-23",
-    "camara": "Cámara de Diputados",
-    "estado": "vencida",
-    "plazo_dias": 30,
-    "oficio": "478-374",
-    "mixta": false
-   },
-   "dias_tramite": 128
+   "dias_tramite": 120
   },
   "18680-15": {
    "boletin": "18680-15",
@@ -7742,7 +7470,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 118
+   "dias_tramite": 119
   },
   "18682-34": {
    "boletin": "18682-34",
@@ -7814,7 +7542,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 114
+   "dias_tramite": 115
   },
   "18702-05": {
    "boletin": "18702-05",
@@ -7966,7 +7694,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 91
+   "dias_tramite": 92
   },
   "18713-11": {
    "boletin": "18713-11",
@@ -8022,7 +7750,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 105
+   "dias_tramite": 106
   },
   "18720-01": {
    "boletin": "18720-01",
@@ -8066,7 +7794,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 100
+   "dias_tramite": 101
   },
   "18721-06": {
    "boletin": "18721-06",
@@ -8110,7 +7838,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 85
+   "dias_tramite": 86
   },
   "18729-15": {
    "boletin": "18729-15",
@@ -8208,7 +7936,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 98
+   "dias_tramite": 99
   },
   "18744-15": {
    "boletin": "18744-15",
@@ -8306,7 +8034,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 93
+   "dias_tramite": 94
   },
   "18769-06": {
    "boletin": "18769-06",
@@ -8350,7 +8078,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 85
+   "dias_tramite": 86
   },
   "18860-15": {
    "boletin": "18860-15",
@@ -8430,7 +8158,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 54
+   "dias_tramite": 55
   },
   "18888-03": {
    "boletin": "18888-03",
@@ -8504,7 +8232,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 47
+   "dias_tramite": 48
   },
   "18895-35": {
    "boletin": "18895-35",
@@ -8548,7 +8276,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 44
+   "dias_tramite": 45
   },
   "18964-02": {
    "boletin": "18964-02",
@@ -8604,7 +8332,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 21
+   "dias_tramite": 22
   },
   "4728-08": {
    "boletin": "4728-08",
@@ -8764,7 +8492,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 7316
+   "dias_tramite": 7317
   }
  },
  "seguidos": [
