@@ -1,29 +1,29 @@
 {
- "actualizado": "2027-01-01T03:56-03:00",
+ "actualizado": "2027-01-01T06:09-03:00",
  "desde": "2027-01-01",
  "hasta": "2027-01-14",
  "fuentes": {
   "senado": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:38",
+   "consultado": "2027-01-01T08:53",
    "citaciones": 22,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=1"
   },
   "camara": {
    "estado": "asistida",
-   "consultado": "2027-01-01T03:39",
+   "consultado": "2027-01-01T08:54",
    "citaciones": 38,
    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:56",
+   "consultado": "2027-01-01T06:08",
    "sesiones": 1,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2027"
   },
   "sala_senado": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:38",
+   "consultado": "2027-01-01T08:53",
    "sesiones": 1,
    "url": "https://tramitacion.senado.cl/wspublico/sesiones.php?legislatura=374"
   },
@@ -35,18 +35,18 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:56",
+   "consultado": "2027-01-01T06:08",
    "grupos": 4
   },
   "resultados_senado": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:38",
+   "consultado": "2027-01-01T08:53",
    "sesiones": 8,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ultimas_sesiones"
   },
   "plazos_indicaciones": {
    "estado": "ok",
-   "consultado": "2027-01-01T03:38",
+   "consultado": "2027-01-01T08:53",
    "plazos": 1,
    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=sesionessala&ac=plazosIndicaciones"
   }
