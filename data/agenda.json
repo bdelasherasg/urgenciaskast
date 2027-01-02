@@ -1,7 +1,7 @@
 {
- "actualizado": "2027-01-01T20:40-03:00",
- "desde": "2027-01-01",
- "hasta": "2027-01-14",
+ "actualizado": "2027-01-02T03:15-03:00",
+ "desde": "2027-01-02",
+ "hasta": "2027-01-15",
  "fuentes": {
   "senado": {
    "estado": "ok",
@@ -17,7 +17,7 @@
   },
   "sala_camara": {
    "estado": "ok",
-   "consultado": "2027-01-01T20:39",
+   "consultado": "2027-01-02T03:14",
    "sesiones": 1,
    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSSala.asmx/retornarSesionesXAnno?prmAnno=2027"
   },
@@ -35,7 +35,7 @@
   },
   "votaciones_camara": {
    "estado": "ok",
-   "consultado": "2027-01-01T20:39",
+   "consultado": "2027-01-02T03:15",
    "grupos": 4
   },
   "resultados_senado": {
@@ -1682,7 +1682,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 4007
+   "dias_tramite": 4008
   },
   "11058-11": {
    "boletin": "11058-11",
@@ -1750,7 +1750,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 3663
+   "dias_tramite": 3664
   },
   "15241-11": {
    "boletin": "15241-11",
@@ -1806,7 +1806,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 1613
+   "dias_tramite": 1614
   },
   "15869-19": {
    "boletin": "15869-19",
@@ -2220,7 +2220,7 @@
     "oficio": "539-374",
     "mixta": false
    },
-   "dias_tramite": 1348
+   "dias_tramite": 1349
   },
   "16035-03": {
    "boletin": "16035-03",
@@ -2471,7 +2471,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 1292
+   "dias_tramite": 1293
   },
   "16335-14": {
    "boletin": "16335-14",
@@ -3137,7 +3137,7 @@
     "oficio": "530-374",
     "mixta": false
    },
-   "dias_tramite": 1186
+   "dias_tramite": 1187
   },
   "16821-19": {
    "boletin": "16821-19",
@@ -3558,7 +3558,7 @@
     "oficio": "1119-373",
     "mixta": false
    },
-   "dias_tramite": 969
+   "dias_tramite": 970
   },
   "17006-01": {
    "boletin": "17006-01",
@@ -3895,7 +3895,7 @@
     "oficio": "1601-373",
     "mixta": false
    },
-   "dias_tramite": 885
+   "dias_tramite": 886
   },
   "17211-06": {
    "boletin": "17211-06",
@@ -3945,7 +3945,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 794
+   "dias_tramite": 795
   },
   "17405-07": {
    "boletin": "17405-07",
@@ -4043,7 +4043,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 662
+   "dias_tramite": 663
   },
   "17539-07": {
    "boletin": "17539-07",
@@ -4141,7 +4141,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 599
+   "dias_tramite": 600
   },
   "17645-18": {
    "boletin": "17645-18",
@@ -4257,7 +4257,7 @@
     "oficio": "100-374",
     "mixta": false
    },
-   "dias_tramite": 563
+   "dias_tramite": 564
   },
   "17678-11": {
    "boletin": "17678-11",
@@ -4524,7 +4524,7 @@
     "oficio": "563-374",
     "mixta": false
    },
-   "dias_tramite": 541
+   "dias_tramite": 542
   },
   "17718-35": {
    "boletin": "17718-35",
@@ -4568,7 +4568,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 529
+   "dias_tramite": 530
   },
   "17790-06": {
    "boletin": "17790-06",
@@ -4618,7 +4618,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 499
+   "dias_tramite": 500
   },
   "17800-11": {
    "boletin": "17800-11",
@@ -4780,7 +4780,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 499
+   "dias_tramite": 500
   },
   "17820-09": {
    "boletin": "17820-09",
@@ -4898,7 +4898,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 486
+   "dias_tramite": 487
   },
   "17852-17": {
    "boletin": "17852-17",
@@ -5139,7 +5139,7 @@
     "oficio": "309-374",
     "mixta": false
    },
-   "dias_tramite": 472
+   "dias_tramite": 473
   },
   "17877-33": {
    "boletin": "17877-33",
@@ -5378,7 +5378,7 @@
     "oficio": "545-374",
     "mixta": false
    },
-   "dias_tramite": 457
+   "dias_tramite": 458
   },
   "18020-06": {
    "boletin": "18020-06",
@@ -5428,7 +5428,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 381
+   "dias_tramite": 382
   },
   "18151-24": {
    "boletin": "18151-24",
@@ -5484,7 +5484,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 290
+   "dias_tramite": 291
   },
   "18271-07": {
    "boletin": "18271-07",
@@ -5637,7 +5637,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 233
+   "dias_tramite": 234
   },
   "18295-07": {
    "boletin": "18295-07",
@@ -5715,7 +5715,7 @@
     "oficio": "558-374",
     "mixta": false
    },
-   "dias_tramite": 218
+   "dias_tramite": 219
   },
   "18302-11": {
    "boletin": "18302-11",
@@ -5919,7 +5919,7 @@
     "oficio": "558-374",
     "mixta": false
    },
-   "dias_tramite": 212
+   "dias_tramite": 213
   },
   "18325-06": {
    "boletin": "18325-06",
@@ -5975,7 +5975,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 211
+   "dias_tramite": 212
   },
   "18326-18": {
    "boletin": "18326-18",
@@ -6031,7 +6031,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 213
+   "dias_tramite": 214
   },
   "18338-06": {
    "boletin": "18338-06",
@@ -6093,7 +6093,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 205
+   "dias_tramite": 206
   },
   "18413-07": {
    "boletin": "18413-07",
@@ -6192,7 +6192,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 193
+   "dias_tramite": 194
   },
   "18501-10": {
    "boletin": "18501-10",
@@ -6254,7 +6254,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 158
+   "dias_tramite": 159
   },
   "18507-04": {
    "boletin": "18507-04",
@@ -6316,7 +6316,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 164
+   "dias_tramite": 165
   },
   "18521-07": {
    "boletin": "18521-07",
@@ -6504,7 +6504,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 151
+   "dias_tramite": 152
   },
   "18537-06": {
    "boletin": "18537-06",
@@ -6595,7 +6595,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 154
+   "dias_tramite": 155
   },
   "18544-06": {
    "boletin": "18544-06",
@@ -6699,7 +6699,7 @@
     "oficio": "465-374",
     "mixta": false
    },
-   "dias_tramite": 150
+   "dias_tramite": 151
   },
   "18547-35": {
    "boletin": "18547-35",
@@ -6743,7 +6743,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 150
+   "dias_tramite": 151
   },
   "18562-07": {
    "boletin": "18562-07",
@@ -6912,7 +6912,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 149
+   "dias_tramite": 150
   },
   "18566-07": {
    "boletin": "18566-07",
@@ -7081,7 +7081,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 149
+   "dias_tramite": 150
   },
   "18574-25": {
    "boletin": "18574-25",
@@ -7141,7 +7141,7 @@
     "oficio": "439-374",
     "mixta": false
    },
-   "dias_tramite": 147
+   "dias_tramite": 148
   },
   "18612-07": {
    "boletin": "18612-07",
@@ -7197,7 +7197,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 140
+   "dias_tramite": 141
   },
   "18621-34": {
    "boletin": "18621-34",
@@ -7327,7 +7327,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 123
+   "dias_tramite": 124
   },
   "18628-10": {
    "boletin": "18628-10",
@@ -7407,7 +7407,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 121
+   "dias_tramite": 122
   },
   "18680-15": {
    "boletin": "18680-15",
@@ -7518,7 +7518,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 120
+   "dias_tramite": 121
   },
   "18682-34": {
    "boletin": "18682-34",
@@ -7590,7 +7590,7 @@
     "oficio": "526-374",
     "mixta": false
    },
-   "dias_tramite": 116
+   "dias_tramite": 117
   },
   "18702-05": {
    "boletin": "18702-05",
@@ -7742,7 +7742,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 93
+   "dias_tramite": 94
   },
   "18713-11": {
    "boletin": "18713-11",
@@ -7798,7 +7798,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 107
+   "dias_tramite": 108
   },
   "18720-01": {
    "boletin": "18720-01",
@@ -7842,7 +7842,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 102
+   "dias_tramite": 103
   },
   "18721-06": {
    "boletin": "18721-06",
@@ -7886,7 +7886,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 87
+   "dias_tramite": 88
   },
   "18729-15": {
    "boletin": "18729-15",
@@ -7984,7 +7984,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 100
+   "dias_tramite": 101
   },
   "18744-15": {
    "boletin": "18744-15",
@@ -8082,7 +8082,7 @@
     "oficio": "549-374",
     "mixta": false
    },
-   "dias_tramite": 95
+   "dias_tramite": 96
   },
   "18769-06": {
    "boletin": "18769-06",
@@ -8126,7 +8126,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 87
+   "dias_tramite": 88
   },
   "18860-15": {
    "boletin": "18860-15",
@@ -8206,7 +8206,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 56
+   "dias_tramite": 57
   },
   "18888-03": {
    "boletin": "18888-03",
@@ -8280,7 +8280,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 49
+   "dias_tramite": 50
   },
   "18895-35": {
    "boletin": "18895-35",
@@ -8324,7 +8324,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 46
+   "dias_tramite": 47
   },
   "18964-02": {
    "boletin": "18964-02",
@@ -8380,7 +8380,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 23
+   "dias_tramite": 24
   },
   "4728-08": {
    "boletin": "4728-08",
@@ -8540,7 +8540,7 @@
     "estado": "sin_dato",
     "plazo_dias": null
    },
-   "dias_tramite": 7318
+   "dias_tramite": 7319
   }
  },
  "seguidos": [
